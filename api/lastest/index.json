@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 19,
-      "book_count": 370
+      "book_count": 380
     },
     {
       "type": "西方奇幻",
@@ -81,7 +81,7 @@
     {
       "type": "悬疑灵异",
       "url": "api/lastest/%E6%82%AC%E7%96%91%E7%81%B5%E5%BC%82.json",
-      "book_count": 10
+      "book_count": 20
     },
     {
       "type": "抗战谍战",
