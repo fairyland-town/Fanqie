@@ -1,72 +1,39 @@
 {
   "type": "战神赘婿",
-  "date": "2026-12-03",
-  "prev_date": "2026-12-02",
+  "date": "2026-12-04",
+  "prev_date": "2026-12-03",
   "category": {
     "name": "战神赘婿",
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
-      "new_books": [
-        "身份曝光：前妻跪求复合"
-      ],
-      "dropped_books": [
-        {
-          "title": "退伍上大学，教官竟是我带的兵",
-          "intro": "陆星野，夏国最神秘特种部队的少年总教官，代号暴君！ 因常年执行地狱级任务，身体濒临极限，被军部强令退役，伪装成普通大一新生修养身心。 本以为能安稳体验大学生活，谁知开学军训，碰上了号称全军区最凶残的魔"
-        }
-      ],
-      "top_risers": [
-        {
-          "title": "你们选假儿子，断亲后悔干什么",
-          "change": "+3"
-        },
-        {
-          "title": "从零开始，打造华夏首支特种部队",
-          "change": "+1"
-        },
-        {
-          "title": "入赘三年，神医身份瞒不住了",
-          "change": "+1"
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "被退婚后，兵王身份藏不住了",
-          "change": "-2"
-        },
-        {
-          "title": "入狱五年，归来仍是大佬",
-          "change": "-1"
-        },
-        {
-          "title": "龙王出山，冷艳总裁爱上我",
-          "change": "-1"
-        }
-      ],
+      "new_count": 0,
+      "dropped_count": 0,
+      "new_books": [],
+      "dropped_books": [],
+      "top_risers": [],
+      "top_fallers": [],
       "reads_growth": [
         {
-          "title": "你们选假儿子，断亲后悔干什么",
-          "growth": "+1.4万"
-        },
-        {
-          "title": "领证三天，我被未婚妻杀死",
-          "growth": "+8000"
-        },
-        {
           "title": "从零开始，打造华夏首支特种部队",
-          "growth": "+6000"
+          "growth": "+4000"
+        },
+        {
+          "title": "战神奶爸",
+          "growth": "+1000"
+        },
+        {
+          "title": "这个杀手是赘婿",
+          "growth": "+1000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《退伍上大学，教官竟是我带的兵》）；《你们选假儿子，断亲后悔干什么》排名上升+3位；《你们选假儿子，断亲后悔干什么》阅读量+1.4万。"
+      "summary": "《从零开始，打造华夏首支特种部队》阅读量+4000。"
     },
     "books": [
       {
         "title": "从零开始，打造华夏首支特种部队",
         "author": "KID大魔王",
-        "reads": "25.3万",
+        "reads": "25.7万",
         "intro": "一场决定军区未来的秘密会议上，23岁的作训参谋沈飞突然起身，当着所有首长的面放出一句狠话： “给我一个月，我还你们一支领先全世界的特种部队！！！” 没人相信一个整天坐办公室的上尉，真懂什么叫特种作战。 可接下来，沈飞从几十万官兵中挑出的，却全是别人眼里的怪胎。 喂猪的神枪手、修车的爆破天才、能隔墙听声的山里兵…… 地狱周、实弹营救、潜入敌船、境外追凶！ 当这十三个人一次次完成不可能的任务，当各国精锐在他们面前接连折戟，所有人才终于明白。 沈飞练出的是一把出鞘之后，必令敌人胆寒的利剑！ 他们的代号叫做————南国利剑！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb3627034e9caa5d517863fceb4e95cb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=A7fxpplC99TJWemjdjiCCqNJBys%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb3627034e9caa5d517863fceb4e95cb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=z9%2F%2B4oQ%2FO2MneHP6n4helPBJlW4%3D",
         "url": "https://fanqienovel.com/page/7434480377638439960"
       },
       {
@@ -74,7 +41,7 @@
         "author": "梭罗果",
         "reads": "24.1万",
         "intro": "五年前，遭家族陷害，叶峰锒铛入狱，母亲也因此被害身死，所有人都给他冠上罪犯的名号，他却带着军神的荣光强势归来。 　　有恩报恩，有仇报仇。 　　他的归来，整个世界都要为之颤抖，那些陷害他的仇人、残害母亲的凶手，必将付出血的代价。 　　回归到熟悉的都市，邻居欺他无能，家里的房子被占，叶峰雷霆扫灭。 　　当一个小女孩站在他面前，叫一声爸爸的时候，叶峰心都要碎了。 　　 当看到女儿在舅舅家族中受尽欺辱，被殴打辱骂，叶峰的怒火让整片天都颤抖起来...........",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4e7762f31d406bca5f9eb00637981b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=p%2F7kQiUqhU1ft21VZRV6Z4oajOs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4e7762f31d406bca5f9eb00637981b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=T9vVRSiMx0uy6G87ZJXYg986%2FQM%3D",
         "url": "https://fanqienovel.com/page/7189544077984009277"
       },
       {
@@ -82,7 +49,7 @@
         "author": "衣冠南渡0",
         "reads": "22.6万",
         "intro": "曾是绝代天骄，却遭挚爱构陷，蒙冤入狱七年！ 七年光阴，仇敌蚕食他家族产业，至亲接连惨死，一双妹妹被卖到缅北，生死未知。 世人都以为他早已死在狱中，谁能想到，这七年炼狱，他蜕变为执掌无上力量的真龙！ 刑满出狱，龙出囚笼，全球为之轰动。 昔日所有仇怨，他会一一清算，血债血偿！ “准备好颤抖了吗？我的复仇，才刚刚开始。” （卖点——蒙冤入狱七年的绝代天骄，出狱化身真龙，横扫仇敌，营救流落缅北的妹妹，开启滔天复仇！）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20de2fe384862da2fab97d5a3e21a48c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=l9ONaseM6t7fCpNzpoK6Zdb7T5E%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20de2fe384862da2fab97d5a3e21a48c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=9FUjxVKQZrc8mzclPTA%2Ft8Gx%2FjU%3D",
         "url": "https://fanqienovel.com/page/7591492894649748542"
       },
       {
@@ -90,7 +57,7 @@
         "author": "鱼沉晚舟",
         "reads": "19万",
         "intro": "他叫林炎，一个被开除军籍的杀人犯。 她叫盼盼，一个没人要的赔钱货。 那天，林炎把她从猪圈里抱出来，她轻得像片枯叶，浑身是伤，却死死攥着一张磨损的照片。 那是他的兄弟。 也是她的父亲。 “叔叔，你会像爸爸一样，不要我了吗？” 夜里，盼盼蜷缩在角落，梦呓中带着哭腔。 林炎擦掉她脸上的污迹，第一次笨拙地露出一个笑。 不，孩子。 从今天起，所有让你哭的人，叔叔都会让他们…永远哭不出来。 他用前半生保家卫国。 他用后半生，只守护盼盼。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0536012d8c84f11181ec2040a1f5a0d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=wHW8AmxaSxfY0XnkH1v7tqg13G0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0536012d8c84f11181ec2040a1f5a0d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=vFBiBrh%2F%2FZtpoBWMP8rzOwxQU08%3D",
         "url": "https://fanqienovel.com/page/7596370684335361048"
       },
       {
@@ -98,15 +65,15 @@
         "author": "花纸桃",
         "reads": "11.4万",
         "intro": "两年前，林风带队去国外执行任务，却遭到内部出卖，导致袍泽全部战死，只剩他一人重伤潜回国内，成为了捡废品度日的濒死废人。可让林风没想到的是，纵然是已经成为了废人，还是逃不过被逼着结婚领证……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofeca822baa63d1baf74aa65808987306~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=9NY1UEu9dGSR33selwVCN%2FLAFqA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofeca822baa63d1baf74aa65808987306~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ogtLAA4c%2BGootx2e7YjNrCnThxw%3D",
         "url": "https://fanqienovel.com/page/7649291620185017369"
       },
       {
         "title": "狂枭：地府无渡",
         "author": "天九白鸦",
-        "reads": "9.7万",
+        "reads": "9.6万",
         "intro": "【杀手】+【雇佣兵】+【黑道】 创【地府】，猎群煞。 麾下百大王座征战四方，只为成就世间巅峰。 杀手，雇佣兵，黑道，天下之大， 我名周渡，只杀....不渡！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acb3213bc6a2fe2edb96655ed9c8d38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=swYPe4IqVW9muNd%2FIduF75X4W0g%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acb3213bc6a2fe2edb96655ed9c8d38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=88yd4ATXlH1HYfj6QYVuFSi19Sk%3D",
         "url": "https://fanqienovel.com/page/7498044578683948094"
       },
       {
@@ -114,7 +81,7 @@
         "author": "我才不会深情",
         "reads": "9万",
         "intro": "赘婿+逆袭+神医+无敌+无脑爽+玄学 一场车祸，带走了老实人林远的生命，却让他意外获得了祖传的无上医道。 当他再次醒来，已不再是那个无牵无挂的孤儿，而是借尸还魂，成为了别人的“丈夫”。 面对复杂的家庭关系，和名义上对自己冷淡疏离的妻子，以及真心疼爱这具身体原主的岳父岳母，林远陷入了沉思。 既然接管了这具身体，那原主的遗憾，他来弥补，原主的恩情，他来偿还！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79844b83fe932ecf3d486916cf0343d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=ytYrxiUtzaUVBvRvDRXu6i50QCc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79844b83fe932ecf3d486916cf0343d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ecJbeCQXuZ4mZZSEypCIrN%2FPE74%3D",
         "url": "https://fanqienovel.com/page/7639662469333388313"
       },
       {
@@ -122,15 +89,15 @@
         "author": "权手",
         "reads": "8.8万",
         "intro": "（纯都市+非无敌+多女主+超爽剧情） 改编短剧：《龙王出山，冷艳总裁爱上我》 他是令各方大佬闻风丧胆的撒旦大帝！ 因厌倦了地下世界的生活，低调回归都市。 没想到老头子居然给他订了一门亲事。 堂堂七尺男儿，怎能向包办婚姻妥协？ 那么，一切就从退婚开始吧…",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e3f6c6b4eb359464dea42782f3e5b6a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=TrrSxB7f9amUUdXNwC6NtIzE2Ug%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e3f6c6b4eb359464dea42782f3e5b6a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=pomobOsveJZCvIPJ90CkshFhK%2Bw%3D",
         "url": "https://fanqienovel.com/page/7110558716490943524"
       },
       {
         "title": "战神奶爸",
         "author": "方寸山",
-        "reads": "7.8万",
+        "reads": "7.9万",
         "intro": "【完结精品，一爽到底】 当他走出监狱的那一刻，整个世界都要为之颤抖！ 他身负血海深仇，必将掀起腥风血雨！ 那些欺骗我的人，背叛我的人，伤害我的人，你们怕了吗？ 别怕… 我是不会放过你们的！！！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob17be204e19fcd03233209ad8e1a21b6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=jHCtULcRveBoox2ghztLD75n7d0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob17be204e19fcd03233209ad8e1a21b6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=E%2Bsvqv7PQ0a4QS%2B6OvfEQu6mq9I%3D",
         "url": "https://fanqienovel.com/page/6795361988357655565"
       },
       {
@@ -138,7 +105,7 @@
         "author": "写封情书给自己",
         "reads": "7.6万",
         "intro": "（不当赘婿，不当窝囊废。） 陈平出生就被陈家保姆将他和保姆儿子调包，又被保姆卖到外地山区，整整二十六流浪在外。 本以为找到亲人，能弥补二十六年缺失的爱，却没想到与自己血脉相连的父母和亲姐把仇人的儿子当宝，把亲生的儿子当草。 既然你们喜欢一个假货，都觉得我不过只是一个在外流浪二十六年的废物，那我不装了，我真正的身份是大夏皇朝唯一真神。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1665f286eb29ab24fbaf0caf8356d1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=3lYCek1jaubJaJid9O1%2F6rHjiyo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1665f286eb29ab24fbaf0caf8356d1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ZQHh0AWL3aWVs8Xt84DnhA2blcQ%3D",
         "url": "https://fanqienovel.com/page/7638433452798266392"
       },
       {
@@ -146,7 +113,7 @@
         "author": "开心快乐的繁星",
         "reads": "7.3万",
         "intro": "【无绿帽+追夫火葬场+全家后悔流+极致清醒+女二上位+先虐后爽+疯狂打脸】 魏岩和老婆沈薇从小一起长大，青梅竹马，恩爱甜蜜。 可惜，结婚一年后，沈薇被亲生父母找到，摇身一跃成为了豪门千金。 她开始嫌弃他的出身，对他各种挑剔，不仅分房不让他碰，还和男绿茶眉来眼去，出双入对，当众拥吻。 魏岩果断离婚再娶。 同时，真实身份也就此曝光。 原来他是京圈太子爷，顶级豪门，沈家在他眼里不过是蝼蚁而已。 沈薇得知真相，亲眼看着他用曾经对她的方式，去对新妻子各种呵护疼爱。 尤其让她心碎的是，那女人还是她的死对头。 那一刻，她终于清醒了。 开始疯狂追夫。 雨夜，她浑身湿透，跪在豪车前： “老公，我错了，求你不要扔下我，好不好？” 可惜。 魏岩不会给她机会了： “你只是前妻而已，赶紧滚吧，免得打扰我老婆养胎。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o730a164b217d922c86b36ab5b3415127~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=H3I7OSQMNHoNX1%2FqwdJcdRSOqSY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o730a164b217d922c86b36ab5b3415127~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=pVq1XZpaWlH%2B4erdqszZLVGVJa8%3D",
         "url": "https://fanqienovel.com/page/7678552380601797694"
       },
       {
@@ -154,7 +121,7 @@
         "author": "否去泰来",
         "reads": "7.2万",
         "intro": "林辰本是服役七年的特战兵王，手握赫赫战功，却鲜少踏足故乡。 年少定下的亲事，竟以一纸退婚书，寄到了军营。 “既然不稀罕，那这婚，我便退了！” 褪去军装，锋芒不减。昔日兵王，在都市重新定位，商海布局，黑道扫平，尔虞我诈，魑魅魍魉，全被他玩弄于股掌之间...",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe7ca469997121288454a9f55d6e0f7a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=kASF8PSSEM1qUpOraiu8zjSP6oI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe7ca469997121288454a9f55d6e0f7a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=ZxCZK0m7oRQRh1V%2FNq8wpLpQiNk%3D",
         "url": "https://fanqienovel.com/page/7618887714363935806"
       },
       {
@@ -162,15 +129,15 @@
         "author": "阿狸玩球球",
         "reads": "6.8万",
         "intro": "北境零下四十度的雪夜，他刚歼灭一支敌军精锐，却收到一封退婚书。 五年前，叶家濒临破产，是林家三千万救他们于水火，两家定下婚约。五年后，叶家身家百亿，一纸退婚书外加十万块\"两清\"。 订婚宴上，新女婿把钱扔在他脚下，全场哄笑。 没人知道——这个穿旧军装的退伍兵，是让敌国闻风丧胆的北境龙帅。一个电话，百万雄师为他赴汤蹈火。 \"今天在座的每一个人都记住。\"他转身离去。 从此，江南变天。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac816c3a828a9b94fe794aea77545b76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=oql3HYYw8eAekqwFgellnevpyP0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac816c3a828a9b94fe794aea77545b76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=%2BVIxtfyBZKOgsLMqr3dTvyL55Q4%3D",
         "url": "https://fanqienovel.com/page/7610730647287516222"
       },
       {
         "title": "这个杀手是赘婿",
         "author": "雨夜徒步",
-        "reads": "6.1万",
+        "reads": "6.2万",
         "intro": "黑暗世界的杀手之王，狼组织的首领‘狼王’，一次任务失败，他受重伤回到华夏。 为了调查父母生世背景和完成父亲遗志，他成为了冯家一名上门女婿。 如今他不在是狼王，而是江浩。 曾经的‘狼王’，一年前被黑暗世界宣布任务失败而陨落，而现在的江浩隐匿狼王身份在都市之内展开了疯狂的复仇和杀戮",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ac49e6baf20735f65cbfd37685d902c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=lidxPdnnAlXrAwkZV188p2F8vqU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ac49e6baf20735f65cbfd37685d902c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=sY37Wf744EsDoIPUyq4svKWAgOU%3D",
         "url": "https://fanqienovel.com/page/7380258546882989118"
       },
       {
@@ -178,7 +145,7 @@
         "author": "树下揍猫",
         "reads": "6万",
         "intro": "【军旅+特种兵+轻松+热血+搞笑】 林辉意外重生，成了一名超级纨绔。 父亲和哥哥是部队大佬，母亲是集团董事长。 家里条件这么好，林辉想摆烂当条咸鱼，应该没问题吧？ 就在他期待过上摆烂生活的时候，却被父亲送去入伍，必须满两年才行。 两年后退伍出来，随便他干什么。 林辉铁了心想当个纨绔：“不就两年吗，忍忍就过去了！” 出来以后，他要当最潇洒的男人！ 可进了连队，林辉竟然所有成绩全部拔尖。 射击第一，跑步第一，战术同样第一。 没多久就拿了比武总冠军。 直到那一天，林辉戴着闪闪将星，出现在电视画面里，老爹彻底被震惊了。 “这不是我儿子吗？他明明是个纨绔，怎么还超越我了！” 林辉表示很无奈：“我明明只想当条咸鱼，怎么越变越强了……”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85a2904dd29440c3f766d8cb11772382~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=rRkPd%2BRD%2FoBwJGtjWap3QFXVZtw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85a2904dd29440c3f766d8cb11772382~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=nIWky9GdMhmtVp05gv6eWbSj9w0%3D",
         "url": "https://fanqienovel.com/page/7189201032553958440"
       },
       {
@@ -186,7 +153,7 @@
         "author": "辰星远眺",
         "reads": "6万",
         "intro": "【战神出狱 | 十年冤狱 | 兄弟背叛 | 继承百亿 | 佣兵之王 | 特种兵 | 狱中称王 | 极致复仇 | 权谋打脸 | 双强CP | 都市爽文】 出狱那天，所有狱警都松了口气。 因为这座重刑犯监狱的\"地狱之王\"，终于要走了。 他叫秦烈，十年前是华夏最强特种兵，却被最信任的兄弟一脚踹进了监狱。 十年冤狱，他本该满腔愤怒。 但当他走出监狱大门那一刻，他脸上只有冰冷的笑容。 因为三天前，一个神秘老人在狱中找到秦烈，给了他一份\"礼物\"—— 一个掌控着五千名精锐雇佣兵的全球顶级组织，市值百亿美元的地下帝国！ 李卓，你还记得十年前，你是怎么在法庭上指证我的吗？ 你现在当上了大官，住着豪宅，开着豪车，是不是觉得自己赢了？ 可你不知道，我现在手握的力量，足以让你们整个家族在一夜之间灰飞烟灭！ 这场游戏，才刚刚开始。 而这一次，规则由我来定！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b713763666ff35084e7eccde2bceaba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=n%2B6Ah314rXotuq9MjzuRJ1M2j1o%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b713763666ff35084e7eccde2bceaba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=WvVJvd1t%2FwPBKeeVGS7mg9xJDQ0%3D",
         "url": "https://fanqienovel.com/page/7570003084441570329"
       },
       {
@@ -194,7 +161,7 @@
         "author": "苏生奈何",
         "reads": "5.9万",
         "intro": "十年前，林缺被人陷害，锒铛入狱。 十年后，他携绝世医术与一身通天本领，狂龙出狱！ 本想一门心思报仇，奈何实力不允许。 豪门大佬花重金求他续命，绝世高手跪求他收留。 甚至连高冷女总裁、青梅竹马都排着队要给他生猴子。 面对众人的跪舔，林缺淡淡道：“我早说过，这世上没有我治不好的病，也没有我打不了的脸。” 别惹我，惹急了，连阎王爷的面子我都不给！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of26e9ffd146a186a14feb899ae302291~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=OvKgY7rFLrIOAMFEJvWaidPFb8M%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of26e9ffd146a186a14feb899ae302291~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=Lts0NgBflEJ8maPT8FIPnVmBC2c%3D",
         "url": "https://fanqienovel.com/page/7617874343200050238"
       },
       {
@@ -202,7 +169,7 @@
         "author": "写封情书给自己",
         "reads": "5.7万",
         "intro": "（单女主，都市日常，商战，无敌高手，军事战争等题材。）各位看官老爷们，本书全新剧情，前期家庭亲情，中期商业斗争，后期高燃大战！ 不无脑，不修仙，不装，不水……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o280bee25026ff9e77dc42f37467bf724~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=1YFuf4wFCIWdOTpttINC3V0ycOw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o280bee25026ff9e77dc42f37467bf724~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=PveHPEJeqqWhxe2OKqHZWaeRW%2BM%3D",
         "url": "https://fanqienovel.com/page/7299787947941825548"
       },
       {
@@ -210,7 +177,7 @@
         "author": "椒盐榔头",
         "reads": "5.5万",
         "intro": "“作为特等功臣，传奇兵王，最年轻的将军，能分享一下您的成功秘诀吗？” 　　“不谈恋爱。” 　　“您是说不为爱情牵挂，不被情感左右，一心建功立业报效祖国，是这个意思吗？” 　　“没错！” 　　第二天，秦风看着报纸，一口老血差点喷出来。 　　“作为特等功臣，传奇兵王，您能分享一下成功秘诀吗？” 　　“多谈恋爱。” 　　“您是说，是爱情激励你奋力前行，披荆斩棘，帮助你克服重重难关，一路踏上巅峰的。您觉得，情侣之间相互扶持更容易获得成功，是这个意思吗？” 　　“没错！” 　　因为这段采访，年轻人踊跃报名参军，国内结婚率和生育率呈现井喷式增长，其中军婚比重占大多数.....",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oedb5cebb890c46885d0d7fe4ddf50b89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=ZhFUWCcUARK1z4rngt%2BAuamP%2F2Y%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oedb5cebb890c46885d0d7fe4ddf50b89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=v%2B1O4d6655kJIcyqCNahjMXgRxc%3D",
         "url": "https://fanqienovel.com/page/7380223334908185662"
       },
       {
@@ -218,7 +185,7 @@
         "author": "平凡的小鸟",
         "reads": "5.3万",
         "intro": "新作品出炉,大家可以前往番茄小说阅读我的作品哦,希望大家能够喜欢,你们的关注是我写作的动力,我会努力讲好每个故事!",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe55b5320afc2ece0117376508d0be3dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=g0ut0qRj76ZV0eVhITfgu%2Fbm%2F3o%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe55b5320afc2ece0117376508d0be3dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=RdighLbXaX7ERZ0nvz%2FVh5quzh4%3D",
         "url": "https://fanqienovel.com/page/7575047945465121817"
       }
     ]
@@ -227,68 +194,35 @@
     {
       "name": "战神赘婿",
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
-        "new_books": [
-          "身份曝光：前妻跪求复合"
-        ],
-        "dropped_books": [
-          {
-            "title": "退伍上大学，教官竟是我带的兵",
-            "intro": "陆星野，夏国最神秘特种部队的少年总教官，代号暴君！ 因常年执行地狱级任务，身体濒临极限，被军部强令退役，伪装成普通大一新生修养身心。 本以为能安稳体验大学生活，谁知开学军训，碰上了号称全军区最凶残的魔"
-          }
-        ],
-        "top_risers": [
-          {
-            "title": "你们选假儿子，断亲后悔干什么",
-            "change": "+3"
-          },
-          {
-            "title": "从零开始，打造华夏首支特种部队",
-            "change": "+1"
-          },
-          {
-            "title": "入赘三年，神医身份瞒不住了",
-            "change": "+1"
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "被退婚后，兵王身份藏不住了",
-            "change": "-2"
-          },
-          {
-            "title": "入狱五年，归来仍是大佬",
-            "change": "-1"
-          },
-          {
-            "title": "龙王出山，冷艳总裁爱上我",
-            "change": "-1"
-          }
-        ],
+        "new_count": 0,
+        "dropped_count": 0,
+        "new_books": [],
+        "dropped_books": [],
+        "top_risers": [],
+        "top_fallers": [],
         "reads_growth": [
           {
-            "title": "你们选假儿子，断亲后悔干什么",
-            "growth": "+1.4万"
-          },
-          {
-            "title": "领证三天，我被未婚妻杀死",
-            "growth": "+8000"
-          },
-          {
             "title": "从零开始，打造华夏首支特种部队",
-            "growth": "+6000"
+            "growth": "+4000"
+          },
+          {
+            "title": "战神奶爸",
+            "growth": "+1000"
+          },
+          {
+            "title": "这个杀手是赘婿",
+            "growth": "+1000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《退伍上大学，教官竟是我带的兵》）；《你们选假儿子，断亲后悔干什么》排名上升+3位；《你们选假儿子，断亲后悔干什么》阅读量+1.4万。"
+        "summary": "《从零开始，打造华夏首支特种部队》阅读量+4000。"
       },
       "books": [
         {
           "title": "从零开始，打造华夏首支特种部队",
           "author": "KID大魔王",
-          "reads": "25.3万",
+          "reads": "25.7万",
           "intro": "一场决定军区未来的秘密会议上，23岁的作训参谋沈飞突然起身，当着所有首长的面放出一句狠话： “给我一个月，我还你们一支领先全世界的特种部队！！！” 没人相信一个整天坐办公室的上尉，真懂什么叫特种作战。 可接下来，沈飞从几十万官兵中挑出的，却全是别人眼里的怪胎。 喂猪的神枪手、修车的爆破天才、能隔墙听声的山里兵…… 地狱周、实弹营救、潜入敌船、境外追凶！ 当这十三个人一次次完成不可能的任务，当各国精锐在他们面前接连折戟，所有人才终于明白。 沈飞练出的是一把出鞘之后，必令敌人胆寒的利剑！ 他们的代号叫做————南国利剑！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb3627034e9caa5d517863fceb4e95cb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=A7fxpplC99TJWemjdjiCCqNJBys%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofb3627034e9caa5d517863fceb4e95cb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=z9%2F%2B4oQ%2FO2MneHP6n4helPBJlW4%3D",
           "url": "https://fanqienovel.com/page/7434480377638439960"
         },
         {
@@ -296,7 +230,7 @@
           "author": "梭罗果",
           "reads": "24.1万",
           "intro": "五年前，遭家族陷害，叶峰锒铛入狱，母亲也因此被害身死，所有人都给他冠上罪犯的名号，他却带着军神的荣光强势归来。 　　有恩报恩，有仇报仇。 　　他的归来，整个世界都要为之颤抖，那些陷害他的仇人、残害母亲的凶手，必将付出血的代价。 　　回归到熟悉的都市，邻居欺他无能，家里的房子被占，叶峰雷霆扫灭。 　　当一个小女孩站在他面前，叫一声爸爸的时候，叶峰心都要碎了。 　　 当看到女儿在舅舅家族中受尽欺辱，被殴打辱骂，叶峰的怒火让整片天都颤抖起来...........",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4e7762f31d406bca5f9eb00637981b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=p%2F7kQiUqhU1ft21VZRV6Z4oajOs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4e7762f31d406bca5f9eb00637981b7a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=T9vVRSiMx0uy6G87ZJXYg986%2FQM%3D",
           "url": "https://fanqienovel.com/page/7189544077984009277"
         },
         {
@@ -304,7 +238,7 @@
           "author": "衣冠南渡0",
           "reads": "22.6万",
           "intro": "曾是绝代天骄，却遭挚爱构陷，蒙冤入狱七年！ 七年光阴，仇敌蚕食他家族产业，至亲接连惨死，一双妹妹被卖到缅北，生死未知。 世人都以为他早已死在狱中，谁能想到，这七年炼狱，他蜕变为执掌无上力量的真龙！ 刑满出狱，龙出囚笼，全球为之轰动。 昔日所有仇怨，他会一一清算，血债血偿！ “准备好颤抖了吗？我的复仇，才刚刚开始。” （卖点——蒙冤入狱七年的绝代天骄，出狱化身真龙，横扫仇敌，营救流落缅北的妹妹，开启滔天复仇！）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20de2fe384862da2fab97d5a3e21a48c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=l9ONaseM6t7fCpNzpoK6Zdb7T5E%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o20de2fe384862da2fab97d5a3e21a48c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=9FUjxVKQZrc8mzclPTA%2Ft8Gx%2FjU%3D",
           "url": "https://fanqienovel.com/page/7591492894649748542"
         },
         {
@@ -312,7 +246,7 @@
           "author": "鱼沉晚舟",
           "reads": "19万",
           "intro": "他叫林炎，一个被开除军籍的杀人犯。 她叫盼盼，一个没人要的赔钱货。 那天，林炎把她从猪圈里抱出来，她轻得像片枯叶，浑身是伤，却死死攥着一张磨损的照片。 那是他的兄弟。 也是她的父亲。 “叔叔，你会像爸爸一样，不要我了吗？” 夜里，盼盼蜷缩在角落，梦呓中带着哭腔。 林炎擦掉她脸上的污迹，第一次笨拙地露出一个笑。 不，孩子。 从今天起，所有让你哭的人，叔叔都会让他们…永远哭不出来。 他用前半生保家卫国。 他用后半生，只守护盼盼。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0536012d8c84f11181ec2040a1f5a0d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=wHW8AmxaSxfY0XnkH1v7tqg13G0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0536012d8c84f11181ec2040a1f5a0d3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=vFBiBrh%2F%2FZtpoBWMP8rzOwxQU08%3D",
           "url": "https://fanqienovel.com/page/7596370684335361048"
         },
         {
@@ -320,15 +254,15 @@
           "author": "花纸桃",
           "reads": "11.4万",
           "intro": "两年前，林风带队去国外执行任务，却遭到内部出卖，导致袍泽全部战死，只剩他一人重伤潜回国内，成为了捡废品度日的濒死废人。可让林风没想到的是，纵然是已经成为了废人，还是逃不过被逼着结婚领证……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofeca822baa63d1baf74aa65808987306~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=9NY1UEu9dGSR33selwVCN%2FLAFqA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofeca822baa63d1baf74aa65808987306~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ogtLAA4c%2BGootx2e7YjNrCnThxw%3D",
           "url": "https://fanqienovel.com/page/7649291620185017369"
         },
         {
           "title": "狂枭：地府无渡",
           "author": "天九白鸦",
-          "reads": "9.7万",
+          "reads": "9.6万",
           "intro": "【杀手】+【雇佣兵】+【黑道】 创【地府】，猎群煞。 麾下百大王座征战四方，只为成就世间巅峰。 杀手，雇佣兵，黑道，天下之大， 我名周渡，只杀....不渡！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acb3213bc6a2fe2edb96655ed9c8d38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=swYPe4IqVW9muNd%2FIduF75X4W0g%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acb3213bc6a2fe2edb96655ed9c8d38~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=88yd4ATXlH1HYfj6QYVuFSi19Sk%3D",
           "url": "https://fanqienovel.com/page/7498044578683948094"
         },
         {
@@ -336,7 +270,7 @@
           "author": "我才不会深情",
           "reads": "9万",
           "intro": "赘婿+逆袭+神医+无敌+无脑爽+玄学 一场车祸，带走了老实人林远的生命，却让他意外获得了祖传的无上医道。 当他再次醒来，已不再是那个无牵无挂的孤儿，而是借尸还魂，成为了别人的“丈夫”。 面对复杂的家庭关系，和名义上对自己冷淡疏离的妻子，以及真心疼爱这具身体原主的岳父岳母，林远陷入了沉思。 既然接管了这具身体，那原主的遗憾，他来弥补，原主的恩情，他来偿还！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79844b83fe932ecf3d486916cf0343d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=ytYrxiUtzaUVBvRvDRXu6i50QCc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o79844b83fe932ecf3d486916cf0343d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ecJbeCQXuZ4mZZSEypCIrN%2FPE74%3D",
           "url": "https://fanqienovel.com/page/7639662469333388313"
         },
         {
@@ -344,15 +278,15 @@
           "author": "权手",
           "reads": "8.8万",
           "intro": "（纯都市+非无敌+多女主+超爽剧情） 改编短剧：《龙王出山，冷艳总裁爱上我》 他是令各方大佬闻风丧胆的撒旦大帝！ 因厌倦了地下世界的生活，低调回归都市。 没想到老头子居然给他订了一门亲事。 堂堂七尺男儿，怎能向包办婚姻妥协？ 那么，一切就从退婚开始吧…",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e3f6c6b4eb359464dea42782f3e5b6a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=TrrSxB7f9amUUdXNwC6NtIzE2Ug%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e3f6c6b4eb359464dea42782f3e5b6a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=pomobOsveJZCvIPJ90CkshFhK%2Bw%3D",
           "url": "https://fanqienovel.com/page/7110558716490943524"
         },
         {
           "title": "战神奶爸",
           "author": "方寸山",
-          "reads": "7.8万",
+          "reads": "7.9万",
           "intro": "【完结精品，一爽到底】 当他走出监狱的那一刻，整个世界都要为之颤抖！ 他身负血海深仇，必将掀起腥风血雨！ 那些欺骗我的人，背叛我的人，伤害我的人，你们怕了吗？ 别怕… 我是不会放过你们的！！！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob17be204e19fcd03233209ad8e1a21b6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=jHCtULcRveBoox2ghztLD75n7d0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob17be204e19fcd03233209ad8e1a21b6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=E%2Bsvqv7PQ0a4QS%2B6OvfEQu6mq9I%3D",
           "url": "https://fanqienovel.com/page/6795361988357655565"
         },
         {
@@ -360,7 +294,7 @@
           "author": "写封情书给自己",
           "reads": "7.6万",
           "intro": "（不当赘婿，不当窝囊废。） 陈平出生就被陈家保姆将他和保姆儿子调包，又被保姆卖到外地山区，整整二十六流浪在外。 本以为找到亲人，能弥补二十六年缺失的爱，却没想到与自己血脉相连的父母和亲姐把仇人的儿子当宝，把亲生的儿子当草。 既然你们喜欢一个假货，都觉得我不过只是一个在外流浪二十六年的废物，那我不装了，我真正的身份是大夏皇朝唯一真神。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1665f286eb29ab24fbaf0caf8356d1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941522&x-signature=3lYCek1jaubJaJid9O1%2F6rHjiyo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1665f286eb29ab24fbaf0caf8356d1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989548&x-signature=ZQHh0AWL3aWVs8Xt84DnhA2blcQ%3D",
           "url": "https://fanqienovel.com/page/7638433452798266392"
         },
         {
@@ -368,7 +302,7 @@
           "author": "开心快乐的繁星",
           "reads": "7.3万",
           "intro": "【无绿帽+追夫火葬场+全家后悔流+极致清醒+女二上位+先虐后爽+疯狂打脸】 魏岩和老婆沈薇从小一起长大，青梅竹马，恩爱甜蜜。 可惜，结婚一年后，沈薇被亲生父母找到，摇身一跃成为了豪门千金。 她开始嫌弃他的出身，对他各种挑剔，不仅分房不让他碰，还和男绿茶眉来眼去，出双入对，当众拥吻。 魏岩果断离婚再娶。 同时，真实身份也就此曝光。 原来他是京圈太子爷，顶级豪门，沈家在他眼里不过是蝼蚁而已。 沈薇得知真相，亲眼看着他用曾经对她的方式，去对新妻子各种呵护疼爱。 尤其让她心碎的是，那女人还是她的死对头。 那一刻，她终于清醒了。 开始疯狂追夫。 雨夜，她浑身湿透，跪在豪车前： “老公，我错了，求你不要扔下我，好不好？” 可惜。 魏岩不会给她机会了： “你只是前妻而已，赶紧滚吧，免得打扰我老婆养胎。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o730a164b217d922c86b36ab5b3415127~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=H3I7OSQMNHoNX1%2FqwdJcdRSOqSY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o730a164b217d922c86b36ab5b3415127~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=pVq1XZpaWlH%2B4erdqszZLVGVJa8%3D",
           "url": "https://fanqienovel.com/page/7678552380601797694"
         },
         {
@@ -376,7 +310,7 @@
           "author": "否去泰来",
           "reads": "7.2万",
           "intro": "林辰本是服役七年的特战兵王，手握赫赫战功，却鲜少踏足故乡。 年少定下的亲事，竟以一纸退婚书，寄到了军营。 “既然不稀罕，那这婚，我便退了！” 褪去军装，锋芒不减。昔日兵王，在都市重新定位，商海布局，黑道扫平，尔虞我诈，魑魅魍魉，全被他玩弄于股掌之间...",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe7ca469997121288454a9f55d6e0f7a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=kASF8PSSEM1qUpOraiu8zjSP6oI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe7ca469997121288454a9f55d6e0f7a8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=ZxCZK0m7oRQRh1V%2FNq8wpLpQiNk%3D",
           "url": "https://fanqienovel.com/page/7618887714363935806"
         },
         {
@@ -384,15 +318,15 @@
           "author": "阿狸玩球球",
           "reads": "6.8万",
           "intro": "北境零下四十度的雪夜，他刚歼灭一支敌军精锐，却收到一封退婚书。 五年前，叶家濒临破产，是林家三千万救他们于水火，两家定下婚约。五年后，叶家身家百亿，一纸退婚书外加十万块\"两清\"。 订婚宴上，新女婿把钱扔在他脚下，全场哄笑。 没人知道——这个穿旧军装的退伍兵，是让敌国闻风丧胆的北境龙帅。一个电话，百万雄师为他赴汤蹈火。 \"今天在座的每一个人都记住。\"他转身离去。 从此，江南变天。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac816c3a828a9b94fe794aea77545b76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=oql3HYYw8eAekqwFgellnevpyP0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oac816c3a828a9b94fe794aea77545b76~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=%2BVIxtfyBZKOgsLMqr3dTvyL55Q4%3D",
           "url": "https://fanqienovel.com/page/7610730647287516222"
         },
         {
           "title": "这个杀手是赘婿",
           "author": "雨夜徒步",
-          "reads": "6.1万",
+          "reads": "6.2万",
           "intro": "黑暗世界的杀手之王，狼组织的首领‘狼王’，一次任务失败，他受重伤回到华夏。 为了调查父母生世背景和完成父亲遗志，他成为了冯家一名上门女婿。 如今他不在是狼王，而是江浩。 曾经的‘狼王’，一年前被黑暗世界宣布任务失败而陨落，而现在的江浩隐匿狼王身份在都市之内展开了疯狂的复仇和杀戮",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ac49e6baf20735f65cbfd37685d902c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=lidxPdnnAlXrAwkZV188p2F8vqU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2ac49e6baf20735f65cbfd37685d902c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=sY37Wf744EsDoIPUyq4svKWAgOU%3D",
           "url": "https://fanqienovel.com/page/7380258546882989118"
         },
         {
@@ -400,7 +334,7 @@
           "author": "树下揍猫",
           "reads": "6万",
           "intro": "【军旅+特种兵+轻松+热血+搞笑】 林辉意外重生，成了一名超级纨绔。 父亲和哥哥是部队大佬，母亲是集团董事长。 家里条件这么好，林辉想摆烂当条咸鱼，应该没问题吧？ 就在他期待过上摆烂生活的时候，却被父亲送去入伍，必须满两年才行。 两年后退伍出来，随便他干什么。 林辉铁了心想当个纨绔：“不就两年吗，忍忍就过去了！” 出来以后，他要当最潇洒的男人！ 可进了连队，林辉竟然所有成绩全部拔尖。 射击第一，跑步第一，战术同样第一。 没多久就拿了比武总冠军。 直到那一天，林辉戴着闪闪将星，出现在电视画面里，老爹彻底被震惊了。 “这不是我儿子吗？他明明是个纨绔，怎么还超越我了！” 林辉表示很无奈：“我明明只想当条咸鱼，怎么越变越强了……”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85a2904dd29440c3f766d8cb11772382~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=rRkPd%2BRD%2FoBwJGtjWap3QFXVZtw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o85a2904dd29440c3f766d8cb11772382~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=nIWky9GdMhmtVp05gv6eWbSj9w0%3D",
           "url": "https://fanqienovel.com/page/7189201032553958440"
         },
         {
@@ -408,7 +342,7 @@
           "author": "辰星远眺",
           "reads": "6万",
           "intro": "【战神出狱 | 十年冤狱 | 兄弟背叛 | 继承百亿 | 佣兵之王 | 特种兵 | 狱中称王 | 极致复仇 | 权谋打脸 | 双强CP | 都市爽文】 出狱那天，所有狱警都松了口气。 因为这座重刑犯监狱的\"地狱之王\"，终于要走了。 他叫秦烈，十年前是华夏最强特种兵，却被最信任的兄弟一脚踹进了监狱。 十年冤狱，他本该满腔愤怒。 但当他走出监狱大门那一刻，他脸上只有冰冷的笑容。 因为三天前，一个神秘老人在狱中找到秦烈，给了他一份\"礼物\"—— 一个掌控着五千名精锐雇佣兵的全球顶级组织，市值百亿美元的地下帝国！ 李卓，你还记得十年前，你是怎么在法庭上指证我的吗？ 你现在当上了大官，住着豪宅，开着豪车，是不是觉得自己赢了？ 可你不知道，我现在手握的力量，足以让你们整个家族在一夜之间灰飞烟灭！ 这场游戏，才刚刚开始。 而这一次，规则由我来定！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b713763666ff35084e7eccde2bceaba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=n%2B6Ah314rXotuq9MjzuRJ1M2j1o%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b713763666ff35084e7eccde2bceaba~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=WvVJvd1t%2FwPBKeeVGS7mg9xJDQ0%3D",
           "url": "https://fanqienovel.com/page/7570003084441570329"
         },
         {
@@ -416,7 +350,7 @@
           "author": "苏生奈何",
           "reads": "5.9万",
           "intro": "十年前，林缺被人陷害，锒铛入狱。 十年后，他携绝世医术与一身通天本领，狂龙出狱！ 本想一门心思报仇，奈何实力不允许。 豪门大佬花重金求他续命，绝世高手跪求他收留。 甚至连高冷女总裁、青梅竹马都排着队要给他生猴子。 面对众人的跪舔，林缺淡淡道：“我早说过，这世上没有我治不好的病，也没有我打不了的脸。” 别惹我，惹急了，连阎王爷的面子我都不给！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of26e9ffd146a186a14feb899ae302291~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=OvKgY7rFLrIOAMFEJvWaidPFb8M%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of26e9ffd146a186a14feb899ae302291~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=Lts0NgBflEJ8maPT8FIPnVmBC2c%3D",
           "url": "https://fanqienovel.com/page/7617874343200050238"
         },
         {
@@ -424,7 +358,7 @@
           "author": "写封情书给自己",
           "reads": "5.7万",
           "intro": "（单女主，都市日常，商战，无敌高手，军事战争等题材。）各位看官老爷们，本书全新剧情，前期家庭亲情，中期商业斗争，后期高燃大战！ 不无脑，不修仙，不装，不水……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o280bee25026ff9e77dc42f37467bf724~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=1YFuf4wFCIWdOTpttINC3V0ycOw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o280bee25026ff9e77dc42f37467bf724~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=PveHPEJeqqWhxe2OKqHZWaeRW%2BM%3D",
           "url": "https://fanqienovel.com/page/7299787947941825548"
         },
         {
@@ -432,7 +366,7 @@
           "author": "椒盐榔头",
           "reads": "5.5万",
           "intro": "“作为特等功臣，传奇兵王，最年轻的将军，能分享一下您的成功秘诀吗？” 　　“不谈恋爱。” 　　“您是说不为爱情牵挂，不被情感左右，一心建功立业报效祖国，是这个意思吗？” 　　“没错！” 　　第二天，秦风看着报纸，一口老血差点喷出来。 　　“作为特等功臣，传奇兵王，您能分享一下成功秘诀吗？” 　　“多谈恋爱。” 　　“您是说，是爱情激励你奋力前行，披荆斩棘，帮助你克服重重难关，一路踏上巅峰的。您觉得，情侣之间相互扶持更容易获得成功，是这个意思吗？” 　　“没错！” 　　因为这段采访，年轻人踊跃报名参军，国内结婚率和生育率呈现井喷式增长，其中军婚比重占大多数.....",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oedb5cebb890c46885d0d7fe4ddf50b89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=ZhFUWCcUARK1z4rngt%2BAuamP%2F2Y%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oedb5cebb890c46885d0d7fe4ddf50b89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=v%2B1O4d6655kJIcyqCNahjMXgRxc%3D",
           "url": "https://fanqienovel.com/page/7380223334908185662"
         },
         {
@@ -440,7 +374,7 @@
           "author": "平凡的小鸟",
           "reads": "5.3万",
           "intro": "新作品出炉,大家可以前往番茄小说阅读我的作品哦,希望大家能够喜欢,你们的关注是我写作的动力,我会努力讲好每个故事!",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe55b5320afc2ece0117376508d0be3dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796941525&x-signature=g0ut0qRj76ZV0eVhITfgu%2Fbm%2F3o%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe55b5320afc2ece0117376508d0be3dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796989552&x-signature=RdighLbXaX7ERZ0nvz%2FVh5quzh4%3D",
           "url": "https://fanqienovel.com/page/7575047945465121817"
         }
       ]
