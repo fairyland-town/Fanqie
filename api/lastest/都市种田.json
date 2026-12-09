@@ -1,217 +1,226 @@
 {
   "type": "都市种田",
-  "date": "2026-12-08",
-  "prev_date": "2026-12-07",
+  "date": "2026-12-09",
+  "prev_date": "2026-12-08",
   "category": {
     "name": "都市种田",
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
+      "new_count": 2,
+      "dropped_count": 2,
       "new_books": [
-        "让你管食堂，你一天一道国宴？"
+        "诸美相伴，我的互联网大鳄之路",
+        "穿越60带着空间当保安"
       ],
       "dropped_books": [
         {
-          "title": "七零，我的老婆是资本家大小姐",
-          "intro": "【打猎+资本家大小姐媳妇+养娃+致富+单女主】 周文山一头加入到了穿越大军，回到了70年代。 开局被人退了亲！ 刚好，村里下放了一家资本家。 周文山一眼就看中了这家的姑娘，陈婉~ …… 陈婉一家被人诬"
+          "title": "重生后，姐姐非要嫁给我",
+          "intro": "【分刚出，多女主，全程无憋屈爽文】 魏易重生了，从2026年回到了2014年。 　　上辈子他一个平平无奇的街道办副主任，三十岁英年早逝。死因嘛，不太好意思说，反正跟他那个哪儿都完美的老婆姐姐有关。 　"
+        },
+        {
+          "title": "说好不谈恋爱，我成首富你哭什么",
+          "intro": "【漫剧已上，大学校园生活、多女主、世界杯第一桶金、互联网、投资】 叶辰重生了，这一次他不想卷了。 考个魔都顶尖985，让父母好好享受生活，赚点花不完的小钱。 世界杯随便买买，几百万到手。 写个小游戏，"
         }
       ],
       "top_risers": [
         {
-          "title": "全家逼我坐牢，出狱后我不孝了",
+          "title": "重生1956从厂医开始",
           "change": "+3"
+        },
+        {
+          "title": "重生：缔造商业帝国",
+          "change": "+3"
+        },
+        {
+          "title": "重生1993，暗海",
+          "change": "+2"
         }
       ],
       "top_fallers": [
         {
-          "title": "重生1993，暗海",
-          "change": "-3"
+          "title": "让你管食堂，你一天一道国宴？",
+          "change": "-5"
         },
         {
-          "title": "重生1956从厂医开始",
-          "change": "-2"
-        },
-        {
-          "title": "重生02，从天涯网到互联网帝国",
-          "change": "-2"
+          "title": "都重生了谁还混社会",
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "全家逼我坐牢，出狱后我不孝了",
-          "growth": "+2.2万"
+          "growth": "+2.3万"
+        },
+        {
+          "title": "让你管食堂，你一天一道国宴？",
+          "growth": "+1.0万"
         },
         {
           "title": "重生年代：我怎么多了三个前妻",
-          "growth": "+1.1万"
-        },
-        {
-          "title": "说好不谈恋爱，我成首富你哭什么",
-          "growth": "+8000"
+          "growth": "+9000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《七零，我的老婆是资本家大小姐》）；《全家逼我坐牢，出狱后我不孝了》排名上升+3位；《全家逼我坐牢，出狱后我不孝了》阅读量+2.2万。"
+      "summary": "新增2本上榜；2本掉出（《重生后，姐姐非要嫁给我》、《说好不谈恋爱，我成首富你哭什么》）；《重生1956从厂医开始》排名上升+3位；《全家逼我坐牢，出狱后我不孝了》阅读量+2.3万。"
     },
     "books": [
       {
         "title": "重生年代：我怎么多了三个前妻",
         "author": "雨时梅花",
-        "reads": "52.7万",
+        "reads": "53.6万",
         "intro": "已改编短剧【重生70，打猎养娃宠前妻】 【乡村日常】+【年代】+【打猎】+【打鱼】 陈阳重生了，回到了1980年。但他发现很不对劲。 这三个美貌又贤惠的前妻是谁给我娶的？怎么还有三个孩子呢？ 得，看在她们死心塌地跟着我的份上，我就养他们吧。谁让她们真是自己的前妻与孩子呢？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbecf86c1c7458451d474b790819ffb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=2HW%2BLYJJvMHvxZyNNiE%2FZLNy6Z8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbecf86c1c7458451d474b790819ffb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=22FRstAEiuEchhUvO4eL5FqJbB4%3D",
         "url": "https://fanqienovel.com/page/7584014174808706110"
-      },
-      {
-        "title": "重生后，姐姐非要嫁给我",
-        "author": "城区哲学家",
-        "reads": "42.1万",
-        "intro": "【分刚出，多女主，全程无憋屈爽文】 魏易重生了，从2026年回到了2014年。 　　上辈子他一个平平无奇的街道办副主任，三十岁英年早逝。死因嘛，不太好意思说，反正跟他那个哪儿都完美的老婆姐姐有关。 　　重生第一天，未来老婆电话就来了：“来燕京，不来我飞回去绑你。” 　　魏易很慌。他神功还没大成，属性还没刷满，怎么敢挑战大魔王？ 　　于是他决定：先拿世界杯外围盘口搞第一桶金，再闷头练那套能让人脱胎换骨的内家拳。 　　这辈子他要掌握自己的命运，绝不再当那只被薅死的生产队的驴。 　　可未来老婆已经开始倒计时了—— 　　 　　“还有一个月。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o107369875e970b9b5aa4f4c9fd8d9e85~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Nn4OM31WDaHGClt4JlUOkVW0ALc%3D",
-        "url": "https://fanqienovel.com/page/7654057366010219582"
       },
       {
         "title": "年代59：带着傻媳妇去京城",
         "author": "我是铁拐何",
-        "reads": "38.1万",
+        "reads": "38.5万",
         "intro": "(漫剧已上架。) 宁弈从沐足KTV出来， 被一辆酒驾的大运撞到了1959年同名同姓的16岁少年身上。 前身是个好吃懒惰的人，家里也很穷，他父母给他娶了个漂亮的媳妇。 只是这媳妇是傻子，在结婚当天，前身和前身父母因为喝假酒，然后直接没了。 村里为了不让宁弈和他的傻媳妇饿死。 决定让他们小两口去投奔在京城的姐姐。 小两口到京城以后，被开着小车来接他们的姐夫震惊了。 姐姐宁凤告诉他们，姐夫赵成军是轧钢厂的副厂长。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b95fdd7c280b55ad5b00a28ddd9eb6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=zBwQe2C60uKkWXU0P93BPld7f2E%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b95fdd7c280b55ad5b00a28ddd9eb6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=SyIkr1hKfINmyXPoV69Z%2BaeiL9k%3D",
         "url": "https://fanqienovel.com/page/7654484374515092542"
       },
       {
         "title": "归国留洋水货？叫我芯片之父！",
         "author": "这肉有毒",
-        "reads": "31.5万",
+        "reads": "31.2万",
         "intro": "【五十年代+科技强国+学霸】 新世纪青年穿越至1955年的归国留洋学生，成了与钱老同一批邮轮归国者。 原本24人的名单，竟莫名多了他一人。 然而前身这位斯坦福大学的毕业生，实际却是依靠家里捐赠毕业，肚中并无半点学识，已然被米国斩杀线将要斩杀之人，这才积极投身回国，只为混口饭吃。 为了不暴露自己是水货学生，起初在同船轮渡都不敢交流，工作分配也主动要求去工厂。 好在最艰难之际，开启了装备栏系统，真正补足学识！ 从留洋的本专业出发，晶体管，集成电路，芯片，乃至延伸至各个学科。 逐步成为那个时代的院士，未来的的芯片之父，科学奠基人！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob13aaa1957ceaddad00657ba07a18a66~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Gf9TO4Z%2B7OA%2F%2BIfm%2B9lTj%2BigDTw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob13aaa1957ceaddad00657ba07a18a66~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=lmeW5X%2BRpFNk3VqfwsDQonLOU1o%3D",
         "url": "https://fanqienovel.com/page/7623581376586976281"
       },
       {
         "title": "全家逼我坐牢，出狱后我不孝了",
         "author": "喵白",
-        "reads": "27.5万",
+        "reads": "29.8万",
         "intro": "【年代+无系统+无空间+小井胡同+发家致富】 曹为民重生了。 他重生到出狱的那一天。 上辈子，全家人逼他替大哥坐牢，母亲更是跪下求他。 愚孝的他，听从母亲的话，替大哥背了黑锅，蹲了七年的劳改农场。 从劳改农场出来后，家里所有人都视他为累赘。 为了丢弃他，母亲拿了后院寡妇的‘彩礼’，把他入赘到寡妇家，让他替寡妇养家，让寡妇吸血，更是让他供养全家。 辛苦一辈子，他替哥坐牢，帮弟弟凑彩礼，帮妹妹出买房钱，更是帮寡妇养大孩子，可最后却落得孤苦伶仃冻死在桥下的结局。 重生一世，他要报复全家！再过好自己的小日子！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f1b2955d06df9fae42992d68b975d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=YjbFIydzpU8EoqWp8K1Hz30Sbqs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f1b2955d06df9fae42992d68b975d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=395dg%2BpEBf4Jls9R8Mgoc3F6LK8%3D",
         "url": "https://fanqienovel.com/page/7658933299099733017"
       },
       {
         "title": "重生之我卖的真是高压锅",
         "author": "v桔梗",
-        "reads": "27.2万",
+        "reads": "26.4万",
         "intro": "【年代军工＋军转民＋军贸＋轻松爽文】 “敌军又从华夏买了十万口高压锅！” “买锅干什么？改善伙食？” “不，他们准备发起总攻。” 1984年，武器系统总设计师陈砺，穿越到一家濒临倒闭的军工厂。 上级要求军转民，他反手把民用品卖遍了全球战场。 高压锅、礼花筒、农用化肥、玩具航模…… 产品越做越家常，海外战报却越来越离谱。 国内同行还在发愁锅卖不出去，外国将军已经拿着作战地图，堵在了红岭厂的厨房用品展台前。 “我的朋友，下一场仗什么时候打，就看你什么时候发货了！” 陈砺赶紧翻开说明书，指着最后一页： “看清楚！严禁改装！严禁用于军事用途！” 客户认真点头： “明白。那下一批的‘禁止事项’，能不能再多写两页？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of1ba1a4dd8a1c7dce1b071eb05d9afae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=lsVLt1wa9HUuDbBpqnwxfbDEBrg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of1ba1a4dd8a1c7dce1b071eb05d9afae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=NfcMmFgqqNx53YhA68zZHM%2BCePI%3D",
         "url": "https://fanqienovel.com/page/7665161075213487166"
-      },
-      {
-        "title": "爆仓五千万？我反手做空华尔街",
-        "author": "琵琶折刀",
-        "reads": "25.7万",
-        "intro": "【经济危机】【智斗】【大空头】【华尔街】 多年以后，当坐在《时代》周刊“年度人物”的专访镜头前，陆泽总会想起2008年2月28日的那个曼哈顿雨夜。 “所以，陆先生。” 知名记者看着眼前这个让整个全球金融体系为之战栗的男人,抛出了那个在国会听证会、美联储闭门会议和无数交易员酒局上被反覆提及的疑问： “在魔鬼与先知之间，您究竟怎么定义自己？” 陆泽靠在宽大的真皮椅背上，看着窗外曼哈顿璀璨依旧的钢铁森林，微微摊开双手： “我只是个交易员。” “当泡沫注定破裂，贪婪与恐惧都不足以给这个世界定价时——” “远星，只是替市场做了一点上帝的工作。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71e1796f2968a8d66cd222820cbad737~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Vs6m%2BewEuc3hO7EIpWspvYS1DUg%3D",
-        "url": "https://fanqienovel.com/page/7615608355507145753"
-      },
-      {
-        "title": "让你管食堂，你一天一道国宴？",
-        "author": "笑不掩瑕",
-        "reads": "23.8万",
-        "intro": "苏澈在江城一中租了个三平米小档口，觉醒“国宴系统“。 　　每天一道国宴菜，做完即止。 　　全校师生疯了，校长端着碗蹲在档口前：“老板请自重，这里是学校，你把这当御膳房了？“",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o250bf5ef63023c984faa0e4a0c1bacfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=7VRMACAtDA%2FvcCAWUdL%2BlEZP1b0%3D",
-        "url": "https://fanqienovel.com/page/7706755058167204888"
       },
       {
         "title": "重生1956从厂医开始",
         "author": "工程狗",
-        "reads": "23.3万",
+        "reads": "20.6万",
         "intro": "时间线是1956年，还给系统？ 开局就娶女神当老婆？ 只要学习，治病，授徒，就能获得各种物资奖励？ 我有三万亲传弟子，三十万徒孙。 中国医疗界，谁说了算？ 你说这不科学？ 都穿越了，都系统傍身了，你和我讲科学？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa4ce51f5e5bf21b9d676bd36a2d8198b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=FkOce630crDwmaFrO%2FIj6onKVTs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa4ce51f5e5bf21b9d676bd36a2d8198b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=uGeXqjPHKywp4l0jafHKKI9LwQs%3D",
         "url": "https://fanqienovel.com/page/7153496646402182182"
+      },
+      {
+        "title": "爆仓五千万？我反手做空华尔街",
+        "author": "琵琶折刀",
+        "reads": "24.9万",
+        "intro": "【经济危机】【智斗】【大空头】【华尔街】 多年以后，当坐在《时代》周刊“年度人物”的专访镜头前，陆泽总会想起2008年2月28日的那个曼哈顿雨夜。 “所以，陆先生。” 知名记者看着眼前这个让整个全球金融体系为之战栗的男人,抛出了那个在国会听证会、美联储闭门会议和无数交易员酒局上被反覆提及的疑问： “在魔鬼与先知之间，您究竟怎么定义自己？” 陆泽靠在宽大的真皮椅背上，看着窗外曼哈顿璀璨依旧的钢铁森林，微微摊开双手： “我只是个交易员。” “当泡沫注定破裂，贪婪与恐惧都不足以给这个世界定价时——” “远星，只是替市场做了一点上帝的工作。”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71e1796f2968a8d66cd222820cbad737~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=W%2BD7L%2BjHRIkNFzWPFxg8NixrRK8%3D",
+        "url": "https://fanqienovel.com/page/7615608355507145753"
+      },
+      {
+        "title": "重生：缔造商业帝国",
+        "author": "大目",
+        "reads": "22万",
+        "intro": "前世握拥四千亿个人财富的叶辰重生回到六十年前。 那年，他是一穷二白的人渣赌狗。 求他签字离婚的妻子，恨不得让他人间蒸发的岳父岳母，发出还钱威胁通牒的催收高炮... 且看他如何用那六十年的未来先知扭转乾坤，引领狂潮，缔造出全球无以抗衡的商业帝国来！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9a31ceb5c4bf11c7ebe04836ac79917~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=kW2ySIBvsxUTozkG9ndSXnaU9EY%3D",
+        "url": "https://fanqienovel.com/page/6976895632640314375"
       },
       {
         "title": "重生07：从山寨机开始制霸全球",
         "author": "尹阳君",
         "reads": "21.7万",
         "intro": "【手机数码，黑科技，商战，半导体产业】 LV5等级作者，某家法务认证野史作者，已有330万字完本同类型数码，手机，科技类小说，更新稳定，欢迎收看。 陈星从一个收音机工厂转型为山寨机工厂，抓住华强北山寨机最后的尾巴。 从4卡4待到超级喇叭，从炫酷的跑马灯到凯斯平台。 从第一代智能机的艰苦研发到全产业链的布局。 看似小打小闹，在巨头夹缝中挣扎，实则布局一场战略大局。 苹果：“谁能信啊，干翻iPhone的竟然是曾经山寨我们手机的山寨机厂商？！” 高通：“曾经的大客户，成了我们最大的对手。” 谷歌：“我怎么就给自己造了一个大爹出来。” BBA:“致敬我们，这就是在终结我们的辉煌。” 陈星双手插兜：“这才哪到哪，热身而已。” 没人知道的是，07年安卓刚刚开源，陈星就开始布局操作系统的研发。 09年，在高通还在追赶德州仪器的时候，陈星就开始成立芯片研发团队。 11年，半导体还没收紧，陈星就投资半导体布局国产光刻机。 十年磨一剑，剑出全球寒！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94205c84eaf8e44504263c6c4b66901b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=pz25xBadw7TQ5lZeG%2BGyk9Powbg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94205c84eaf8e44504263c6c4b66901b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=O9SjDJlsOEuH2W3XTr41m8WvN44%3D",
         "url": "https://fanqienovel.com/page/7571661703352421401"
-      },
-      {
-        "title": "重生：缔造商业帝国",
-        "author": "大目",
-        "reads": "21.5万",
-        "intro": "前世握拥四千亿个人财富的叶辰重生回到六十年前。 那年，他是一穷二白的人渣赌狗。 求他签字离婚的妻子，恨不得让他人间蒸发的岳父岳母，发出还钱威胁通牒的催收高炮... 且看他如何用那六十年的未来先知扭转乾坤，引领狂潮，缔造出全球无以抗衡的商业帝国来！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9a31ceb5c4bf11c7ebe04836ac79917~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=oevHwLw7Kd6P0pu2JLJ%2F7ZQR3kU%3D",
-        "url": "https://fanqienovel.com/page/6976895632640314375"
       },
       {
         "title": "重生1993，暗海",
         "author": "神想出去浪",
-        "reads": "21.4万",
+        "reads": "21.3万",
         "intro": "实体书《怒海镇渊》已上市，10月11日晚19：00正式预售【重生+悬疑+卧底+复仇+反毒+反间谍，金手指非常弱，依靠本身能力，高智商对决，需要带脑子，没有装逼打脸！适合老白，看懂了会很过瘾；性急的，想要无脑爽的朋友们慎入，一目十行会看不明白】 三十年前，安小海被人层层设计，失手杀人，身陷囹圄，从人生的巅峰跌到谷底！ 二十年暗无天日的牢狱生涯将他摧残得不成人形！出狱后艰难挣扎十年便郁郁而终。 安小海穿越到了三十年前的自己身上，上天给了重生的机会，安小海不愿再次错过！为何被被如此针对？！为何被如此残忍的对待？为何那背后的黑手就是不愿意放过？！ 觉醒的安小海拼尽全力，戳破重重黑幕！ 重活一次，必须振作！必须沉冤得雪！必须掌控命运！ 安小海周旋于各种各样的危险之间，抽丝剥茧间，一个又一个阴谋被戳穿，巨大的阴影渐渐浮现！ 安小海不再是曾经那个柔弱的羔羊了，看他如何绝境反杀，翻云覆雨！！！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19d98ca25981000b6c0d0d0dc620e2bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=6OLIHlAhUf%2Bl4Sc1cJ7xWg3wMTQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19d98ca25981000b6c0d0d0dc620e2bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=%2Fqsws%2BEU48UG%2FO7NlKnQKyxGDXE%3D",
         "url": "https://fanqienovel.com/page/7284260705774078987"
       },
       {
         "title": "重生：回到1983当富翁",
         "author": "恩怨各一半",
-        "reads": "20.4万",
+        "reads": "20.2万",
         "intro": "（实体书在京东商城上线啦，内容经过精修更加精彩，目前优惠多多，喜欢的朋友速去抢购哦）上市执行总裁周于峰意外重回1983年，这是一个计划经济、摸着石头过河的年代，面对想要离婚的娇妻，生活艰难的弟弟、妹妹，且看他翻手为云、手为雨、纵横商海，改变未来格局！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee96cda71e864a562b4a2e77fb0d6957~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=g9%2Fk3l9c82AighbA7dNfv%2F690ZY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee96cda71e864a562b4a2e77fb0d6957~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=i2VXxUUeIl2xUBW7YWX7ivHfktA%3D",
         "url": "https://fanqienovel.com/page/6901924870733433863"
       },
       {
         "title": "赶海：满海极品可媳妇不让下床啊",
         "author": "从容叙事",
-        "reads": "19.7万",
+        "reads": "19万",
         "intro": "【赶海+轻松娱乐+神豪+钓鱼】 回到2000年，家徒四壁，父母失望，哥嫂嫌弃，要把生病的妻女赶出老宅！ 吴岁攥着一把破沙铲，激活【海洋图鉴系统】，双眼化作扫描雷达，方圆百米海货无所遁形！ 白光：普通蛤蜊；绿光：极品青蟹王；紫光：中华锦绣大龙虾；金光：野生极品大黄鱼！ 当村里老渔民还在烂泥里苦哈哈挖蛤蜊时，吴岁已经一铲子挖出了极品大青蟹。 “叮！解锁稀有图鉴，奖励积分100，系统雷达升级为深海探测仪！” 从沙滩捡漏，到近海捕捞，再到远洋巨物，吴岁承包了整片海洋，一不小心，成了全球最大的海产大亨，可媳妇天天缠着，床都下不了……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o974ac7996144d80a80b5331a4cc80b73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=qKx1C3HBK2tOQus814mXopEsvno%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o974ac7996144d80a80b5331a4cc80b73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=tBNSc2DP3dGbg7Hjc%2F2BMwJNcDM%3D",
         "url": "https://fanqienovel.com/page/7649995319387622424"
       },
       {
-        "title": "重生02，从天涯网到互联网帝国",
-        "author": "小吃街",
-        "reads": "19.6万",
-        "intro": "［纯手搓，重生，互联网商战，文娱，多女主］ 扑街国企会计，回到02年，被度娘扫地出门。 此时互联网寒冬正徘徊在黎明前的黑暗。 企鹅、阿里、千度蓄势待发，但谁也没有彻底掌控整个赛道。 雷布斯还在金山卖软件。 一切都还来得及。 肖扬以颜色小说开启中文社区平台之争，随后游戏、音乐、影视、搜索、电商、社交…有互联网的地方就有他的身影。 都说韩国人永远离不开三星、死亡和税收。 那20年后，东大人也永远无法失去海角集团！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba957f5194cb601ce5f44b41fb71f9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=LYl%2BoMJwz9mfj%2Bry7dnBDtqCJrA%3D",
-        "url": "https://fanqienovel.com/page/7626375075012283416"
+        "title": "让你管食堂，你一天一道国宴？",
+        "author": "笑不掩瑕",
+        "reads": "24.8万",
+        "intro": "苏澈在江城一中租了个三平米小档口，觉醒“国宴系统“。 　　每天一道国宴菜，做完即止。 　　全校师生疯了，校长端着碗蹲在档口前：“老板请自重，这里是学校，你把这当御膳房了？“",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o250bf5ef63023c984faa0e4a0c1bacfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=1%2FiH1%2BUfvOc99wBcQlx%2ByGGly%2BA%3D",
+        "url": "https://fanqienovel.com/page/7706755058167204888"
       },
       {
         "title": "年代：每日情报开局截胡女儿国王",
         "author": "我打宿傩两拳",
-        "reads": "18.9万",
+        "reads": "19万",
         "intro": "【年代+多女+打猎+杀人夺宝+神医！！！】 【1个知青点，10个女知青~你懂得~】 儿子！不是我跟你吹，当时女儿国王就在俺们村插队，当时差点被两个男知青糟蹋，要不是你爹我出手，她哪有后面的成就？ 只可惜了，那时侯俺不懂事，但凡心狠一点，你娘就是女儿国王了！ 还有后来村里来的俩双胞胎女知青，长得那叫一个水灵，当时她俩饿的眼睛都绿了，但凡给她俩扔俩窝头，她俩肯定能跟我！ 还有隔壁村的老右派吴老头，被斗的时候不知不吭，谁先到他能是北大的副校长，平反的时候是被小轿车接走的！ 特么得，我当时但凡多帮衬他一下，说不定也能鸡犬升天啊！ 对对对！ 我给你说个秘密，我们村原来的土财主.... 眼看着病床上的父亲，眉飞色舞的讲述他错过的青春历史！ 林墨不由翻了个白眼，特么得，老东西，你就吹吧！ 然而下一刻。 林墨的眼前一黑。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2015776bfef606644161d0c5dfa069a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=3WrxMdzQ9lRsx4NYi61ncDpDzAU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2015776bfef606644161d0c5dfa069a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=fu6urPQUqKWmw18hzaJAYp8cJn8%3D",
         "url": "https://fanqienovel.com/page/7654222854115839000"
       },
       {
-        "title": "都重生了谁还混社会",
-        "author": "无聊小白啊",
+        "title": "重生02，从天涯网到互联网帝国",
+        "author": "小吃街",
         "reads": "18.8万",
-        "intro": "短剧：义薄云天之从头再来已上映 本书原名【都重生了谁还混社会】 【重生+商业+小弟众多+不舔狗+不窝囊+走正道+遵纪守法】 一代社会大佬重回2010。 重蹈覆辙继续混社会？还是抛弃小弟走光明大道？ 不！我不选！ 这一世我秦江要带着小弟走光明大道。 “不是，你说他是正经商人，谁家商人手底下几百个兄弟啊。” “松江就是从天上掉下一个铜子也得姓秦。” “他秦江到底有什么背景啊。” 秦江：不是，我正经商人，从不犯法，为啥你们都叫我大哥啊",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o40246c3b5ff1eab3ba844b12f9a38077~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=iI%2BMlxGNcqyyMOPQ6WumIThG8P4%3D",
-        "url": "https://fanqienovel.com/page/7392160311094037529"
+        "intro": "［纯手搓，重生，互联网商战，文娱，多女主］ 扑街国企会计，回到02年，被度娘扫地出门。 此时互联网寒冬正徘徊在黎明前的黑暗。 企鹅、阿里、千度蓄势待发，但谁也没有彻底掌控整个赛道。 雷布斯还在金山卖软件。 一切都还来得及。 肖扬以颜色小说开启中文社区平台之争，随后游戏、音乐、影视、搜索、电商、社交…有互联网的地方就有他的身影。 都说韩国人永远离不开三星、死亡和税收。 那20年后，东大人也永远无法失去海角集团！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba957f5194cb601ce5f44b41fb71f9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=Pq3xX5bhQqRnUXogu2S81Nyq1iU%3D",
+        "url": "https://fanqienovel.com/page/7626375075012283416"
+      },
+      {
+        "title": "诸美相伴，我的互联网大鳄之路",
+        "author": "吾爱杨",
+        "reads": "18.5万",
+        "intro": "都说不要美化那条自己未走过的路，但谁又能确定，那条不一样的路上会是怎样的风景。 一觉醒来回到2002年高考前夕，杨骁知道自己的机会来了。 …… （前期稍慢热，恳请大家支持，WZ完本《我当的哥那些年》）",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1429c70c328d964723c0fabec1e87f5a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=qLIJsAE6buboxLVjhpOEJkWC3t0%3D",
+        "url": "https://fanqienovel.com/page/7636629280025218072"
       },
       {
         "title": "东北振兴，千万员工BUFF拉满",
         "author": "新秋十三",
-        "reads": "18.7万",
+        "reads": "18.4万",
         "intro": "【重振东北工业】+【实体为王】+【多跨行企业】+【发展基建】+【千万员工】+【全球布局】 　　一朝醒来。 　　重回九五年代东北。 　　此时，国企低迷，工厂破败，下岗工人如潮，曾经辉煌一时的东北工业日渐落寞。 　　“系统？” 　　“开办工厂公司，招募员工……” 　　“每个员工每月奖励一百块钱。” 　　“忠诚度0-100，对公司忠诚度越高，奖励系数越高，乘以一百块奖金基数得到的最终奖金也就越高。” 　　“奖金以次月公司的正常营收情况合理额外发放，未发放可储存……” 　　周正激昂畅想，“这我要是有一千万员工……” 　　从老本行土木工程开始，成立建筑队，盘活破产企业、研发重工技术、再到造船航空航天电力能源半导体…… 　　凭借着系统和未来几十年发展路线认识。 　　从二十人的施工队到一千万人的全球工业集团，从最初振兴东北，挽救下岗大潮到后来坐拥东北工业基地，西北工业基地，西南工业基地的世界工业巨头。 　　周正毫不愧疚的说…… 　　“系统，给我来份订单！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a08738bb5269aaca1f5abeb94d3bb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=qrgko%2F1JlX2oS0VOTXUQmxCsmwU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a08738bb5269aaca1f5abeb94d3bb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=KF9FN3XAdbgr%2BlXxHvH3rfBxPxw%3D",
         "url": "https://fanqienovel.com/page/7652561655762521113"
+      },
+      {
+        "title": "都重生了谁还混社会",
+        "author": "无聊小白啊",
+        "reads": "18.1万",
+        "intro": "短剧：义薄云天之从头再来已上映 本书原名【都重生了谁还混社会】 【重生+商业+小弟众多+不舔狗+不窝囊+走正道+遵纪守法】 一代社会大佬重回2010。 重蹈覆辙继续混社会？还是抛弃小弟走光明大道？ 不！我不选！ 这一世我秦江要带着小弟走光明大道。 “不是，你说他是正经商人，谁家商人手底下几百个兄弟啊。” “松江就是从天上掉下一个铜子也得姓秦。” “他秦江到底有什么背景啊。” 秦江：不是，我正经商人，从不犯法，为啥你们都叫我大哥啊",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o40246c3b5ff1eab3ba844b12f9a38077~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=M%2BdRKWB%2FXbTaboKKy%2BNtIEUK%2Bps%3D",
+        "url": "https://fanqienovel.com/page/7392160311094037529"
       },
       {
         "title": "高二分科，我选校花也选亿万身家",
         "author": "黑狗不爱吃汤圆",
-        "reads": "18.2万",
+        "reads": "18万",
         "intro": "【无系统+慢节奏+白月光+不种马+实业兴邦】 漫剧已出，大家可以去看看。 2011年，高二分科前夕，顾屿重生了。 他做的第一件事，不是买彩票，也不是炒房，而是改选文科，坐回苏念身边。第二件事，是借走她的电脑，在知乎写下一个没人相信的预言。 欧债危机、移动互联网、数字支付、新能源汽车、人工智能……当所有人还在争论风口会不会来时，顾屿已经站在下一个时代等他们。 一款小游戏，为他换来第一桶金；一篇匿名文章，让资本大佬连夜登门；一套支付体系，逼得巨头全面迎战；一篇注意力机制论文，令硅谷集体失眠。 别人重生只想赚快钱，顾屿却把利润砸进芯片、算力、电池和汽车。 多年以后，当全球科技巨头围堵他的商业帝国，有人问他为什么非要走这条最难的路。 顾屿牵住苏念的手，看向身后的产业版图。 “因为当年我答应过她。” “顶峰相见。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8bed64f70efb09414b8eca3ff47844c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=G32VF%2FHnpxkkfVLPT27XjZLoqlI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8bed64f70efb09414b8eca3ff47844c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=ZfOSJTcvV0ZzhJrBi1N%2FnziESyI%3D",
         "url": "https://fanqienovel.com/page/7570418676646562841"
       },
       {
-        "title": "说好不谈恋爱，我成首富你哭什么",
-        "author": "聚散两茫茫",
-        "reads": "17.8万",
-        "intro": "【漫剧已上，大学校园生活、多女主、世界杯第一桶金、互联网、投资】 叶辰重生了，这一次他不想卷了。 考个魔都顶尖985，让父母好好享受生活，赚点花不完的小钱。 世界杯随便买买，几百万到手。 写个小游戏，每个月流水几千万。 在学校里，他是经常逃课，不显山不漏水低调的叶同学。 可他的身份终究瞒不住。 当全校最美的那几个女生都围着他转，当他的名字出现在福布斯榜单上，全校沸腾了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a6b485928d15ba302e1c09baa5fe9bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=0qXwakr18ar4q1BG7y%2BNZTgfUrg%3D",
-        "url": "https://fanqienovel.com/page/7638560207525661720"
+        "title": "穿越60带着空间当保安",
+        "author": "六界无好人",
+        "reads": "17.2万",
+        "intro": "我是谁，我在哪儿，人家是穿越我也是穿越，人家秒天秒地秒空气，王霸之气一震要啥有啥。我穿过来要啥没啥不说，连个饭都吃不饱。十六岁的年龄，十三四的体格，一阵风都能刮跑，我的系统呢，不是都是系统是标配吗…………",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe10de80fac30efccbc2dc90bbd006a65~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=bBSylUcZ6kr41xz%2Bn%2FUfxAx155k%3D",
+        "url": "https://fanqienovel.com/page/7433137173236304958"
       }
     ]
   },
@@ -219,213 +228,222 @@
     {
       "name": "都市种田",
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
+        "new_count": 2,
+        "dropped_count": 2,
         "new_books": [
-          "让你管食堂，你一天一道国宴？"
+          "诸美相伴，我的互联网大鳄之路",
+          "穿越60带着空间当保安"
         ],
         "dropped_books": [
           {
-            "title": "七零，我的老婆是资本家大小姐",
-            "intro": "【打猎+资本家大小姐媳妇+养娃+致富+单女主】 周文山一头加入到了穿越大军，回到了70年代。 开局被人退了亲！ 刚好，村里下放了一家资本家。 周文山一眼就看中了这家的姑娘，陈婉~ …… 陈婉一家被人诬"
+            "title": "重生后，姐姐非要嫁给我",
+            "intro": "【分刚出，多女主，全程无憋屈爽文】 魏易重生了，从2026年回到了2014年。 　　上辈子他一个平平无奇的街道办副主任，三十岁英年早逝。死因嘛，不太好意思说，反正跟他那个哪儿都完美的老婆姐姐有关。 　"
+          },
+          {
+            "title": "说好不谈恋爱，我成首富你哭什么",
+            "intro": "【漫剧已上，大学校园生活、多女主、世界杯第一桶金、互联网、投资】 叶辰重生了，这一次他不想卷了。 考个魔都顶尖985，让父母好好享受生活，赚点花不完的小钱。 世界杯随便买买，几百万到手。 写个小游戏，"
           }
         ],
         "top_risers": [
           {
-            "title": "全家逼我坐牢，出狱后我不孝了",
+            "title": "重生1956从厂医开始",
             "change": "+3"
+          },
+          {
+            "title": "重生：缔造商业帝国",
+            "change": "+3"
+          },
+          {
+            "title": "重生1993，暗海",
+            "change": "+2"
           }
         ],
         "top_fallers": [
           {
-            "title": "重生1993，暗海",
-            "change": "-3"
+            "title": "让你管食堂，你一天一道国宴？",
+            "change": "-5"
           },
           {
-            "title": "重生1956从厂医开始",
-            "change": "-2"
-          },
-          {
-            "title": "重生02，从天涯网到互联网帝国",
-            "change": "-2"
+            "title": "都重生了谁还混社会",
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "全家逼我坐牢，出狱后我不孝了",
-            "growth": "+2.2万"
+            "growth": "+2.3万"
+          },
+          {
+            "title": "让你管食堂，你一天一道国宴？",
+            "growth": "+1.0万"
           },
           {
             "title": "重生年代：我怎么多了三个前妻",
-            "growth": "+1.1万"
-          },
-          {
-            "title": "说好不谈恋爱，我成首富你哭什么",
-            "growth": "+8000"
+            "growth": "+9000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《七零，我的老婆是资本家大小姐》）；《全家逼我坐牢，出狱后我不孝了》排名上升+3位；《全家逼我坐牢，出狱后我不孝了》阅读量+2.2万。"
+        "summary": "新增2本上榜；2本掉出（《重生后，姐姐非要嫁给我》、《说好不谈恋爱，我成首富你哭什么》）；《重生1956从厂医开始》排名上升+3位；《全家逼我坐牢，出狱后我不孝了》阅读量+2.3万。"
       },
       "books": [
         {
           "title": "重生年代：我怎么多了三个前妻",
           "author": "雨时梅花",
-          "reads": "52.7万",
+          "reads": "53.6万",
           "intro": "已改编短剧【重生70，打猎养娃宠前妻】 【乡村日常】+【年代】+【打猎】+【打鱼】 陈阳重生了，回到了1980年。但他发现很不对劲。 这三个美貌又贤惠的前妻是谁给我娶的？怎么还有三个孩子呢？ 得，看在她们死心塌地跟着我的份上，我就养他们吧。谁让她们真是自己的前妻与孩子呢？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbecf86c1c7458451d474b790819ffb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=2HW%2BLYJJvMHvxZyNNiE%2FZLNy6Z8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6dbecf86c1c7458451d474b790819ffb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=22FRstAEiuEchhUvO4eL5FqJbB4%3D",
           "url": "https://fanqienovel.com/page/7584014174808706110"
-        },
-        {
-          "title": "重生后，姐姐非要嫁给我",
-          "author": "城区哲学家",
-          "reads": "42.1万",
-          "intro": "【分刚出，多女主，全程无憋屈爽文】 魏易重生了，从2026年回到了2014年。 　　上辈子他一个平平无奇的街道办副主任，三十岁英年早逝。死因嘛，不太好意思说，反正跟他那个哪儿都完美的老婆姐姐有关。 　　重生第一天，未来老婆电话就来了：“来燕京，不来我飞回去绑你。” 　　魏易很慌。他神功还没大成，属性还没刷满，怎么敢挑战大魔王？ 　　于是他决定：先拿世界杯外围盘口搞第一桶金，再闷头练那套能让人脱胎换骨的内家拳。 　　这辈子他要掌握自己的命运，绝不再当那只被薅死的生产队的驴。 　　可未来老婆已经开始倒计时了—— 　　 　　“还有一个月。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o107369875e970b9b5aa4f4c9fd8d9e85~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Nn4OM31WDaHGClt4JlUOkVW0ALc%3D",
-          "url": "https://fanqienovel.com/page/7654057366010219582"
         },
         {
           "title": "年代59：带着傻媳妇去京城",
           "author": "我是铁拐何",
-          "reads": "38.1万",
+          "reads": "38.5万",
           "intro": "(漫剧已上架。) 宁弈从沐足KTV出来， 被一辆酒驾的大运撞到了1959年同名同姓的16岁少年身上。 前身是个好吃懒惰的人，家里也很穷，他父母给他娶了个漂亮的媳妇。 只是这媳妇是傻子，在结婚当天，前身和前身父母因为喝假酒，然后直接没了。 村里为了不让宁弈和他的傻媳妇饿死。 决定让他们小两口去投奔在京城的姐姐。 小两口到京城以后，被开着小车来接他们的姐夫震惊了。 姐姐宁凤告诉他们，姐夫赵成军是轧钢厂的副厂长。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b95fdd7c280b55ad5b00a28ddd9eb6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=zBwQe2C60uKkWXU0P93BPld7f2E%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3b95fdd7c280b55ad5b00a28ddd9eb6a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=SyIkr1hKfINmyXPoV69Z%2BaeiL9k%3D",
           "url": "https://fanqienovel.com/page/7654484374515092542"
         },
         {
           "title": "归国留洋水货？叫我芯片之父！",
           "author": "这肉有毒",
-          "reads": "31.5万",
+          "reads": "31.2万",
           "intro": "【五十年代+科技强国+学霸】 新世纪青年穿越至1955年的归国留洋学生，成了与钱老同一批邮轮归国者。 原本24人的名单，竟莫名多了他一人。 然而前身这位斯坦福大学的毕业生，实际却是依靠家里捐赠毕业，肚中并无半点学识，已然被米国斩杀线将要斩杀之人，这才积极投身回国，只为混口饭吃。 为了不暴露自己是水货学生，起初在同船轮渡都不敢交流，工作分配也主动要求去工厂。 好在最艰难之际，开启了装备栏系统，真正补足学识！ 从留洋的本专业出发，晶体管，集成电路，芯片，乃至延伸至各个学科。 逐步成为那个时代的院士，未来的的芯片之父，科学奠基人！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob13aaa1957ceaddad00657ba07a18a66~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Gf9TO4Z%2B7OA%2F%2BIfm%2B9lTj%2BigDTw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob13aaa1957ceaddad00657ba07a18a66~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=lmeW5X%2BRpFNk3VqfwsDQonLOU1o%3D",
           "url": "https://fanqienovel.com/page/7623581376586976281"
         },
         {
           "title": "全家逼我坐牢，出狱后我不孝了",
           "author": "喵白",
-          "reads": "27.5万",
+          "reads": "29.8万",
           "intro": "【年代+无系统+无空间+小井胡同+发家致富】 曹为民重生了。 他重生到出狱的那一天。 上辈子，全家人逼他替大哥坐牢，母亲更是跪下求他。 愚孝的他，听从母亲的话，替大哥背了黑锅，蹲了七年的劳改农场。 从劳改农场出来后，家里所有人都视他为累赘。 为了丢弃他，母亲拿了后院寡妇的‘彩礼’，把他入赘到寡妇家，让他替寡妇养家，让寡妇吸血，更是让他供养全家。 辛苦一辈子，他替哥坐牢，帮弟弟凑彩礼，帮妹妹出买房钱，更是帮寡妇养大孩子，可最后却落得孤苦伶仃冻死在桥下的结局。 重生一世，他要报复全家！再过好自己的小日子！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f1b2955d06df9fae42992d68b975d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=YjbFIydzpU8EoqWp8K1Hz30Sbqs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9f1b2955d06df9fae42992d68b975d12~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=395dg%2BpEBf4Jls9R8Mgoc3F6LK8%3D",
           "url": "https://fanqienovel.com/page/7658933299099733017"
         },
         {
           "title": "重生之我卖的真是高压锅",
           "author": "v桔梗",
-          "reads": "27.2万",
+          "reads": "26.4万",
           "intro": "【年代军工＋军转民＋军贸＋轻松爽文】 “敌军又从华夏买了十万口高压锅！” “买锅干什么？改善伙食？” “不，他们准备发起总攻。” 1984年，武器系统总设计师陈砺，穿越到一家濒临倒闭的军工厂。 上级要求军转民，他反手把民用品卖遍了全球战场。 高压锅、礼花筒、农用化肥、玩具航模…… 产品越做越家常，海外战报却越来越离谱。 国内同行还在发愁锅卖不出去，外国将军已经拿着作战地图，堵在了红岭厂的厨房用品展台前。 “我的朋友，下一场仗什么时候打，就看你什么时候发货了！” 陈砺赶紧翻开说明书，指着最后一页： “看清楚！严禁改装！严禁用于军事用途！” 客户认真点头： “明白。那下一批的‘禁止事项’，能不能再多写两页？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of1ba1a4dd8a1c7dce1b071eb05d9afae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=lsVLt1wa9HUuDbBpqnwxfbDEBrg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of1ba1a4dd8a1c7dce1b071eb05d9afae~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=NfcMmFgqqNx53YhA68zZHM%2BCePI%3D",
           "url": "https://fanqienovel.com/page/7665161075213487166"
-        },
-        {
-          "title": "爆仓五千万？我反手做空华尔街",
-          "author": "琵琶折刀",
-          "reads": "25.7万",
-          "intro": "【经济危机】【智斗】【大空头】【华尔街】 多年以后，当坐在《时代》周刊“年度人物”的专访镜头前，陆泽总会想起2008年2月28日的那个曼哈顿雨夜。 “所以，陆先生。” 知名记者看着眼前这个让整个全球金融体系为之战栗的男人,抛出了那个在国会听证会、美联储闭门会议和无数交易员酒局上被反覆提及的疑问： “在魔鬼与先知之间，您究竟怎么定义自己？” 陆泽靠在宽大的真皮椅背上，看着窗外曼哈顿璀璨依旧的钢铁森林，微微摊开双手： “我只是个交易员。” “当泡沫注定破裂，贪婪与恐惧都不足以给这个世界定价时——” “远星，只是替市场做了一点上帝的工作。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71e1796f2968a8d66cd222820cbad737~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=Vs6m%2BewEuc3hO7EIpWspvYS1DUg%3D",
-          "url": "https://fanqienovel.com/page/7615608355507145753"
-        },
-        {
-          "title": "让你管食堂，你一天一道国宴？",
-          "author": "笑不掩瑕",
-          "reads": "23.8万",
-          "intro": "苏澈在江城一中租了个三平米小档口，觉醒“国宴系统“。 　　每天一道国宴菜，做完即止。 　　全校师生疯了，校长端着碗蹲在档口前：“老板请自重，这里是学校，你把这当御膳房了？“",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o250bf5ef63023c984faa0e4a0c1bacfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=7VRMACAtDA%2FvcCAWUdL%2BlEZP1b0%3D",
-          "url": "https://fanqienovel.com/page/7706755058167204888"
         },
         {
           "title": "重生1956从厂医开始",
           "author": "工程狗",
-          "reads": "23.3万",
+          "reads": "20.6万",
           "intro": "时间线是1956年，还给系统？ 开局就娶女神当老婆？ 只要学习，治病，授徒，就能获得各种物资奖励？ 我有三万亲传弟子，三十万徒孙。 中国医疗界，谁说了算？ 你说这不科学？ 都穿越了，都系统傍身了，你和我讲科学？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa4ce51f5e5bf21b9d676bd36a2d8198b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=FkOce630crDwmaFrO%2FIj6onKVTs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa4ce51f5e5bf21b9d676bd36a2d8198b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=uGeXqjPHKywp4l0jafHKKI9LwQs%3D",
           "url": "https://fanqienovel.com/page/7153496646402182182"
+        },
+        {
+          "title": "爆仓五千万？我反手做空华尔街",
+          "author": "琵琶折刀",
+          "reads": "24.9万",
+          "intro": "【经济危机】【智斗】【大空头】【华尔街】 多年以后，当坐在《时代》周刊“年度人物”的专访镜头前，陆泽总会想起2008年2月28日的那个曼哈顿雨夜。 “所以，陆先生。” 知名记者看着眼前这个让整个全球金融体系为之战栗的男人,抛出了那个在国会听证会、美联储闭门会议和无数交易员酒局上被反覆提及的疑问： “在魔鬼与先知之间，您究竟怎么定义自己？” 陆泽靠在宽大的真皮椅背上，看着窗外曼哈顿璀璨依旧的钢铁森林，微微摊开双手： “我只是个交易员。” “当泡沫注定破裂，贪婪与恐惧都不足以给这个世界定价时——” “远星，只是替市场做了一点上帝的工作。”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71e1796f2968a8d66cd222820cbad737~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=W%2BD7L%2BjHRIkNFzWPFxg8NixrRK8%3D",
+          "url": "https://fanqienovel.com/page/7615608355507145753"
+        },
+        {
+          "title": "重生：缔造商业帝国",
+          "author": "大目",
+          "reads": "22万",
+          "intro": "前世握拥四千亿个人财富的叶辰重生回到六十年前。 那年，他是一穷二白的人渣赌狗。 求他签字离婚的妻子，恨不得让他人间蒸发的岳父岳母，发出还钱威胁通牒的催收高炮... 且看他如何用那六十年的未来先知扭转乾坤，引领狂潮，缔造出全球无以抗衡的商业帝国来！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9a31ceb5c4bf11c7ebe04836ac79917~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=kW2ySIBvsxUTozkG9ndSXnaU9EY%3D",
+          "url": "https://fanqienovel.com/page/6976895632640314375"
         },
         {
           "title": "重生07：从山寨机开始制霸全球",
           "author": "尹阳君",
           "reads": "21.7万",
           "intro": "【手机数码，黑科技，商战，半导体产业】 LV5等级作者，某家法务认证野史作者，已有330万字完本同类型数码，手机，科技类小说，更新稳定，欢迎收看。 陈星从一个收音机工厂转型为山寨机工厂，抓住华强北山寨机最后的尾巴。 从4卡4待到超级喇叭，从炫酷的跑马灯到凯斯平台。 从第一代智能机的艰苦研发到全产业链的布局。 看似小打小闹，在巨头夹缝中挣扎，实则布局一场战略大局。 苹果：“谁能信啊，干翻iPhone的竟然是曾经山寨我们手机的山寨机厂商？！” 高通：“曾经的大客户，成了我们最大的对手。” 谷歌：“我怎么就给自己造了一个大爹出来。” BBA:“致敬我们，这就是在终结我们的辉煌。” 陈星双手插兜：“这才哪到哪，热身而已。” 没人知道的是，07年安卓刚刚开源，陈星就开始布局操作系统的研发。 09年，在高通还在追赶德州仪器的时候，陈星就开始成立芯片研发团队。 11年，半导体还没收紧，陈星就投资半导体布局国产光刻机。 十年磨一剑，剑出全球寒！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94205c84eaf8e44504263c6c4b66901b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324367&x-signature=pz25xBadw7TQ5lZeG%2BGyk9Powbg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o94205c84eaf8e44504263c6c4b66901b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=O9SjDJlsOEuH2W3XTr41m8WvN44%3D",
           "url": "https://fanqienovel.com/page/7571661703352421401"
-        },
-        {
-          "title": "重生：缔造商业帝国",
-          "author": "大目",
-          "reads": "21.5万",
-          "intro": "前世握拥四千亿个人财富的叶辰重生回到六十年前。 那年，他是一穷二白的人渣赌狗。 求他签字离婚的妻子，恨不得让他人间蒸发的岳父岳母，发出还钱威胁通牒的催收高炮... 且看他如何用那六十年的未来先知扭转乾坤，引领狂潮，缔造出全球无以抗衡的商业帝国来！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe9a31ceb5c4bf11c7ebe04836ac79917~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=oevHwLw7Kd6P0pu2JLJ%2F7ZQR3kU%3D",
-          "url": "https://fanqienovel.com/page/6976895632640314375"
         },
         {
           "title": "重生1993，暗海",
           "author": "神想出去浪",
-          "reads": "21.4万",
+          "reads": "21.3万",
           "intro": "实体书《怒海镇渊》已上市，10月11日晚19：00正式预售【重生+悬疑+卧底+复仇+反毒+反间谍，金手指非常弱，依靠本身能力，高智商对决，需要带脑子，没有装逼打脸！适合老白，看懂了会很过瘾；性急的，想要无脑爽的朋友们慎入，一目十行会看不明白】 三十年前，安小海被人层层设计，失手杀人，身陷囹圄，从人生的巅峰跌到谷底！ 二十年暗无天日的牢狱生涯将他摧残得不成人形！出狱后艰难挣扎十年便郁郁而终。 安小海穿越到了三十年前的自己身上，上天给了重生的机会，安小海不愿再次错过！为何被被如此针对？！为何被如此残忍的对待？为何那背后的黑手就是不愿意放过？！ 觉醒的安小海拼尽全力，戳破重重黑幕！ 重活一次，必须振作！必须沉冤得雪！必须掌控命运！ 安小海周旋于各种各样的危险之间，抽丝剥茧间，一个又一个阴谋被戳穿，巨大的阴影渐渐浮现！ 安小海不再是曾经那个柔弱的羔羊了，看他如何绝境反杀，翻云覆雨！！！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19d98ca25981000b6c0d0d0dc620e2bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=6OLIHlAhUf%2Bl4Sc1cJ7xWg3wMTQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o19d98ca25981000b6c0d0d0dc620e2bb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408372&x-signature=%2Fqsws%2BEU48UG%2FO7NlKnQKyxGDXE%3D",
           "url": "https://fanqienovel.com/page/7284260705774078987"
         },
         {
           "title": "重生：回到1983当富翁",
           "author": "恩怨各一半",
-          "reads": "20.4万",
+          "reads": "20.2万",
           "intro": "（实体书在京东商城上线啦，内容经过精修更加精彩，目前优惠多多，喜欢的朋友速去抢购哦）上市执行总裁周于峰意外重回1983年，这是一个计划经济、摸着石头过河的年代，面对想要离婚的娇妻，生活艰难的弟弟、妹妹，且看他翻手为云、手为雨、纵横商海，改变未来格局！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee96cda71e864a562b4a2e77fb0d6957~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=g9%2Fk3l9c82AighbA7dNfv%2F690ZY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee96cda71e864a562b4a2e77fb0d6957~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=i2VXxUUeIl2xUBW7YWX7ivHfktA%3D",
           "url": "https://fanqienovel.com/page/6901924870733433863"
         },
         {
           "title": "赶海：满海极品可媳妇不让下床啊",
           "author": "从容叙事",
-          "reads": "19.7万",
+          "reads": "19万",
           "intro": "【赶海+轻松娱乐+神豪+钓鱼】 回到2000年，家徒四壁，父母失望，哥嫂嫌弃，要把生病的妻女赶出老宅！ 吴岁攥着一把破沙铲，激活【海洋图鉴系统】，双眼化作扫描雷达，方圆百米海货无所遁形！ 白光：普通蛤蜊；绿光：极品青蟹王；紫光：中华锦绣大龙虾；金光：野生极品大黄鱼！ 当村里老渔民还在烂泥里苦哈哈挖蛤蜊时，吴岁已经一铲子挖出了极品大青蟹。 “叮！解锁稀有图鉴，奖励积分100，系统雷达升级为深海探测仪！” 从沙滩捡漏，到近海捕捞，再到远洋巨物，吴岁承包了整片海洋，一不小心，成了全球最大的海产大亨，可媳妇天天缠着，床都下不了……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o974ac7996144d80a80b5331a4cc80b73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=qKx1C3HBK2tOQus814mXopEsvno%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o974ac7996144d80a80b5331a4cc80b73~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=tBNSc2DP3dGbg7Hjc%2F2BMwJNcDM%3D",
           "url": "https://fanqienovel.com/page/7649995319387622424"
         },
         {
-          "title": "重生02，从天涯网到互联网帝国",
-          "author": "小吃街",
-          "reads": "19.6万",
-          "intro": "［纯手搓，重生，互联网商战，文娱，多女主］ 扑街国企会计，回到02年，被度娘扫地出门。 此时互联网寒冬正徘徊在黎明前的黑暗。 企鹅、阿里、千度蓄势待发，但谁也没有彻底掌控整个赛道。 雷布斯还在金山卖软件。 一切都还来得及。 肖扬以颜色小说开启中文社区平台之争，随后游戏、音乐、影视、搜索、电商、社交…有互联网的地方就有他的身影。 都说韩国人永远离不开三星、死亡和税收。 那20年后，东大人也永远无法失去海角集团！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba957f5194cb601ce5f44b41fb71f9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=LYl%2BoMJwz9mfj%2Bry7dnBDtqCJrA%3D",
-          "url": "https://fanqienovel.com/page/7626375075012283416"
+          "title": "让你管食堂，你一天一道国宴？",
+          "author": "笑不掩瑕",
+          "reads": "24.8万",
+          "intro": "苏澈在江城一中租了个三平米小档口，觉醒“国宴系统“。 　　每天一道国宴菜，做完即止。 　　全校师生疯了，校长端着碗蹲在档口前：“老板请自重，这里是学校，你把这当御膳房了？“",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o250bf5ef63023c984faa0e4a0c1bacfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=1%2FiH1%2BUfvOc99wBcQlx%2ByGGly%2BA%3D",
+          "url": "https://fanqienovel.com/page/7706755058167204888"
         },
         {
           "title": "年代：每日情报开局截胡女儿国王",
           "author": "我打宿傩两拳",
-          "reads": "18.9万",
+          "reads": "19万",
           "intro": "【年代+多女+打猎+杀人夺宝+神医！！！】 【1个知青点，10个女知青~你懂得~】 儿子！不是我跟你吹，当时女儿国王就在俺们村插队，当时差点被两个男知青糟蹋，要不是你爹我出手，她哪有后面的成就？ 只可惜了，那时侯俺不懂事，但凡心狠一点，你娘就是女儿国王了！ 还有后来村里来的俩双胞胎女知青，长得那叫一个水灵，当时她俩饿的眼睛都绿了，但凡给她俩扔俩窝头，她俩肯定能跟我！ 还有隔壁村的老右派吴老头，被斗的时候不知不吭，谁先到他能是北大的副校长，平反的时候是被小轿车接走的！ 特么得，我当时但凡多帮衬他一下，说不定也能鸡犬升天啊！ 对对对！ 我给你说个秘密，我们村原来的土财主.... 眼看着病床上的父亲，眉飞色舞的讲述他错过的青春历史！ 林墨不由翻了个白眼，特么得，老东西，你就吹吧！ 然而下一刻。 林墨的眼前一黑。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2015776bfef606644161d0c5dfa069a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=3WrxMdzQ9lRsx4NYi61ncDpDzAU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2015776bfef606644161d0c5dfa069a5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=fu6urPQUqKWmw18hzaJAYp8cJn8%3D",
           "url": "https://fanqienovel.com/page/7654222854115839000"
         },
         {
-          "title": "都重生了谁还混社会",
-          "author": "无聊小白啊",
+          "title": "重生02，从天涯网到互联网帝国",
+          "author": "小吃街",
           "reads": "18.8万",
-          "intro": "短剧：义薄云天之从头再来已上映 本书原名【都重生了谁还混社会】 【重生+商业+小弟众多+不舔狗+不窝囊+走正道+遵纪守法】 一代社会大佬重回2010。 重蹈覆辙继续混社会？还是抛弃小弟走光明大道？ 不！我不选！ 这一世我秦江要带着小弟走光明大道。 “不是，你说他是正经商人，谁家商人手底下几百个兄弟啊。” “松江就是从天上掉下一个铜子也得姓秦。” “他秦江到底有什么背景啊。” 秦江：不是，我正经商人，从不犯法，为啥你们都叫我大哥啊",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o40246c3b5ff1eab3ba844b12f9a38077~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=iI%2BMlxGNcqyyMOPQ6WumIThG8P4%3D",
-          "url": "https://fanqienovel.com/page/7392160311094037529"
+          "intro": "［纯手搓，重生，互联网商战，文娱，多女主］ 扑街国企会计，回到02年，被度娘扫地出门。 此时互联网寒冬正徘徊在黎明前的黑暗。 企鹅、阿里、千度蓄势待发，但谁也没有彻底掌控整个赛道。 雷布斯还在金山卖软件。 一切都还来得及。 肖扬以颜色小说开启中文社区平台之争，随后游戏、音乐、影视、搜索、电商、社交…有互联网的地方就有他的身影。 都说韩国人永远离不开三星、死亡和税收。 那20年后，东大人也永远无法失去海角集团！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba957f5194cb601ce5f44b41fb71f9a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=Pq3xX5bhQqRnUXogu2S81Nyq1iU%3D",
+          "url": "https://fanqienovel.com/page/7626375075012283416"
+        },
+        {
+          "title": "诸美相伴，我的互联网大鳄之路",
+          "author": "吾爱杨",
+          "reads": "18.5万",
+          "intro": "都说不要美化那条自己未走过的路，但谁又能确定，那条不一样的路上会是怎样的风景。 一觉醒来回到2002年高考前夕，杨骁知道自己的机会来了。 …… （前期稍慢热，恳请大家支持，WZ完本《我当的哥那些年》）",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1429c70c328d964723c0fabec1e87f5a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=qLIJsAE6buboxLVjhpOEJkWC3t0%3D",
+          "url": "https://fanqienovel.com/page/7636629280025218072"
         },
         {
           "title": "东北振兴，千万员工BUFF拉满",
           "author": "新秋十三",
-          "reads": "18.7万",
+          "reads": "18.4万",
           "intro": "【重振东北工业】+【实体为王】+【多跨行企业】+【发展基建】+【千万员工】+【全球布局】 　　一朝醒来。 　　重回九五年代东北。 　　此时，国企低迷，工厂破败，下岗工人如潮，曾经辉煌一时的东北工业日渐落寞。 　　“系统？” 　　“开办工厂公司，招募员工……” 　　“每个员工每月奖励一百块钱。” 　　“忠诚度0-100，对公司忠诚度越高，奖励系数越高，乘以一百块奖金基数得到的最终奖金也就越高。” 　　“奖金以次月公司的正常营收情况合理额外发放，未发放可储存……” 　　周正激昂畅想，“这我要是有一千万员工……” 　　从老本行土木工程开始，成立建筑队，盘活破产企业、研发重工技术、再到造船航空航天电力能源半导体…… 　　凭借着系统和未来几十年发展路线认识。 　　从二十人的施工队到一千万人的全球工业集团，从最初振兴东北，挽救下岗大潮到后来坐拥东北工业基地，西北工业基地，西南工业基地的世界工业巨头。 　　周正毫不愧疚的说…… 　　“系统，给我来份订单！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a08738bb5269aaca1f5abeb94d3bb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=qrgko%2F1JlX2oS0VOTXUQmxCsmwU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6a08738bb5269aaca1f5abeb94d3bb67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=KF9FN3XAdbgr%2BlXxHvH3rfBxPxw%3D",
           "url": "https://fanqienovel.com/page/7652561655762521113"
+        },
+        {
+          "title": "都重生了谁还混社会",
+          "author": "无聊小白啊",
+          "reads": "18.1万",
+          "intro": "短剧：义薄云天之从头再来已上映 本书原名【都重生了谁还混社会】 【重生+商业+小弟众多+不舔狗+不窝囊+走正道+遵纪守法】 一代社会大佬重回2010。 重蹈覆辙继续混社会？还是抛弃小弟走光明大道？ 不！我不选！ 这一世我秦江要带着小弟走光明大道。 “不是，你说他是正经商人，谁家商人手底下几百个兄弟啊。” “松江就是从天上掉下一个铜子也得姓秦。” “他秦江到底有什么背景啊。” 秦江：不是，我正经商人，从不犯法，为啥你们都叫我大哥啊",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o40246c3b5ff1eab3ba844b12f9a38077~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=M%2BdRKWB%2FXbTaboKKy%2BNtIEUK%2Bps%3D",
+          "url": "https://fanqienovel.com/page/7392160311094037529"
         },
         {
           "title": "高二分科，我选校花也选亿万身家",
           "author": "黑狗不爱吃汤圆",
-          "reads": "18.2万",
+          "reads": "18万",
           "intro": "【无系统+慢节奏+白月光+不种马+实业兴邦】 漫剧已出，大家可以去看看。 2011年，高二分科前夕，顾屿重生了。 他做的第一件事，不是买彩票，也不是炒房，而是改选文科，坐回苏念身边。第二件事，是借走她的电脑，在知乎写下一个没人相信的预言。 欧债危机、移动互联网、数字支付、新能源汽车、人工智能……当所有人还在争论风口会不会来时，顾屿已经站在下一个时代等他们。 一款小游戏，为他换来第一桶金；一篇匿名文章，让资本大佬连夜登门；一套支付体系，逼得巨头全面迎战；一篇注意力机制论文，令硅谷集体失眠。 别人重生只想赚快钱，顾屿却把利润砸进芯片、算力、电池和汽车。 多年以后，当全球科技巨头围堵他的商业帝国，有人问他为什么非要走这条最难的路。 顾屿牵住苏念的手，看向身后的产业版图。 “因为当年我答应过她。” “顶峰相见。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8bed64f70efb09414b8eca3ff47844c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=G32VF%2FHnpxkkfVLPT27XjZLoqlI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob8bed64f70efb09414b8eca3ff47844c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=ZfOSJTcvV0ZzhJrBi1N%2FnziESyI%3D",
           "url": "https://fanqienovel.com/page/7570418676646562841"
         },
         {
-          "title": "说好不谈恋爱，我成首富你哭什么",
-          "author": "聚散两茫茫",
-          "reads": "17.8万",
-          "intro": "【漫剧已上，大学校园生活、多女主、世界杯第一桶金、互联网、投资】 叶辰重生了，这一次他不想卷了。 考个魔都顶尖985，让父母好好享受生活，赚点花不完的小钱。 世界杯随便买买，几百万到手。 写个小游戏，每个月流水几千万。 在学校里，他是经常逃课，不显山不漏水低调的叶同学。 可他的身份终究瞒不住。 当全校最美的那几个女生都围着他转，当他的名字出现在福布斯榜单上，全校沸腾了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1a6b485928d15ba302e1c09baa5fe9bc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797324370&x-signature=0qXwakr18ar4q1BG7y%2BNZTgfUrg%3D",
-          "url": "https://fanqienovel.com/page/7638560207525661720"
+          "title": "穿越60带着空间当保安",
+          "author": "六界无好人",
+          "reads": "17.2万",
+          "intro": "我是谁，我在哪儿，人家是穿越我也是穿越，人家秒天秒地秒空气，王霸之气一震要啥有啥。我穿过来要啥没啥不说，连个饭都吃不饱。十六岁的年龄，十三四的体格，一阵风都能刮跑，我的系统呢，不是都是系统是标配吗…………",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe10de80fac30efccbc2dc90bbd006a65~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408376&x-signature=bBSylUcZ6kr41xz%2Bn%2FUfxAx155k%3D",
+          "url": "https://fanqienovel.com/page/7433137173236304958"
         }
       ]
     }
