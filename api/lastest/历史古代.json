@@ -1,7 +1,7 @@
 {
   "type": "历史古代",
-  "date": "2026-12-09",
-  "prev_date": "2026-12-08",
+  "date": "2026-12-10",
+  "prev_date": "2026-12-09",
   "category": {
     "name": "历史古代",
     "trend": {
@@ -11,79 +11,79 @@
       "dropped_books": [],
       "top_risers": [
         {
-          "title": "大明：我朱标没死，靖难不复存在",
+          "title": "我家世代提刀，到我这儿提笔了！",
           "change": "+2"
         },
         {
-          "title": "北魏枭雄",
-          "change": "+2"
+          "title": "文臣尽头是武斗？我在朝堂横着走",
+          "change": "+1"
         },
         {
-          "title": "我叫九江，李景隆那个九江！",
+          "title": "我在大明那些年",
           "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "大唐长生者，但开局在玄武门？",
-          "change": "-2"
-        },
-        {
           "title": "女频世界，你们的王来了",
           "change": "-2"
         },
         {
-          "title": "魏家孽种成首辅，全族跪求我认祖",
+          "title": "大明：开局政变，请洪武赴死！",
+          "change": "-1"
+        },
+        {
+          "title": "大明：我朱标没死，靖难不复存在",
           "change": "-1"
         }
       ],
       "reads_growth": [
         {
-          "title": "皇家金牌县令",
-          "growth": "+1.1万"
-        },
-        {
-          "title": "我叫九江，李景隆那个九江！",
-          "growth": "+6000"
-        },
-        {
           "title": "一觉醒来，朕的大明只剩十天了？",
+          "growth": "+1.0万"
+        },
+        {
+          "title": "皇家金牌县令",
           "growth": "+6000"
+        },
+        {
+          "title": "我家世代提刀，到我这儿提笔了！",
+          "growth": "+5000"
         }
       ],
-      "summary": "《大明：我朱标没死，靖难不复存在》排名上升+2位；《皇家金牌县令》阅读量+1.1万。"
+      "summary": "《我家世代提刀，到我这儿提笔了！》排名上升+2位；《一觉醒来，朕的大明只剩十天了？》阅读量+1.0万。"
     },
     "books": [
       {
         "title": "持械入宋",
         "author": "茶根儿",
-        "reads": "103.2万",
+        "reads": "101万",
         "intro": "宋末年，烽火连天。一支执行任务的现代五人小队，意外坠入时空隧道，全员携械穿越到大宋。队长林昭 —— 京片子冷静果决，统帅全局。狙击手谢长风、军械师马振邦 —— 一口东北大碴子，战力拉满。通信兵王浩川 —— 广东仔，情报组网，眼观六路。湘妹子医官陈素 —— 妙手回春，战地玫瑰。以现代人的视角看大宋，这将是一场现代与古代的文化冲突，将是一场科技的降维碾压。大宋注定将不再平凡。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=yEVcFROTPyEyg%2BEt9fMFd37c9SE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=pZrOlVFMretaboXvZlY4VJRRwN8%3D",
         "url": "https://fanqienovel.com/page/7616151491132279832"
       },
       {
         "title": "我叫九江，李景隆那个九江！",
         "author": "绕指烟寒",
-        "reads": "55.8万",
+        "reads": "56.2万",
         "intro": "我舅爷是洪武皇帝，父亲是国公，表叔是最稳太子，你让我别拽？有哪条大明律规定人是不可以拽的？拽犯大明律吗？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o81446720d7d35c312b4e2d1e42ae4ed2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=8p7qdYgA85RSf3vOlfGjizR7960%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o81446720d7d35c312b4e2d1e42ae4ed2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=y7K1aKiH3njQ70Tqppl6BTwF2Lw%3D",
         "url": "https://fanqienovel.com/page/7694087107047869465"
       },
       {
         "title": "魏家孽种成首辅，全族跪求我认祖",
         "author": "生活中的咸鱼",
-        "reads": "54.5万",
+        "reads": "53.7万",
         "intro": "（别名《魏狐》） 【权谋】【单女】【群像】【魏党】 落地即罪，赐名逆生。 降生之日，母殁于产褥，祖恸于堂前。 满门侧目，皆谓我乃换命灾星。 亲父厌之如仇寇，嫡兄视之如晦气，继母笑里藏刀。 十载偏院，灯昏炭冷，冬夜无温，岁衣薄短。 我身非将种，不晓武艺，无系统加身，无金手指傍身。 唯一倚仗者，手中的笔，与心中的规矩。 以礼为刀，以法为盾，以君恩为身，以臣节为名。 朝堂刀光，皆是文章，九边风沙，俱是棋局。 不求闻达，只求无愧于心。 逆生者，逆境而生也。 天不赐路，便自己走一条。 ..... 昔者周公吐哺，一饭三起，恐失天下之贤，故天下归心。 今者魏公执笔，孤灯长明，不失君父之托，故四代周宁。 周公以礼乐开周，魏公以礼法扶周。 一圣一臣，隔代相望。 生前，他叫逆生，因为他活在逆境里。 身后，他叫魏公... 千古庙堂，二公同名。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fd7628a8d8e062c2a19d233ce7564f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=M3r6jNGNVEjrwCoZXfDMmUHcG38%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fd7628a8d8e062c2a19d233ce7564f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=9xT8zo5AQpWDR%2B%2BGz3QRYPk6vog%3D",
         "url": "https://fanqienovel.com/page/7612158980839722046"
       },
       {
         "title": "冒姓琅琊",
         "author": "东周公子南",
-        "reads": "42.7万",
+        "reads": "42.5万",
         "intro": "（别名《关于南朝贵公子是我冒充的这回事》） 穿越不是请客吃饭，穿越是步步杀机。 江南妩媚，壮志常销。 自古南朝势弱，英雄气促。 没有金手指，没有系统，更没有什么二世为人，一切从零开始！ 原主记忆：无！ 身份：无！ 物资：无！ 当真实的穿越来临，我们能活多久？ 南方门阀世族，权力网络，纵横交错；北方孝文大帝，铁骑连营，窥江不去。 朝局晦暗难明，内外张机设阱，任你貌比潘安，才拼宋玉，都难免入彀，难逃入局。 然高石入海，能激千尺浪；明月飞舟，可乘万里风。 谁承想，草芥之身，却赢了个花团锦簇？ 人难量，涓流一滴，能闹了个浩浩荡荡！ 曾天命疏狂，夜宿龙床；也曾肝胆奇谋，枭首名王。 轻鞭犯夜，封还天子制诏；素手长携，不负佳人香雪。 既有狂风为祟，浮云作孽， 那就弹压江山，品题风月，也补天裂！ （实体书已出版）",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o40b8a1c9ad4c18298349ef8fe897eaa6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=PrsSn5Cis93%2B8q0b0DTqad9IJU4%3D",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/ai/p2o40b8a1c9ad4c18298349ef8fe897eaa6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=%2FHqV0oH%2BLSo1vxYAWos06cb%2F%2Bw8%3D",
         "url": "https://fanqienovel.com/page/7414011485757639704"
       },
       {
@@ -91,127 +91,127 @@
         "author": "星星子",
         "reads": "42.1万",
         "intro": "【番茄搜索可看短剧：《千古第三阳谋》】 高阳穿越大乾，恰逢女帝登基，广聚天下人才，于是以一介毒士，毛遂自荐！ 女帝：“当你亲手灭了仇家全家，看着满地尸体，却突然发现屋里还有一个孩子，你该如何是好？” 高阳：“臣会说记住我的脸，下次见面，我就不手下留情了，接着转身离开，再猛然回头，大笑一声，哈哈，小子我们又见面了！” 女帝：“……” 女帝：“眼下两军交战，我军却爆发瘟疫，人心涣散，有何良计？” 高阳：“我有一计，可用军中投石机，将沾染瘟疫的尸体，投入敌军阵营，亦或是将多余的尸体放入敌军上游的水源之中！” 女帝看着风轻云淡的高阳，嘴角一抽，“朕这是找了个活阎王啊！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2off95b13ed1d339efe994ca9034c2646a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=%2FkHPgyfohALuita6Ad8TUVzzXX8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2off95b13ed1d339efe994ca9034c2646a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=2VpABs6hx69gd%2FpnQ0t1DLtT%2BGg%3D",
         "url": "https://fanqienovel.com/page/7363901972950305854"
       },
       {
         "title": "朱标私生子，老朱逼我当皇帝！",
         "author": "红胜火",
-        "reads": "37.1万",
+        "reads": "36万",
         "intro": "秦野穿越大明，只想当一个小地主。 闲暇之时读读书、钓钓鱼，争取考个小秀才。 然而，洪武二十五年秋，距离大明太子朱标去世半年，他的院子里突然闯进来一个非常霸道且蛮横的老头，不仅逼着他读书学习，还要逼着他继承家业！ 秦野想学文，老头给他请来状元当先生。 秦野想习武，老头给他请来蓝玉当师父。 正在秦野忍受不了老头对自己的管教，准备带着金银细软跑路之时，老头带他来到皇宫，指着奉天殿的皇帝宝座。 “大孙，咱死之后，咱大明的皇位就是你的！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0df7c969f1108099e90b0d903e2b9f69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=oJ4BqkFSzWibiQRM6TCaebql81o%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0df7c969f1108099e90b0d903e2b9f69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=5XomOkpxX60Z%2F7e84%2Fq%2BLfzuRvo%3D",
         "url": "https://fanqienovel.com/page/7667415571012520985"
       },
       {
         "title": "哈哈哈，大明",
         "author": "微微的薇",
-        "reads": "35.5万",
+        "reads": "35万",
         "intro": "在这个都在造反的时代里。 要想活下去就得比所有反王都狠，就得当最大反王，先干高迎祥，再干张献忠，干完了李自成，直接干八旗。 奴儿，你们的皇帝回来了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e7c3b94a0b4c31ed65bd3d1b3a9cc850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=t0LhvhFBCMrtrM8nZQdYWgUtlJw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e7c3b94a0b4c31ed65bd3d1b3a9cc850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=5OXgTLLjKyTPnkLC5a8twFrA8mE%3D",
         "url": "https://fanqienovel.com/page/7477576232578599998"
       },
       {
         "title": "一觉醒来，朕的大明只剩十天了？",
         "author": "土崩瓦解",
-        "reads": "30.3万",
+        "reads": "31.3万",
         "intro": "原书名《一觉醒来，朕的大明只剩十天了？》 崇祯十七年，大明亡国倒计时。（无系统） 昏睡在龙椅上的朱由检，做了一个漫长而真实的梦。 梦里，他变成了一个孩童，在几百年后学习。 翻开了写满自己屈辱结局的《明史》。 最后成为了一名经受现代军事淬炼的铁血军人。 二十年磨砺，一觉梦醒。 案头依旧是堆积如山的报丧奏疏，面对的依旧是虚伪作态的贰臣。 是濒死前的走火入魔？还是一场造化？ 朱由检看着自己不再颤抖的双手，眼底迸发出骇人的杀机。 攀科技树根本来不及，他唯有利用先知先觉和帝王生杀大权！ 先拿老丈人祭旗，假装昏庸贬忠臣！ 当屠刀悬在百官头顶，历史的车轮已悄然偏航。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa2d8f93c77b0f2864c1d0944f828eef5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=rsVjww6%2BQnHlEkiuk4tqhop%2FJEs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa2d8f93c77b0f2864c1d0944f828eef5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=9VvfcyFyR4nUsDWHhqYwoZKwVjo%3D",
         "url": "https://fanqienovel.com/page/7610450109486091288"
+      },
+      {
+        "title": "我家世代提刀，到我这儿提笔了！",
+        "author": "牧野横舟",
+        "reads": "29.4万",
+        "intro": "穿越成侯府世子，本该享尽荣华。 可江小白一睁眼，却发现自己已经半只脚踩进了鬼门关。 亲爹最厌文官，前身却偏偏买了个状元！ 金榜题名那一日，不是风光无限，而是杀机临门！ 满城都在等着看他掉脑袋。 可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！ 诗词惊世，文章镇国，权谋入局，搅动朝堂风云！ 既然你们要逼我上绝路，那我便踏着你们的尸骨，一路杀到天下皆惊！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc9547a52cbccdf9b13ca98e0e180b57f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=0UpOfHE2GIIG6BKOzX8F%2F4d%2BREo%3D",
+        "url": "https://fanqienovel.com/page/7623459019432152089"
       },
       {
         "title": "大明：开局政变，请洪武赴死！",
         "author": "小小西下士",
-        "reads": "29.6万",
+        "reads": "29.3万",
         "intro": "【纯古法手搓工艺】 洪武二十五年，太子朱标薨。 朱元璋夜召朱标二子，问其志向。 朱允炆立志使天下太平，百姓安乐。 上称：“善。” 又问次子允熥。 朱允熥曰：“愿为凤阳一乞儿。” 帝大怒，遂废为庶人。 是夜，风雨大作，朱允熥剑指皇宫，向世人宣告。 我！当今皇帝之嫡孙、懿文太子之嫡子、已故太子妃常氏之遗孤，今夜请洪武赴死！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o60a9db0ca683de79f4d7913850bc9122~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=Ye3w9LGMo7zB8PFQVg2IxoD1%2BBY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o60a9db0ca683de79f4d7913850bc9122~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=Q6WI%2Bn3nHpmq4ZQAxVbcUUBGURQ%3D",
         "url": "https://fanqienovel.com/page/7685592130961558552"
       },
       {
         "title": "大明：我朱标没死，靖难不复存在",
         "author": "彼岸三七",
-        "reads": "29.1万",
+        "reads": "27.8万",
         "intro": "史书记载：太子朱标，洪武二十五年病逝。 史书没写：他死过一次，又活了。 魂游三日，他把大明二百七十六年的结局全看完了—— 靖难、焚宫、土木堡、煤山上那根上吊的白绫。 再睁眼，是洪武二十四年的病榻。炭火正旺，他爹朱元璋红着眼眶守在床前；他最疼的幼子跪在地上，瘦得只剩一把骨头。 而那个本该哭得最伤心的太子妃，嘴角挂着一抹他永远忘不掉的笑。 史书没告诉他的真相，他看见了。 史书没写到的仇人，他记住了。 这一世，他要把大明的悲剧一笔一笔讨回来。 朱标没死，靖难，也没了。 【他醒来后下的第一道旨，能吓你一跳——点开即见】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o08469b39f7e528b02a2c8578c30c5a27~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=338E7ub7rfUjzQRpWxdnLj%2BW4l4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o08469b39f7e528b02a2c8578c30c5a27~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=F4YGOszGeDIjMLcP0AAYBCnneQY%3D",
         "url": "https://fanqienovel.com/page/7650882916947332121"
-      },
-      {
-        "title": "我家世代提刀，到我这儿提笔了！",
-        "author": "牧野横舟",
-        "reads": "28.9万",
-        "intro": "穿越成侯府世子，本该享尽荣华。 可江小白一睁眼，却发现自己已经半只脚踩进了鬼门关。 亲爹最厌文官，前身却偏偏买了个状元！ 金榜题名那一日，不是风光无限，而是杀机临门！ 满城都在等着看他掉脑袋。 可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！ 诗词惊世，文章镇国，权谋入局，搅动朝堂风云！ 既然你们要逼我上绝路，那我便踏着你们的尸骨，一路杀到天下皆惊！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc9547a52cbccdf9b13ca98e0e180b57f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=2VGmbZCoDVXUQC%2FbtQV8QdXl1oo%3D",
-        "url": "https://fanqienovel.com/page/7623459019432152089"
       },
       {
         "title": "大唐长生者，但开局在玄武门？",
         "author": "抱星明月居",
-        "reads": "28.6万",
+        "reads": "27.7万",
         "intro": "唐诗三百首，两百忆盛唐！ 没有人不热爱这盛大的王朝，正如没人不怀念那盛世长安！ 这是诗与歌交织的时代，是血与火纷飞的时代！ 丝绸之路的骆驼铃声，市井下的灯火阑珊，街道上的人间烟火，朱雀街上的猎猎旌旗——绘画出了极致的辉煌！ “......” 陈怀安穿越而来，成为了一个被时间遗忘之人。 他不知道这到底是恩赐，还是诅咒。 但他想，这盛世长安，应该好好看看。 不过现在有一个很严重的问题摆在他面前...... 陈怀安（破音）：“什么叫现在是武德九年，六月初三，明天玄武门大团建就要开始了？” “我他娘还在李建成麾下！？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o515aaa52bc042755fbc14d8d92d17e52~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=r49fD5R6geWyVXbdXcVVENMz5GM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o515aaa52bc042755fbc14d8d92d17e52~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=MMy85wYwensWcNqxOKotnvl1u9U%3D",
         "url": "https://fanqienovel.com/page/7640024268096408601"
-      },
-      {
-        "title": "我祖父是朱元璋",
-        "author": "岁月神偷",
-        "reads": "26.1万",
-        "intro": "我有个最尊贵的名字，朱允熥。 我是大明太祖的嫡孙，太子朱标之嫡子。母亲是常遇春之女，舅爷是蓝玉。 我是大明最尊贵的皇孙，也是大明皇位，最有分量的，最为合法的继承人。 我将开创一个不一样的大明，风华无双，日月昌明。海纳百川，四海来拜。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/b9af0d0d67fd760834c0de25bff6b3ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=%2FWGEc7oSQP%2B6SJh8j4IDCQp7%2BiE%3D",
-        "url": "https://fanqienovel.com/page/6909448739476212749"
       },
       {
         "title": "文臣尽头是武斗？我在朝堂横着走",
         "author": "Diki粑粑",
-        "reads": "25.7万",
+        "reads": "25.9万",
         "intro": "王尚书家满门清瘦文臣，个个温雅单薄，提笔能写千言策论！唯独次子王令是异类——九尺巨汉，肩宽堵门，单手扛起满缸水，站在文人堆里像野牛闯进兰草圃。 读书？夫子讲半刻，他昏睡一整晌；背书？《大学》全篇，半个字记不住！ 眼看全家指望全垮，大哥顶着孱弱之躯喘着气劝：“家中朝堂四面树敌，你再不读书，咱们全家任人拿捏！” 王令：我太难了！穿越历史研究生，空有一身千斤蛮力，被困清流文官窝！读不进经书？没事，后世千古诗词我倒背如流。 谁料国子监一战封神，校文连作边塞绝唱，一句丹心震彻京华，科举一路平步青云直达金銮！ 朝堂之上，新贵王侍郎活动粗硕臂膀，目光扫过一众言官，淡淡开口：“论经义诗词，诸位尽管切磋；若想背后构陷、阴私算计…… 我这身力气，当年那老翰林都能随手挂上枣树！” 满朝文武，集体噤声！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8e6dbcb3a6444dfce02582fc2180d8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=nMfgWfFT%2FaLhPORZwoFckjAiYmE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8e6dbcb3a6444dfce02582fc2180d8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=CC1%2FoO0YjtApDZ17bOuZG9a2msA%3D",
         "url": "https://fanqienovel.com/page/7664273251073264665"
+      },
+      {
+        "title": "我祖父是朱元璋",
+        "author": "岁月神偷",
+        "reads": "25.8万",
+        "intro": "我有个最尊贵的名字，朱允熥。 我是大明太祖的嫡孙，太子朱标之嫡子。母亲是常遇春之女，舅爷是蓝玉。 我是大明最尊贵的皇孙，也是大明皇位，最有分量的，最为合法的继承人。 我将开创一个不一样的大明，风华无双，日月昌明。海纳百川，四海来拜。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/b9af0d0d67fd760834c0de25bff6b3ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=HHIQfSJ8%2F34RUJ6s8fyuRvMpMzk%3D",
+        "url": "https://fanqienovel.com/page/6909448739476212749"
       },
       {
         "title": "北魏枭雄",
         "author": "随笔道人",
         "reads": "24万",
         "intro": "晋祚倾颓，以至神州陆沉，五胡竞逐中原，四海鼎沸。 孝文迁都改制，融胡汉之俗，欲开万世太平。 然改制遗患，勋贵离心，庙堂暗潮汹涌，国基渐生裂痕。 自古盛衰相循，盛极难久。 元魏之基，已然风雨飘摇。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o745f9979c0ac57a8fba7c6ba3ebfdbf7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=jFAiIfsHxqi7ZA9E%2BespKEQdQc8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o745f9979c0ac57a8fba7c6ba3ebfdbf7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=6TS43njmwruu8qpx7DgZuxmY4cs%3D",
         "url": "https://fanqienovel.com/page/7667974719122983960"
       },
       {
         "title": "寒门屠户之子的科举日常",
         "author": "Diki粑粑",
-        "reads": "24万",
+        "reads": "23.7万",
         "intro": "王屠夫家满门壮汉，个个人高马大，膘肥体壮，活脱脱一窝黑熊精转世！偏偏小儿子王三牛是个异类——瘦弱、清秀、风吹就倒，站一起像只误入熊窝的小狐狸。 杀猪？猪血兜头浇下，他先晕了！种地？锄头比他人都高！眼看在家快成“废人”，老娘含泪拍板：“儿啊，你这样子只能去科举给自己挣条路了！” 王三牛：我太难了！穿越成病秧子，还被全家大力怪包围！杀不了猪，种不了地？行吧，只能勉为其难去科举了。 谁料想，童生、秀才、举人、进士……一路过关斩将！从七品县令到工部尚书，他硬是用笔杆子杀出了一条通天路！ 金銮殿上，新晋尚书王大人轻抚腰间祖传杀猪刀，微微一笑： “诸位同僚，寒门屠户之子在此！若想文辩，本官奉陪；若想武斗……此刀饮过千猪之血，也不介意多斩几个聒噪之人。” 满朝朱紫，汗透官袍!",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o985f5f0661dcb12bbc9790bbb36a27dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=Ga%2FY6H3HowzKLWCapZybKwLlty8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o985f5f0661dcb12bbc9790bbb36a27dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=8HvmorcySB0R2ihvOrF26KlmD7s%3D",
         "url": "https://fanqienovel.com/page/7532403250494966808"
-      },
-      {
-        "title": "女频世界，你们的王来了",
-        "author": "雨师赤松子",
-        "reads": "23.8万",
-        "intro": "【男频文】+【无敌】+【皇帝】+【爽文】+【多女主】 当李乾穿越到女频世界，变成不受宠皇子的第一天，就被狗皇帝贬去边关。 这十年，他跟将士们出生入死，拉拢起一股军队，就等起事了。 可突然，皇帝抛下江山，跟着白月光跑了。 太子跟其他几个皇子继承恋爱脑，也跑出去找真爱了。 于是，李乾稀里糊涂的登基了。 但他当上皇帝才知道，幽州二十万将士被逼造反。 可朝中大臣们只顾家里真假千金扯皮等情爱，不管国事。 再这样下去，大魏马上要完蛋了！ 李乾决不允许自己刚登基，就成为亡国之君！ 他要尽快收拾这帮官员，掌握大权，平定叛乱，坐稳这个皇位！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/761a21ea9743db48fae04bafa5dd836e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=uSTWL%2BdLUFnH1%2FdD1pPe3tkekLg%3D",
-        "url": "https://fanqienovel.com/page/7654804907483991065"
       },
       {
         "title": "我在大明那些年",
         "author": "青红",
-        "reads": "23.6万",
+        "reads": "23.4万",
         "intro": "【全网第一本大明长生文】李青穿越明初，机缘巧合下拜张邋遢为师，一直过着清闲日子。 洪武十五年，马皇后病重，因缘际会之下，李青成了主治医生。 至此，李青开启了他的大明之旅。 他曾经历洪武一朝的血雨腥风，也曾卷入靖难之役的残酷战争。 他看过永乐万国来朝的风华，也见过仁宣之治的繁荣盛世。 他曾做过锦衣卫，也曾入阁拜相。 他战过鞑靼、瓦剌，也打过倭寇。 他与王阳明是挚交好友，也和唐伯虎游逛青楼、风流狎妓…… 他是一个被时间长河遗忘的人。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4e7118f537a5de697ca26bf8475c6534~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=jj1RZZg1ckNCyegUaXpRi47jC1I%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4e7118f537a5de697ca26bf8475c6534~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=n%2BqXfv55pL8Svi7DwILJimhragQ%3D",
         "url": "https://fanqienovel.com/page/7171455391044209677"
       },
       {
         "title": "皇家金牌县令",
         "author": "板面王仔",
-        "reads": "22.8万",
+        "reads": "23.4万",
         "intro": "【种田＋轻松娱乐＋穿越】 方正一穿越至大景朝成为一名小县令。 花费七年时间打造了属于自己的世外桃源，本想做个土皇帝逍遥一生。 景和十三年，大景皇帝微服私访，偶然间误入桃源县.... 皇帝初入县内满心震惊！ 各种新奇之物，让人目不暇接。 “抽水马桶为何物？竟然如此方便！嘶...你们竟然用纸....？？” “这镜子也如天上之物？” “还有这.......” ........ 不久之后，皇帝携太子再临桃源县。 且看小县令如何玩转朝堂，迎娶公主，登顶权利之巅！ ..... 新书《末日生存方案供应商》正在连载中，已完本作品《修仙界第一混乱》",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/aa6ffbc640ec700ace6ab3866a75de1d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=ZM7ufhCic%2BAZN4VrykWdz8bmq2g%3D",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/aa6ffbc640ec700ace6ab3866a75de1d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=0SghbSVtOikdFT594YH3MBQh9jg%3D",
         "url": "https://fanqienovel.com/page/7046842344074644484"
+      },
+      {
+        "title": "女频世界，你们的王来了",
+        "author": "雨师赤松子",
+        "reads": "22.8万",
+        "intro": "【男频文】+【无敌】+【皇帝】+【爽文】+【多女主】 当李乾穿越到女频世界，变成不受宠皇子的第一天，就被狗皇帝贬去边关。 这十年，他跟将士们出生入死，拉拢起一股军队，就等起事了。 可突然，皇帝抛下江山，跟着白月光跑了。 太子跟其他几个皇子继承恋爱脑，也跑出去找真爱了。 于是，李乾稀里糊涂的登基了。 但他当上皇帝才知道，幽州二十万将士被逼造反。 可朝中大臣们只顾家里真假千金扯皮等情爱，不管国事。 再这样下去，大魏马上要完蛋了！ 李乾决不允许自己刚登基，就成为亡国之君！ 他要尽快收拾这帮官员，掌握大权，平定叛乱，坐稳这个皇位！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/761a21ea9743db48fae04bafa5dd836e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=hJ4Xc%2FmG0XhLYVRseIg4dXwSkZk%3D",
+        "url": "https://fanqienovel.com/page/7654804907483991065"
       },
       {
         "title": "斗酒诗百篇，还说你不是诗仙？",
         "author": "两仪殿",
-        "reads": "22.8万",
+        "reads": "22.1万",
         "intro": "【多女主+诗词+文章+轻松+种田】 穿越重文轻武的大乾，苏家先祖十代落榜，苏白只想勾栏听曲享受人生。 却不曾想随口几句诗词就名扬天下。这该死的才华！ 斗酒诗百篇，一词压大乾！我怎么成诗仙词圣了？ 自此，什么江南才女，绝美公主，江湖女侠...全都接踵而来，吵着要给他做老婆！ 参加科举，直接连中六元并成为太子之师！ …… 多年后，苏白的祖母：不是让你勾栏听曲么？怎么裂土封王了？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of3e4735a3cb0fb2d2ce5c353ac91363c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=LF59Q2VmD5zE0yCfSK05NrihUHI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of3e4735a3cb0fb2d2ce5c353ac91363c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=jEoABpWm%2Fsu64L5oMGZWbElXx2E%3D",
         "url": "https://fanqienovel.com/page/7650431880184990744"
       }
     ]
@@ -226,79 +226,79 @@
         "dropped_books": [],
         "top_risers": [
           {
-            "title": "大明：我朱标没死，靖难不复存在",
+            "title": "我家世代提刀，到我这儿提笔了！",
             "change": "+2"
           },
           {
-            "title": "北魏枭雄",
-            "change": "+2"
+            "title": "文臣尽头是武斗？我在朝堂横着走",
+            "change": "+1"
           },
           {
-            "title": "我叫九江，李景隆那个九江！",
+            "title": "我在大明那些年",
             "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "大唐长生者，但开局在玄武门？",
-            "change": "-2"
-          },
-          {
             "title": "女频世界，你们的王来了",
             "change": "-2"
           },
           {
-            "title": "魏家孽种成首辅，全族跪求我认祖",
+            "title": "大明：开局政变，请洪武赴死！",
+            "change": "-1"
+          },
+          {
+            "title": "大明：我朱标没死，靖难不复存在",
             "change": "-1"
           }
         ],
         "reads_growth": [
           {
-            "title": "皇家金牌县令",
-            "growth": "+1.1万"
-          },
-          {
-            "title": "我叫九江，李景隆那个九江！",
-            "growth": "+6000"
-          },
-          {
             "title": "一觉醒来，朕的大明只剩十天了？",
+            "growth": "+1.0万"
+          },
+          {
+            "title": "皇家金牌县令",
             "growth": "+6000"
+          },
+          {
+            "title": "我家世代提刀，到我这儿提笔了！",
+            "growth": "+5000"
           }
         ],
-        "summary": "《大明：我朱标没死，靖难不复存在》排名上升+2位；《皇家金牌县令》阅读量+1.1万。"
+        "summary": "《我家世代提刀，到我这儿提笔了！》排名上升+2位；《一觉醒来，朕的大明只剩十天了？》阅读量+1.0万。"
       },
       "books": [
         {
           "title": "持械入宋",
           "author": "茶根儿",
-          "reads": "103.2万",
+          "reads": "101万",
           "intro": "宋末年，烽火连天。一支执行任务的现代五人小队，意外坠入时空隧道，全员携械穿越到大宋。队长林昭 —— 京片子冷静果决，统帅全局。狙击手谢长风、军械师马振邦 —— 一口东北大碴子，战力拉满。通信兵王浩川 —— 广东仔，情报组网，眼观六路。湘妹子医官陈素 —— 妙手回春，战地玫瑰。以现代人的视角看大宋，这将是一场现代与古代的文化冲突，将是一场科技的降维碾压。大宋注定将不再平凡。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=yEVcFROTPyEyg%2BEt9fMFd37c9SE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oebea03312bde0ac26f4830d0681713eb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=pZrOlVFMretaboXvZlY4VJRRwN8%3D",
           "url": "https://fanqienovel.com/page/7616151491132279832"
         },
         {
           "title": "我叫九江，李景隆那个九江！",
           "author": "绕指烟寒",
-          "reads": "55.8万",
+          "reads": "56.2万",
           "intro": "我舅爷是洪武皇帝，父亲是国公，表叔是最稳太子，你让我别拽？有哪条大明律规定人是不可以拽的？拽犯大明律吗？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o81446720d7d35c312b4e2d1e42ae4ed2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=8p7qdYgA85RSf3vOlfGjizR7960%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o81446720d7d35c312b4e2d1e42ae4ed2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=y7K1aKiH3njQ70Tqppl6BTwF2Lw%3D",
           "url": "https://fanqienovel.com/page/7694087107047869465"
         },
         {
           "title": "魏家孽种成首辅，全族跪求我认祖",
           "author": "生活中的咸鱼",
-          "reads": "54.5万",
+          "reads": "53.7万",
           "intro": "（别名《魏狐》） 【权谋】【单女】【群像】【魏党】 落地即罪，赐名逆生。 降生之日，母殁于产褥，祖恸于堂前。 满门侧目，皆谓我乃换命灾星。 亲父厌之如仇寇，嫡兄视之如晦气，继母笑里藏刀。 十载偏院，灯昏炭冷，冬夜无温，岁衣薄短。 我身非将种，不晓武艺，无系统加身，无金手指傍身。 唯一倚仗者，手中的笔，与心中的规矩。 以礼为刀，以法为盾，以君恩为身，以臣节为名。 朝堂刀光，皆是文章，九边风沙，俱是棋局。 不求闻达，只求无愧于心。 逆生者，逆境而生也。 天不赐路，便自己走一条。 ..... 昔者周公吐哺，一饭三起，恐失天下之贤，故天下归心。 今者魏公执笔，孤灯长明，不失君父之托，故四代周宁。 周公以礼乐开周，魏公以礼法扶周。 一圣一臣，隔代相望。 生前，他叫逆生，因为他活在逆境里。 身后，他叫魏公... 千古庙堂，二公同名。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fd7628a8d8e062c2a19d233ce7564f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=M3r6jNGNVEjrwCoZXfDMmUHcG38%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fd7628a8d8e062c2a19d233ce7564f16~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=9xT8zo5AQpWDR%2B%2BGz3QRYPk6vog%3D",
           "url": "https://fanqienovel.com/page/7612158980839722046"
         },
         {
           "title": "冒姓琅琊",
           "author": "东周公子南",
-          "reads": "42.7万",
+          "reads": "42.5万",
           "intro": "（别名《关于南朝贵公子是我冒充的这回事》） 穿越不是请客吃饭，穿越是步步杀机。 江南妩媚，壮志常销。 自古南朝势弱，英雄气促。 没有金手指，没有系统，更没有什么二世为人，一切从零开始！ 原主记忆：无！ 身份：无！ 物资：无！ 当真实的穿越来临，我们能活多久？ 南方门阀世族，权力网络，纵横交错；北方孝文大帝，铁骑连营，窥江不去。 朝局晦暗难明，内外张机设阱，任你貌比潘安，才拼宋玉，都难免入彀，难逃入局。 然高石入海，能激千尺浪；明月飞舟，可乘万里风。 谁承想，草芥之身，却赢了个花团锦簇？ 人难量，涓流一滴，能闹了个浩浩荡荡！ 曾天命疏狂，夜宿龙床；也曾肝胆奇谋，枭首名王。 轻鞭犯夜，封还天子制诏；素手长携，不负佳人香雪。 既有狂风为祟，浮云作孽， 那就弹压江山，品题风月，也补天裂！ （实体书已出版）",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ai/p2o40b8a1c9ad4c18298349ef8fe897eaa6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=PrsSn5Cis93%2B8q0b0DTqad9IJU4%3D",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/ai/p2o40b8a1c9ad4c18298349ef8fe897eaa6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=%2FHqV0oH%2BLSo1vxYAWos06cb%2F%2Bw8%3D",
           "url": "https://fanqienovel.com/page/7414011485757639704"
         },
         {
@@ -306,127 +306,127 @@
           "author": "星星子",
           "reads": "42.1万",
           "intro": "【番茄搜索可看短剧：《千古第三阳谋》】 高阳穿越大乾，恰逢女帝登基，广聚天下人才，于是以一介毒士，毛遂自荐！ 女帝：“当你亲手灭了仇家全家，看着满地尸体，却突然发现屋里还有一个孩子，你该如何是好？” 高阳：“臣会说记住我的脸，下次见面，我就不手下留情了，接着转身离开，再猛然回头，大笑一声，哈哈，小子我们又见面了！” 女帝：“……” 女帝：“眼下两军交战，我军却爆发瘟疫，人心涣散，有何良计？” 高阳：“我有一计，可用军中投石机，将沾染瘟疫的尸体，投入敌军阵营，亦或是将多余的尸体放入敌军上游的水源之中！” 女帝看着风轻云淡的高阳，嘴角一抽，“朕这是找了个活阎王啊！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2off95b13ed1d339efe994ca9034c2646a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=%2FkHPgyfohALuita6Ad8TUVzzXX8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2off95b13ed1d339efe994ca9034c2646a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=2VpABs6hx69gd%2FpnQ0t1DLtT%2BGg%3D",
           "url": "https://fanqienovel.com/page/7363901972950305854"
         },
         {
           "title": "朱标私生子，老朱逼我当皇帝！",
           "author": "红胜火",
-          "reads": "37.1万",
+          "reads": "36万",
           "intro": "秦野穿越大明，只想当一个小地主。 闲暇之时读读书、钓钓鱼，争取考个小秀才。 然而，洪武二十五年秋，距离大明太子朱标去世半年，他的院子里突然闯进来一个非常霸道且蛮横的老头，不仅逼着他读书学习，还要逼着他继承家业！ 秦野想学文，老头给他请来状元当先生。 秦野想习武，老头给他请来蓝玉当师父。 正在秦野忍受不了老头对自己的管教，准备带着金银细软跑路之时，老头带他来到皇宫，指着奉天殿的皇帝宝座。 “大孙，咱死之后，咱大明的皇位就是你的！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0df7c969f1108099e90b0d903e2b9f69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=oJ4BqkFSzWibiQRM6TCaebql81o%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o0df7c969f1108099e90b0d903e2b9f69~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=5XomOkpxX60Z%2F7e84%2Fq%2BLfzuRvo%3D",
           "url": "https://fanqienovel.com/page/7667415571012520985"
         },
         {
           "title": "哈哈哈，大明",
           "author": "微微的薇",
-          "reads": "35.5万",
+          "reads": "35万",
           "intro": "在这个都在造反的时代里。 要想活下去就得比所有反王都狠，就得当最大反王，先干高迎祥，再干张献忠，干完了李自成，直接干八旗。 奴儿，你们的皇帝回来了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e7c3b94a0b4c31ed65bd3d1b3a9cc850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=t0LhvhFBCMrtrM8nZQdYWgUtlJw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e7c3b94a0b4c31ed65bd3d1b3a9cc850~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=5OXgTLLjKyTPnkLC5a8twFrA8mE%3D",
           "url": "https://fanqienovel.com/page/7477576232578599998"
         },
         {
           "title": "一觉醒来，朕的大明只剩十天了？",
           "author": "土崩瓦解",
-          "reads": "30.3万",
+          "reads": "31.3万",
           "intro": "原书名《一觉醒来，朕的大明只剩十天了？》 崇祯十七年，大明亡国倒计时。（无系统） 昏睡在龙椅上的朱由检，做了一个漫长而真实的梦。 梦里，他变成了一个孩童，在几百年后学习。 翻开了写满自己屈辱结局的《明史》。 最后成为了一名经受现代军事淬炼的铁血军人。 二十年磨砺，一觉梦醒。 案头依旧是堆积如山的报丧奏疏，面对的依旧是虚伪作态的贰臣。 是濒死前的走火入魔？还是一场造化？ 朱由检看着自己不再颤抖的双手，眼底迸发出骇人的杀机。 攀科技树根本来不及，他唯有利用先知先觉和帝王生杀大权！ 先拿老丈人祭旗，假装昏庸贬忠臣！ 当屠刀悬在百官头顶，历史的车轮已悄然偏航。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa2d8f93c77b0f2864c1d0944f828eef5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=rsVjww6%2BQnHlEkiuk4tqhop%2FJEs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa2d8f93c77b0f2864c1d0944f828eef5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=9VvfcyFyR4nUsDWHhqYwoZKwVjo%3D",
           "url": "https://fanqienovel.com/page/7610450109486091288"
+        },
+        {
+          "title": "我家世代提刀，到我这儿提笔了！",
+          "author": "牧野横舟",
+          "reads": "29.4万",
+          "intro": "穿越成侯府世子，本该享尽荣华。 可江小白一睁眼，却发现自己已经半只脚踩进了鬼门关。 亲爹最厌文官，前身却偏偏买了个状元！ 金榜题名那一日，不是风光无限，而是杀机临门！ 满城都在等着看他掉脑袋。 可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！ 诗词惊世，文章镇国，权谋入局，搅动朝堂风云！ 既然你们要逼我上绝路，那我便踏着你们的尸骨，一路杀到天下皆惊！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc9547a52cbccdf9b13ca98e0e180b57f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=0UpOfHE2GIIG6BKOzX8F%2F4d%2BREo%3D",
+          "url": "https://fanqienovel.com/page/7623459019432152089"
         },
         {
           "title": "大明：开局政变，请洪武赴死！",
           "author": "小小西下士",
-          "reads": "29.6万",
+          "reads": "29.3万",
           "intro": "【纯古法手搓工艺】 洪武二十五年，太子朱标薨。 朱元璋夜召朱标二子，问其志向。 朱允炆立志使天下太平，百姓安乐。 上称：“善。” 又问次子允熥。 朱允熥曰：“愿为凤阳一乞儿。” 帝大怒，遂废为庶人。 是夜，风雨大作，朱允熥剑指皇宫，向世人宣告。 我！当今皇帝之嫡孙、懿文太子之嫡子、已故太子妃常氏之遗孤，今夜请洪武赴死！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o60a9db0ca683de79f4d7913850bc9122~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=Ye3w9LGMo7zB8PFQVg2IxoD1%2BBY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o60a9db0ca683de79f4d7913850bc9122~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507620&x-signature=Q6WI%2Bn3nHpmq4ZQAxVbcUUBGURQ%3D",
           "url": "https://fanqienovel.com/page/7685592130961558552"
         },
         {
           "title": "大明：我朱标没死，靖难不复存在",
           "author": "彼岸三七",
-          "reads": "29.1万",
+          "reads": "27.8万",
           "intro": "史书记载：太子朱标，洪武二十五年病逝。 史书没写：他死过一次，又活了。 魂游三日，他把大明二百七十六年的结局全看完了—— 靖难、焚宫、土木堡、煤山上那根上吊的白绫。 再睁眼，是洪武二十四年的病榻。炭火正旺，他爹朱元璋红着眼眶守在床前；他最疼的幼子跪在地上，瘦得只剩一把骨头。 而那个本该哭得最伤心的太子妃，嘴角挂着一抹他永远忘不掉的笑。 史书没告诉他的真相，他看见了。 史书没写到的仇人，他记住了。 这一世，他要把大明的悲剧一笔一笔讨回来。 朱标没死，靖难，也没了。 【他醒来后下的第一道旨，能吓你一跳——点开即见】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o08469b39f7e528b02a2c8578c30c5a27~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408349&x-signature=338E7ub7rfUjzQRpWxdnLj%2BW4l4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o08469b39f7e528b02a2c8578c30c5a27~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=F4YGOszGeDIjMLcP0AAYBCnneQY%3D",
           "url": "https://fanqienovel.com/page/7650882916947332121"
-        },
-        {
-          "title": "我家世代提刀，到我这儿提笔了！",
-          "author": "牧野横舟",
-          "reads": "28.9万",
-          "intro": "穿越成侯府世子，本该享尽荣华。 可江小白一睁眼，却发现自己已经半只脚踩进了鬼门关。 亲爹最厌文官，前身却偏偏买了个状元！ 金榜题名那一日，不是风光无限，而是杀机临门！ 满城都在等着看他掉脑袋。 可谁都没想到，这个人人看不起的纨绔世子，竟从一场诗会开始，步步翻盘！ 诗词惊世，文章镇国，权谋入局，搅动朝堂风云！ 既然你们要逼我上绝路，那我便踏着你们的尸骨，一路杀到天下皆惊！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc9547a52cbccdf9b13ca98e0e180b57f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=2VGmbZCoDVXUQC%2FbtQV8QdXl1oo%3D",
-          "url": "https://fanqienovel.com/page/7623459019432152089"
         },
         {
           "title": "大唐长生者，但开局在玄武门？",
           "author": "抱星明月居",
-          "reads": "28.6万",
+          "reads": "27.7万",
           "intro": "唐诗三百首，两百忆盛唐！ 没有人不热爱这盛大的王朝，正如没人不怀念那盛世长安！ 这是诗与歌交织的时代，是血与火纷飞的时代！ 丝绸之路的骆驼铃声，市井下的灯火阑珊，街道上的人间烟火，朱雀街上的猎猎旌旗——绘画出了极致的辉煌！ “......” 陈怀安穿越而来，成为了一个被时间遗忘之人。 他不知道这到底是恩赐，还是诅咒。 但他想，这盛世长安，应该好好看看。 不过现在有一个很严重的问题摆在他面前...... 陈怀安（破音）：“什么叫现在是武德九年，六月初三，明天玄武门大团建就要开始了？” “我他娘还在李建成麾下！？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o515aaa52bc042755fbc14d8d92d17e52~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=r49fD5R6geWyVXbdXcVVENMz5GM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o515aaa52bc042755fbc14d8d92d17e52~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=MMy85wYwensWcNqxOKotnvl1u9U%3D",
           "url": "https://fanqienovel.com/page/7640024268096408601"
-        },
-        {
-          "title": "我祖父是朱元璋",
-          "author": "岁月神偷",
-          "reads": "26.1万",
-          "intro": "我有个最尊贵的名字，朱允熥。 我是大明太祖的嫡孙，太子朱标之嫡子。母亲是常遇春之女，舅爷是蓝玉。 我是大明最尊贵的皇孙，也是大明皇位，最有分量的，最为合法的继承人。 我将开创一个不一样的大明，风华无双，日月昌明。海纳百川，四海来拜。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/b9af0d0d67fd760834c0de25bff6b3ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=%2FWGEc7oSQP%2B6SJh8j4IDCQp7%2BiE%3D",
-          "url": "https://fanqienovel.com/page/6909448739476212749"
         },
         {
           "title": "文臣尽头是武斗？我在朝堂横着走",
           "author": "Diki粑粑",
-          "reads": "25.7万",
+          "reads": "25.9万",
           "intro": "王尚书家满门清瘦文臣，个个温雅单薄，提笔能写千言策论！唯独次子王令是异类——九尺巨汉，肩宽堵门，单手扛起满缸水，站在文人堆里像野牛闯进兰草圃。 读书？夫子讲半刻，他昏睡一整晌；背书？《大学》全篇，半个字记不住！ 眼看全家指望全垮，大哥顶着孱弱之躯喘着气劝：“家中朝堂四面树敌，你再不读书，咱们全家任人拿捏！” 王令：我太难了！穿越历史研究生，空有一身千斤蛮力，被困清流文官窝！读不进经书？没事，后世千古诗词我倒背如流。 谁料国子监一战封神，校文连作边塞绝唱，一句丹心震彻京华，科举一路平步青云直达金銮！ 朝堂之上，新贵王侍郎活动粗硕臂膀，目光扫过一众言官，淡淡开口：“论经义诗词，诸位尽管切磋；若想背后构陷、阴私算计…… 我这身力气，当年那老翰林都能随手挂上枣树！” 满朝文武，集体噤声！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8e6dbcb3a6444dfce02582fc2180d8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=nMfgWfFT%2FaLhPORZwoFckjAiYmE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa8e6dbcb3a6444dfce02582fc2180d8d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=CC1%2FoO0YjtApDZ17bOuZG9a2msA%3D",
           "url": "https://fanqienovel.com/page/7664273251073264665"
+        },
+        {
+          "title": "我祖父是朱元璋",
+          "author": "岁月神偷",
+          "reads": "25.8万",
+          "intro": "我有个最尊贵的名字，朱允熥。 我是大明太祖的嫡孙，太子朱标之嫡子。母亲是常遇春之女，舅爷是蓝玉。 我是大明最尊贵的皇孙，也是大明皇位，最有分量的，最为合法的继承人。 我将开创一个不一样的大明，风华无双，日月昌明。海纳百川，四海来拜。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/b9af0d0d67fd760834c0de25bff6b3ad~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=HHIQfSJ8%2F34RUJ6s8fyuRvMpMzk%3D",
+          "url": "https://fanqienovel.com/page/6909448739476212749"
         },
         {
           "title": "北魏枭雄",
           "author": "随笔道人",
           "reads": "24万",
           "intro": "晋祚倾颓，以至神州陆沉，五胡竞逐中原，四海鼎沸。 孝文迁都改制，融胡汉之俗，欲开万世太平。 然改制遗患，勋贵离心，庙堂暗潮汹涌，国基渐生裂痕。 自古盛衰相循，盛极难久。 元魏之基，已然风雨飘摇。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o745f9979c0ac57a8fba7c6ba3ebfdbf7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=jFAiIfsHxqi7ZA9E%2BespKEQdQc8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o745f9979c0ac57a8fba7c6ba3ebfdbf7~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=6TS43njmwruu8qpx7DgZuxmY4cs%3D",
           "url": "https://fanqienovel.com/page/7667974719122983960"
         },
         {
           "title": "寒门屠户之子的科举日常",
           "author": "Diki粑粑",
-          "reads": "24万",
+          "reads": "23.7万",
           "intro": "王屠夫家满门壮汉，个个人高马大，膘肥体壮，活脱脱一窝黑熊精转世！偏偏小儿子王三牛是个异类——瘦弱、清秀、风吹就倒，站一起像只误入熊窝的小狐狸。 杀猪？猪血兜头浇下，他先晕了！种地？锄头比他人都高！眼看在家快成“废人”，老娘含泪拍板：“儿啊，你这样子只能去科举给自己挣条路了！” 王三牛：我太难了！穿越成病秧子，还被全家大力怪包围！杀不了猪，种不了地？行吧，只能勉为其难去科举了。 谁料想，童生、秀才、举人、进士……一路过关斩将！从七品县令到工部尚书，他硬是用笔杆子杀出了一条通天路！ 金銮殿上，新晋尚书王大人轻抚腰间祖传杀猪刀，微微一笑： “诸位同僚，寒门屠户之子在此！若想文辩，本官奉陪；若想武斗……此刀饮过千猪之血，也不介意多斩几个聒噪之人。” 满朝朱紫，汗透官袍!",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o985f5f0661dcb12bbc9790bbb36a27dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=Ga%2FY6H3HowzKLWCapZybKwLlty8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o985f5f0661dcb12bbc9790bbb36a27dc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=8HvmorcySB0R2ihvOrF26KlmD7s%3D",
           "url": "https://fanqienovel.com/page/7532403250494966808"
-        },
-        {
-          "title": "女频世界，你们的王来了",
-          "author": "雨师赤松子",
-          "reads": "23.8万",
-          "intro": "【男频文】+【无敌】+【皇帝】+【爽文】+【多女主】 当李乾穿越到女频世界，变成不受宠皇子的第一天，就被狗皇帝贬去边关。 这十年，他跟将士们出生入死，拉拢起一股军队，就等起事了。 可突然，皇帝抛下江山，跟着白月光跑了。 太子跟其他几个皇子继承恋爱脑，也跑出去找真爱了。 于是，李乾稀里糊涂的登基了。 但他当上皇帝才知道，幽州二十万将士被逼造反。 可朝中大臣们只顾家里真假千金扯皮等情爱，不管国事。 再这样下去，大魏马上要完蛋了！ 李乾决不允许自己刚登基，就成为亡国之君！ 他要尽快收拾这帮官员，掌握大权，平定叛乱，坐稳这个皇位！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/761a21ea9743db48fae04bafa5dd836e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=uSTWL%2BdLUFnH1%2FdD1pPe3tkekLg%3D",
-          "url": "https://fanqienovel.com/page/7654804907483991065"
         },
         {
           "title": "我在大明那些年",
           "author": "青红",
-          "reads": "23.6万",
+          "reads": "23.4万",
           "intro": "【全网第一本大明长生文】李青穿越明初，机缘巧合下拜张邋遢为师，一直过着清闲日子。 洪武十五年，马皇后病重，因缘际会之下，李青成了主治医生。 至此，李青开启了他的大明之旅。 他曾经历洪武一朝的血雨腥风，也曾卷入靖难之役的残酷战争。 他看过永乐万国来朝的风华，也见过仁宣之治的繁荣盛世。 他曾做过锦衣卫，也曾入阁拜相。 他战过鞑靼、瓦剌，也打过倭寇。 他与王阳明是挚交好友，也和唐伯虎游逛青楼、风流狎妓…… 他是一个被时间长河遗忘的人。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4e7118f537a5de697ca26bf8475c6534~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=jj1RZZg1ckNCyegUaXpRi47jC1I%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4e7118f537a5de697ca26bf8475c6534~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=n%2BqXfv55pL8Svi7DwILJimhragQ%3D",
           "url": "https://fanqienovel.com/page/7171455391044209677"
         },
         {
           "title": "皇家金牌县令",
           "author": "板面王仔",
-          "reads": "22.8万",
+          "reads": "23.4万",
           "intro": "【种田＋轻松娱乐＋穿越】 方正一穿越至大景朝成为一名小县令。 花费七年时间打造了属于自己的世外桃源，本想做个土皇帝逍遥一生。 景和十三年，大景皇帝微服私访，偶然间误入桃源县.... 皇帝初入县内满心震惊！ 各种新奇之物，让人目不暇接。 “抽水马桶为何物？竟然如此方便！嘶...你们竟然用纸....？？” “这镜子也如天上之物？” “还有这.......” ........ 不久之后，皇帝携太子再临桃源县。 且看小县令如何玩转朝堂，迎娶公主，登顶权利之巅！ ..... 新书《末日生存方案供应商》正在连载中，已完本作品《修仙界第一混乱》",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/aa6ffbc640ec700ace6ab3866a75de1d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=ZM7ufhCic%2BAZN4VrykWdz8bmq2g%3D",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/aa6ffbc640ec700ace6ab3866a75de1d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=0SghbSVtOikdFT594YH3MBQh9jg%3D",
           "url": "https://fanqienovel.com/page/7046842344074644484"
+        },
+        {
+          "title": "女频世界，你们的王来了",
+          "author": "雨师赤松子",
+          "reads": "22.8万",
+          "intro": "【男频文】+【无敌】+【皇帝】+【爽文】+【多女主】 当李乾穿越到女频世界，变成不受宠皇子的第一天，就被狗皇帝贬去边关。 这十年，他跟将士们出生入死，拉拢起一股军队，就等起事了。 可突然，皇帝抛下江山，跟着白月光跑了。 太子跟其他几个皇子继承恋爱脑，也跑出去找真爱了。 于是，李乾稀里糊涂的登基了。 但他当上皇帝才知道，幽州二十万将士被逼造反。 可朝中大臣们只顾家里真假千金扯皮等情爱，不管国事。 再这样下去，大魏马上要完蛋了！ 李乾决不允许自己刚登基，就成为亡国之君！ 他要尽快收拾这帮官员，掌握大权，平定叛乱，坐稳这个皇位！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/761a21ea9743db48fae04bafa5dd836e~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=hJ4Xc%2FmG0XhLYVRseIg4dXwSkZk%3D",
+          "url": "https://fanqienovel.com/page/7654804907483991065"
         },
         {
           "title": "斗酒诗百篇，还说你不是诗仙？",
           "author": "两仪殿",
-          "reads": "22.8万",
+          "reads": "22.1万",
           "intro": "【多女主+诗词+文章+轻松+种田】 穿越重文轻武的大乾，苏家先祖十代落榜，苏白只想勾栏听曲享受人生。 却不曾想随口几句诗词就名扬天下。这该死的才华！ 斗酒诗百篇，一词压大乾！我怎么成诗仙词圣了？ 自此，什么江南才女，绝美公主，江湖女侠...全都接踵而来，吵着要给他做老婆！ 参加科举，直接连中六元并成为太子之师！ …… 多年后，苏白的祖母：不是让你勾栏听曲么？怎么裂土封王了？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of3e4735a3cb0fb2d2ce5c353ac91363c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797408353&x-signature=LF59Q2VmD5zE0yCfSK05NrihUHI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of3e4735a3cb0fb2d2ce5c353ac91363c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1797507624&x-signature=jEoABpWm%2Fsu64L5oMGZWbElXx2E%3D",
           "url": "https://fanqienovel.com/page/7650431880184990744"
         }
       ]
