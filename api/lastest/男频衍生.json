@@ -1,225 +1,235 @@
 {
   "type": "男频衍生",
-  "date": "2026-12-24",
-  "prev_date": "2026-12-23",
+  "date": "2026-12-25",
+  "prev_date": "2026-12-24",
   "category": {
     "name": "男频衍生",
     "trend": {
-      "new_count": 1,
-      "dropped_count": 1,
+      "new_count": 3,
+      "dropped_count": 3,
       "new_books": [
-        "四合院，开局总指挥，部下余则成"
+        "港综：每日结算，从太极拳开始",
+        "名义：开局舍友是祁同伟",
+        "美漫，从黑暗奇异博士开始"
       ],
       "dropped_books": [
         {
-          "title": "综影视：百般滋味",
-          "intro": "一觉醒来，成了四合院——许大茂 《情满四合院》 《人民的名义》 《红楼梦》 《大明风华》 《流金岁月》 《大宅门》 《人世间》 《甄嬛传》 《潜伏》 《知否知否应是绿肥红瘦》 …… 一个接一个的影视世"
+          "title": "表哥祁同伟，但望父成龙！",
+          "intro": "【前期有点年代】融合【名义】【破冰行动】【我主沉浮】【沉默的真相】等，更有大量自主剧情。 【从小孩哥开始写，父子两个。前期事业写父亲，但篇幅不会很多。】 别人重生是望子成龙，陈默重生是望父成龙。 85"
+        },
+        {
+          "title": "诸天：带地球跑路，开局撞碎漫威",
+          "intro": "【穿越世界目前计划是漫威，一人之下，九叔僵尸世界，聊斋世界，DC宇宙，西游……】 林弦穿越《流浪地球》，在木星引力撕碎地球的前夕，向联合政府摊牌，激活诸天星海系统！ 一脚踹开空间门，对面第一个世界竟是"
+        },
+        {
+          "title": "四合院：大军进城，我系统吓跑了",
+          "intro": "偏科研军工、军事类——单女主，秦淮茹！不过戏份不多。四合院的戏份不多！ 周景明来到了1949年，还是四合院的世界，本来以为有系统的他可以在这个时代活的很滋润，结果大军进城时，系统被吓跑了！只留下一个基"
         }
       ],
       "top_risers": [
         {
+          "title": "名义：重生祁同伟，九个一等功",
+          "change": "+3"
+        },
+        {
           "title": "神雕：全真出了个记仇真人！",
-          "change": "+6"
+          "change": "+3"
         },
         {
           "title": "全民列车求生：开局SSS级强化",
-          "change": "+5"
-        },
-        {
-          "title": "不拱火我来汉东干什么？",
-          "change": "+2"
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "神雕：我成了杨康，坟被杨过挖了",
+          "title": "四合院：1948年开局暴富躺平",
           "change": "-4"
         },
         {
-          "title": "名义：重生祁同伟，九个一等功",
-          "change": "-3"
+          "title": "四合院：暗中搞事情",
+          "change": "-4"
         },
         {
-          "title": "名义：从大风厂爆炸开始",
+          "title": "神雕：我成了杨康，坟被杨过挖了",
           "change": "-3"
         }
       ],
       "reads_growth": [
         {
           "title": "神雕：全真出了个记仇真人！",
-          "growth": "+2.5万"
+          "growth": "+1.6万"
         },
         {
           "title": "全民列车求生：开局SSS级强化",
-          "growth": "+1.8万"
+          "growth": "+9000"
         },
         {
-          "title": "四合院刚开局亲妈就去世了",
-          "growth": "+2000"
+          "title": "名义：重生祁同伟，九个一等功",
+          "growth": "+5000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《综影视：百般滋味》）；《神雕：全真出了个记仇真人！》排名上升+6位；《神雕：全真出了个记仇真人！》阅读量+2.5万。"
+      "summary": "新增3本上榜；3本掉出（《表哥祁同伟，但望父成龙！》、《诸天：带地球跑路，开局撞碎漫威》、《四合院：大军进城，我系统吓跑了》）；《名义：重生祁同伟，九个一等功》排名上升+3位；《神雕：全真出了个记仇真人！》阅读量+1.6万。"
     },
     "books": [
       {
         "title": "神雕杨过：我以九阴九阳压天下！",
         "author": "边庭雪",
-        "reads": "37.4万",
+        "reads": "36.8万",
         "intro": "一觉醒来，成了杨过。 好在，他从出生便带着前世记忆。 原本只想安安稳稳长大，顺手改改命，弥补遗憾。 直到他在嘉兴街头，以小乞丐之身遇见一个爱喝酒的老和尚。 一本《楞伽经》，让他窥见九阳真经。 从此，命运开始拐弯。 全真教看不起他？ 那就打到他们闭嘴。 江湖规矩容不下他？ 那就换一套规矩。 杨过原本只想活得痛快些。 可走着走着，他发现。 武功要练。 红颜要护。 遗憾要改。 襄阳也不能丢。 既然这天下终究要乱…… 那不如，换个人来统领。 这一世的杨过，不断臂，不苦等，不认命。 九阳筑基，九阴入道。 从嘉兴小乞丐，到名震江湖，再到执棋天下。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=rMsE6Etbb8g4Q3WycK1ZIMfUXDc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=9mbnwmXhKDFAD%2Fhd9p%2BWQshNQAE%3D",
         "url": "https://fanqienovel.com/page/7683923182574652478"
       },
       {
         "title": "综武：我是江湖乐子人",
         "author": "吾与此鱼",
-        "reads": "35.5万",
+        "reads": "34.9万",
         "intro": "【无敌+欢乐向+搞事儿+嘴炮+逗比】 江湖无聊，到处都是打打杀杀，何不多找些乐子？ 这一年，江湖上一个年轻人名声鹊起，传闻他脾气暴躁，目无尊长，还特别能打，也特别能喷…… 这一年，曲非烟莫名其妙被抢了，田伯光莫名其妙被废了，林平之莫名其妙被救了，令狐冲莫名其妙被喷了…… 这一年，江湖第一聪明人陆小凤被抢了戏份，温润如玉的花满楼被治了眼睛，天下第一庄上官海棠被教做人…… 又一年，南慕容卖了俩侍女，北乔峰拼酒输给了神秘人，吐蕃国师鸠摩智遇到了一生的知己，大理段世子决心不做痴心人。 江湖还是那个江湖，就是乐子忽然多了起来呢。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o70b1a62b2a39934fa36fe657112055b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=4FlEt2c08qkKpQfKCQL964YjMpc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o70b1a62b2a39934fa36fe657112055b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=1encWuk08OzLoRlmDXI%2BuHys%2BxI%3D",
         "url": "https://fanqienovel.com/page/7328254987752983614"
-      },
-      {
-        "title": "四合院：1948年开局暴富躺平",
-        "author": "喜欢蓝地柏的黑蛇魂",
-        "reads": "29.1万",
-        "intro": "宋子明穿到1948年大上海，系统却要他到北京四合院才激活，偏偏还是【乐享系统】 这下子宋子明有点头大，有这享乐为主的系统，跑路到香港不好吗？赚点钱、住豪宅、再多娶几个姨太太、泡泡女明星，平时还可以打牌、出海、去澳门，再不然还可以出国，世界那么大，到处转转玩玩，享乐吗？这不就是享乐？ 为什么非要到四合院呢？没办法，只能先干一票大的，从大上海搜刮亿点钱跟物资，再到北京躺平赚积分。 ……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce1568b14a73c19d94467c7fa22a29e6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=7QSsauahCfYOQkhpTjfz6zE7CEA%3D",
-        "url": "https://fanqienovel.com/page/7691614728883276824"
       },
       {
         "title": "全民列车求生：开局SSS级强化",
         "author": "低头点烟",
-        "reads": "28.3万",
+        "reads": "29.2万",
         "intro": "【无限强化+无限求生+多女主+杀伐果断】 蓝星所有人强制拉入列车求生，生死各凭天命。 所有人随机选择天赋，艰难求生。 林凡两次穿越，手握全人类唯一SSS级全能强化，更是熟知所有副本剧情！ 首个副本——浣熊市，生化危机2。 别人仅有1立方空间、缺枪少弹、在尸潮里亡命逃窜。 林凡开局强化个人空间、强化自身体质、强化无限子弹！ 车辆、军火、食物、物资，但凡所见，全部搜刮。 当别人在副本里挣扎时，他已经在搜刮物资的路上、知道该接触什么人、从什么地方下手通关副本。 丧尸围城、资源匮乏、绝境危机？对他通通无效！ 没有特殊天赋的人，林凡一概不收。 面对追问，林凡始终淡然回应：“送外卖的。” …………",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd3c5c4a90d6bd6cca5ff72ecf237512~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=%2FmQ0O1HG%2Fq74K%2BxZZ17tqJTbYLs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd3c5c4a90d6bd6cca5ff72ecf237512~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=8coZH%2B0yFCSd42XySe95r5kEjXw%3D",
         "url": "https://fanqienovel.com/page/7694943666858642494"
+      },
+      {
+        "title": "名义：重生祁同伟，九个一等功",
+        "author": "七里河摸鱼王",
+        "reads": "28.3万",
+        "intro": "如果一个一等功不够，那就九个！ 重获一世祁同伟发誓要做个好人，说真话，做实事。 不知不觉伤痕满身，但同样功勋满身，沙瑞金？我何须避他锋芒？",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e4db07e0a7c0abf4d0019960aa96018~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=FoMH%2BjAyglioJwPKDwpbdAHUeQg%3D",
+        "url": "https://fanqienovel.com/page/7690134022562794558"
       },
       {
         "title": "不拱火我来汉东干什么？",
         "author": "黄四强本强",
-        "reads": "28.2万",
+        "reads": "28.1万",
         "intro": "一纸调令，怀揣拱火神技的秦河空降汉东。 而看着日益紧张的汉东局势，秦河决定在添两把柴火，发誓要把汉东拱到与世皆敌的地步。 汉东绝技，各有所长。 然，唯有拱火一道，可主沉浮！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ec5532053ce1e34c97af01606d8bcf3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=biSPRhgX6AxoCOTQR4tkuZEy3BA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ec5532053ce1e34c97af01606d8bcf3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=l%2BM6XhmU9t7Lp7NgS%2FAkUkeCa%2F8%3D",
         "url": "https://fanqienovel.com/page/7679903132029029401"
       },
       {
         "title": "名义：汉东大舞台，没活米别来",
         "author": "一年级的小狗包",
-        "reads": "28万",
+        "reads": "27.8万",
         "intro": "好消息，林望京穿越了！ 坏消息，他穿越成了赵立春的女婿！ 小金子：“我干什么都是干一件成一件，不想干的事谁都干不成。” 林望京：“这怎么能允许呢，汉东不允许有这么牛逼的存在。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o960da8baeaed331cc9fbde7ae11adf09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=J7bkGcftAopafFBtE1JDSJTGEXQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o960da8baeaed331cc9fbde7ae11adf09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=Mos%2FIBingPU5%2FX2QsjnafkdrACc%3D",
         "url": "https://fanqienovel.com/page/7628636985464196120"
       },
       {
-        "title": "名义：重生祁同伟，九个一等功",
-        "author": "七里河摸鱼王",
-        "reads": "27.8万",
-        "intro": "如果一个一等功不够，那就九个！ 重获一世祁同伟发誓要做个好人，说真话，做实事。 不知不觉伤痕满身，但同样功勋满身，沙瑞金？我何须避他锋芒？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e4db07e0a7c0abf4d0019960aa96018~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=dcRwe6UtaniGEYLEmba3pljzgK4%3D",
-        "url": "https://fanqienovel.com/page/7690134022562794558"
+        "title": "四合院：1948年开局暴富躺平",
+        "author": "喜欢蓝地柏的黑蛇魂",
+        "reads": "27.4万",
+        "intro": "宋子明穿到1948年大上海，系统却要他到北京四合院才激活，偏偏还是【乐享系统】 这下子宋子明有点头大，有这享乐为主的系统，跑路到香港不好吗？赚点钱、住豪宅、再多娶几个姨太太、泡泡女明星，平时还可以打牌、出海、去澳门，再不然还可以出国，世界那么大，到处转转玩玩，享乐吗？这不就是享乐？ 为什么非要到四合院呢？没办法，只能先干一票大的，从大上海搜刮亿点钱跟物资，再到北京躺平赚积分。 ……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce1568b14a73c19d94467c7fa22a29e6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=HJBIPiNaacja1MwIuASilctQOPo%3D",
+        "url": "https://fanqienovel.com/page/7691614728883276824"
       },
       {
         "title": "霍格沃茨：我真没想当黑魔王啊",
         "author": "风烟落墨",
-        "reads": "27.2万",
+        "reads": "27万",
         "intro": "【斯莱特林】【单女主赫敏】【男主白切黑反派】【轻松有趣】【HP 良作】【非保姆文】 希兰来到了《哈利•波特》的世界，成了赫敏的青梅竹马。 他心机腹黑，设局牟利，依靠词条系统，不断成长。 【巧舌如簧】让他哄骗人心，游刃有余。 【魔药天才】让他擅长魔药，完美率高。 【动物血脉】让他动物亲和，能够变身。 …… 就在他一边享受校园生活，一边在通往幸福生活的路上狂奔的时候，他发现有些人看他的眼神有些不对劲了。 邓布利多：孤儿院出身、混血、斯莱特林，还有……“更伟大的利益”？！ 老邓你别慌，我真没想当黑魔王。 斯内普：蛇院混血希兰，师院麻瓜出身赫敏，这简直就是我和莉莉！ 不是，我和赫敏成斯内普的爱情替身了？ 麦格：希兰和他的父亲一样，拥有一颗金子般的心！ 正在敲诈同学的希兰表示，教授说得对。 纳威、韦斯莱双子、哈利、马尔福回忆自己的一生后，有了一个共同的想法。 希兰，忠诚！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b285c6d58971dab21f60ab05c1d364c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=fW5WMeygNT0M8zRx0JkXwj9OJ8Q%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b285c6d58971dab21f60ab05c1d364c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=eUCfbftd06mTLxEKNsE4N8a1%2BN4%3D",
         "url": "https://fanqienovel.com/page/7625275608922082329"
       },
       {
         "title": "名义：从大风厂爆炸开始",
         "author": "我一定会再回来的",
-        "reads": "26.7万",
+        "reads": "24.9万",
         "intro": "胜天半子？ 不不不不！ 我要我命由我不由天！ 沙瑞金、侯亮平、田国富、陆亦可...... 来吧！ 这一次，我要赢，我说的，耶稣都挡不住",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa28cb29aefe6258a2d3880f59dd1b516~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=xnBm3oDZ94LXnNBLER1sAKcZ%2FL8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa28cb29aefe6258a2d3880f59dd1b516~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=8xf9BjpIU6YbtYloT7TFDZXBebg%3D",
         "url": "https://fanqienovel.com/page/7696805243878640702"
-      },
-      {
-        "title": "龙族：坏了！路明非得了抑郁症",
-        "author": "献给某人的花束",
-        "reads": "24.3万",
-        "intro": "卡塞尔学院最近有些发愁，因为他们新招进来的S级好像有些不太对劲。 自由一日里，只因为有人朝着他放了冷枪吓到了他，于是他转身就抠下了一块板砖，把在场的所有人都拍出了脑震荡。 参加夔门计划，只因为诺诺说了他一句“你要经历的还有很多”，他转头就扎进了水里和次代种肉搏。 前往日本东京，只因为被蛇岐八家背刺，他转身就背着汽油桶把蛇岐八家的神社给点了。 “路明非不是疯子，他只是得了抑郁症，我们要理解他爱护他。” 学院里的心理教授富山雅史说。 “我没有得抑郁症，我只是豁然开朗。” 路明非一板砖敲晕了这个给他造谣的家伙。 “哥哥，交换吗？四分之一的生命……” “还有这种好事？梭哈，全押！” 小魔鬼愣了。 龙族世界里最不吃压力之人就此诞生。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bb134a127548a594433605ce225ac6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=sU%2BXYe%2FFn8%2BB3Rm%2BU9ndW7Vq5jc%3D",
-        "url": "https://fanqienovel.com/page/7629649924644162584"
-      },
-      {
-        "title": "四合院刚开局亲妈就去世了",
-        "author": "就是上上签",
-        "reads": "22.8万",
-        "intro": "刚穿越到1958年的李无忧，开局便迎来亲妈的一碗老鼠药！ “傻儿子啊！妈快死了，妈在也护不住你了！我死了，你这傻傻的样子，会被人欺负死的，妈妈带你走，带你到下面去找你爸！” 李无忧:“妈，其实我不傻，我一个人可以活下去的！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a6dbdfc1497c7e23c15fac1dde4ee05~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=92JXux1ah4IOw0PaDaDn2fTMDVw%3D",
-        "url": "https://fanqienovel.com/page/7681478999050030105"
-      },
-      {
-        "title": "四合院：整顿家风，从我妈开始",
-        "author": "小确丧",
-        "reads": "22.5万",
-        "intro": "【四合院+系统+年代+男频+多女主+轻松搞笑】 宋向阳被大运撞飞，胎穿到一个农村，从记事起家里就只有母亲，弟弟妹妹，父亲在城里打工偶尔才回来一次，原本以为是相亲相爱的一家人。 直到有一次，母亲带着宋向阳来到城里找丈夫，看到95号的门牌号和守在门口的闫埠贵，宋向阳知道自己穿越到了四合院世界。同时也觉醒了【家风系统】 只要纠正坏习惯，就能获得奖励。 家里人乐于助人，认真工作，也能获得奖励，纠正邻居的错误也获得奖励。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41721eff95aec60a4bcfead6c8655dce~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=8FPunU%2FbvBRBQ21%2FRkuIafVzPN0%3D",
-        "url": "https://fanqienovel.com/page/7680380849337928766"
       },
       {
         "title": "神雕：全真出了个记仇真人！",
         "author": "GLANG",
-        "reads": "22.4万",
+        "reads": "24万",
         "intro": "【无ai古法手搓+不圣母+不伪君子+人设完整+不ooc】 穿越神雕，王九龄意外习得先天功。 全真派从此多了一个青阳真人。 他杀的江湖上的恶人闻风丧胆，更是千里追杀李莫愁扬名天下。 恶人们道：宁碰阎王，不惹青阳子。 王九龄还顺手把张三丰也带上了正路。 从此，王九龄成了全真的定海神针，有他在，全真也成为了武林泰斗。 多年后，世人都传青阳真人已经羽化登仙。 直到那天，众多武林门派围攻武当派，王九龄突然出现... 张三丰惊呼：你还没死啊？！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7de7209ad36b48951ce9952087f75e99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=X0oTRvMBgXt8i8JdUP3L5cn1voQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7de7209ad36b48951ce9952087f75e99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=VJEzIOL2fDJx30xZDR6SeuCq48Y%3D",
         "url": "https://fanqienovel.com/page/7636445564585921598"
+      },
+      {
+        "title": "龙族：坏了！路明非得了抑郁症",
+        "author": "献给某人的花束",
+        "reads": "23.6万",
+        "intro": "卡塞尔学院最近有些发愁，因为他们新招进来的S级好像有些不太对劲。 自由一日里，只因为有人朝着他放了冷枪吓到了他，于是他转身就抠下了一块板砖，把在场的所有人都拍出了脑震荡。 参加夔门计划，只因为诺诺说了他一句“你要经历的还有很多”，他转头就扎进了水里和次代种肉搏。 前往日本东京，只因为被蛇岐八家背刺，他转身就背着汽油桶把蛇岐八家的神社给点了。 “路明非不是疯子，他只是得了抑郁症，我们要理解他爱护他。” 学院里的心理教授富山雅史说。 “我没有得抑郁症，我只是豁然开朗。” 路明非一板砖敲晕了这个给他造谣的家伙。 “哥哥，交换吗？四分之一的生命……” “还有这种好事？梭哈，全押！” 小魔鬼愣了。 龙族世界里最不吃压力之人就此诞生。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bb134a127548a594433605ce225ac6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=TmaRFilLSMcwS8MgcdkdaG%2BLgGw%3D",
+        "url": "https://fanqienovel.com/page/7629649924644162584"
+      },
+      {
+        "title": "四合院：整顿家风，从我妈开始",
+        "author": "小确丧",
+        "reads": "22.8万",
+        "intro": "【四合院+系统+年代+男频+多女主+轻松搞笑】 宋向阳被大运撞飞，胎穿到一个农村，从记事起家里就只有母亲，弟弟妹妹，父亲在城里打工偶尔才回来一次，原本以为是相亲相爱的一家人。 直到有一次，母亲带着宋向阳来到城里找丈夫，看到95号的门牌号和守在门口的闫埠贵，宋向阳知道自己穿越到了四合院世界。同时也觉醒了【家风系统】 只要纠正坏习惯，就能获得奖励。 家里人乐于助人，认真工作，也能获得奖励，纠正邻居的错误也获得奖励。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41721eff95aec60a4bcfead6c8655dce~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=%2FjnzLEeqhqo3%2Bba7t4NTX7ptCkg%3D",
+        "url": "https://fanqienovel.com/page/7680380849337928766"
+      },
+      {
+        "title": "四合院刚开局亲妈就去世了",
+        "author": "就是上上签",
+        "reads": "22.5万",
+        "intro": "刚穿越到1958年的李无忧，开局便迎来亲妈的一碗老鼠药！ “傻儿子啊！妈快死了，妈在也护不住你了！我死了，你这傻傻的样子，会被人欺负死的，妈妈带你走，带你到下面去找你爸！” 李无忧:“妈，其实我不傻，我一个人可以活下去的！”",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o8a6dbdfc1497c7e23c15fac1dde4ee05~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=4%2Bgkd6%2FtaeQm6ZVaBCMCTDv6vOE%3D",
+        "url": "https://fanqienovel.com/page/7681478999050030105"
+      },
+      {
+        "title": "港综：每日结算，从太极拳开始",
+        "author": "冷酷茄子",
+        "reads": "21.1万",
+        "intro": "〖小孩子才做选择我全都要〗 沈飞穿越到九十年代港岛，在靓坤手底下混饭吃，想着靠帮社团收烂账勉强度日，直到每日结算系统激活...... 沈飞只是顺手练了一遍穿越前随便学的太极拳。 〖今日结算：运动5公里，收账200块，领悟太极拳(入门)〗 〖每日结算奖励额外×1〗 〖获得：体魄+0.2，港币400块，结算经验+6，太极拳经验+2，通用经验+0.2〗 结算经验可提升结算等级，每提升一级，结算奖励倍率加一。 通用经验可提升体魄、精神或者任何武学熟练度。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d68162dda44786bb664410e281957f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=riO9TDtPYxKYqINTLIuUjeJpqj4%3D",
+        "url": "https://fanqienovel.com/page/7693031409086123032"
       },
       {
         "title": "龙族：我的强化每月刷新",
         "author": "养只小狗叫港港",
-        "reads": "21.4万",
+        "reads": "21.1万",
         "intro": "【已压分】 好消息：沈疏穿越了，是他最喜欢的小说《龙族》，还有金手指。 坏消息：他开局选了两个前期乏力的强化。 【延迟满足：在三年后获得S级血统，期间无法获得新的强化】 【越挫越勇：选定一名目标进行挑战，将其战胜后可获得奖励，在此之前，失败的次数越多，最终的奖励就越丰厚。】 当三年之期已到，卡塞尔学院的大门洞开，临近高考的沈疏终于迎来了属于自己的肆意青春。 接下来向你走来的，是卡塞尔学院的新锐S级之一、路明非最好的使用者、昂热校长最宝贝的爱徒、狮心会会长与学生会主席的挚友兼对手、执行部最锋利的王牌、某位大小姐最在意的冤家，沈疏！ 【原创主角】【不拆原著CP】【楚夏】【凯诺】【路绘或路零（待定）】【龙族】【战斗爽！！一般情况下不留隔夜仇】 【不是保姆文】 【金手指其实就是金铲铲里的海克斯强化 但是防止读者宝贝们没玩过 就叫随机强化了OvO】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o236fbc3d0e4f50cd0bcb6a34a636d403~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=RVsEJ0cZBNFsUXnvhfrUSv%2FqSzc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o236fbc3d0e4f50cd0bcb6a34a636d403~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=vouRl6LE0g5CmTUD0pk8lUTR4zw%3D",
         "url": "https://fanqienovel.com/page/7682611293668248600"
-      },
-      {
-        "title": "神雕：我成了杨康，坟被杨过挖了",
-        "author": "柳檀",
-        "reads": "20.9万",
-        "intro": "[过芙！不喜小龙女。] 一觉醒来，杨康的魂魄竟然钻进了已经死去多年同名同姓神雕里杨康的尸身！ 人人都说杨康是卖国求荣的奸贼，早已化作一抔黄土。 可没人知道，他的坟墓里面，换了一个来自后世的灵魂。 知道原主儿子杨过受尽世人白眼，背负生父是奸贼的骂名。 杨康使用系统能力，给儿子做梦，让儿子来挖他出来。 杨康： “过儿，掘开为父的坟墓，爹带你飞。” 当少年杨过一铲刨开泥土，掀开棺盖的那一刻。 棺中 “死去多年” 的杨康，缓缓睁开双眼！ 从此，神雕江湖，掀起滔天巨浪。 郭靖：蓉儿，这才是我的康弟。 郭靖：过儿，你也是我的康弟pro max至尊侠义版。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o943eaf4349e297be5f4916325b6d47b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=NIXmrB%2BwuN7FiuNCtsPNZEhcNrY%3D",
-        "url": "https://fanqienovel.com/page/7320186337779256382"
-      },
-      {
-        "title": "四合院：暗中搞事情",
-        "author": "一v瞬v间",
-        "reads": "20万",
-        "intro": "戾气不重+拆台+腹黑。非爽文 一朝踏旧巷尘烟，寂寂无名小院眠。 人前低眉藏心计，暗中翻浪搅流年。 聋婆闲语皆窥破，禽兽贪谋尽拆穿。 莫道身微无分量，轻掀风浪扰群仙。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o61b27cca35c3ea1b198ca94ab1088e4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=BZAo95oyj05LHgHFkUI7RCm9ooQ%3D",
-        "url": "https://fanqienovel.com/page/7669007771173407769"
       },
       {
         "title": "四合院，开局总指挥，部下余则成",
         "author": "万历中兴",
-        "reads": "19.7万",
+        "reads": "19.9万",
         "intro": "杨万年抵达指挥部时，是津港战役总指挥刘雅楼出来接的。 他看到杨万年笑哈哈地走了过来，握住了杨万年的手。 “好呀，盼星星盼月亮，可把你盼来了。” “这次能不能三十个小时拿下津港，就得看你杨万年的精准爆破咯。” 杨万年笑哈哈地说，“老刘，你放心吧。” “总攻开始，炮就能打到陈长街司令部。” “别说三十小时，要我看，二十五小时就能结束战斗。” “五个小时擦皮鞋的时间，够不够呀？” 说白了，这场战役就是老刘的毕业论文。 同时也是杨万年的毕业论文..........",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07b12f2d0bed5cb626bcb3478454d8f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=uddr2i4eX9eESB7TIgulb0tbZIc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07b12f2d0bed5cb626bcb3478454d8f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=mikQAH108dRYfca0KGffaNTcnU0%3D",
         "url": "https://fanqienovel.com/page/7678562998998273086"
       },
       {
-        "title": "表哥祁同伟，但望父成龙！",
-        "author": "清水拌豆腐",
+        "title": "名义：开局舍友是祁同伟",
+        "author": "天天熬夜修仙",
+        "reads": "19.8万",
+        "intro": "重生一世，周明远发现自己的大学舍友居然是祁同伟，本来希望依靠自己前世的剧情，稳健发育。没想到居然会被梁璐追求。那还能怎么办？当然是吃软饭啦。不得不说，真香。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o604ee7c7865b65539379b20f21047ae2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=SK1BzQL2I6XJeone%2BapRF%2BWXs9E%3D",
+        "url": "https://fanqienovel.com/page/7697287169118833726"
+      },
+      {
+        "title": "神雕：我成了杨康，坟被杨过挖了",
+        "author": "柳檀",
         "reads": "19.5万",
-        "intro": "【前期有点年代】融合【名义】【破冰行动】【我主沉浮】【沉默的真相】等，更有大量自主剧情。 【从小孩哥开始写，父子两个。前期事业写父亲，但篇幅不会很多。】 别人重生是望子成龙，陈默重生是望父成龙。 85年末，他只有一个目标：让父亲转业，别走前世的老路。 结果父亲一路升迁，陈默躺在家里的沙发上，看着新闻里父亲的身影，陷入了沉思。 “我就想让家里团圆，没让你当这么大的官啊。” 更离谱的是，家里还多出一个叫祁同伟的表哥。 陈默：“……这剧本我没写过。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba6b9d41583d2c758a7c28ff7b5aff6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=ZWKW1iy1zwDm3d2L2r2MmoamdCU%3D",
-        "url": "https://fanqienovel.com/page/7637186548525435966"
+        "intro": "[过芙！不喜小龙女。] 一觉醒来，杨康的魂魄竟然钻进了已经死去多年同名同姓神雕里杨康的尸身！ 人人都说杨康是卖国求荣的奸贼，早已化作一抔黄土。 可没人知道，他的坟墓里面，换了一个来自后世的灵魂。 知道原主儿子杨过受尽世人白眼，背负生父是奸贼的骂名。 杨康使用系统能力，给儿子做梦，让儿子来挖他出来。 杨康： “过儿，掘开为父的坟墓，爹带你飞。” 当少年杨过一铲刨开泥土，掀开棺盖的那一刻。 棺中 “死去多年” 的杨康，缓缓睁开双眼！ 从此，神雕江湖，掀起滔天巨浪。 郭靖：蓉儿，这才是我的康弟。 郭靖：过儿，你也是我的康弟pro max至尊侠义版。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o943eaf4349e297be5f4916325b6d47b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=jrK3AYkV6ep3ASVfXOR6FopCJ38%3D",
+        "url": "https://fanqienovel.com/page/7320186337779256382"
       },
       {
-        "title": "诸天：带地球跑路，开局撞碎漫威",
-        "author": "快给我神奇道具",
+        "title": "美漫，从黑暗奇异博士开始",
+        "author": "两元一串的钵钵鸡",
+        "reads": "19.4万",
+        "intro": "【漫威】【DC】 下面登场的是。 毁灭博士的救母恩人 卡玛泰姬的太上长老 斯塔克工业的二股东 三位一体维山帝的第四位 雷神索尔的四叔 天堂的司法天使 而一开始，林旭只想做一个混吃等死的资本家",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o864c9025d1c505d623c49dde68feff1f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=gDfBF1kmeAMDyyITgK3DzgWuIPU%3D",
+        "url": "https://fanqienovel.com/page/7595538355538889790"
+      },
+      {
+        "title": "四合院：暗中搞事情",
+        "author": "一v瞬v间",
         "reads": "19.1万",
-        "intro": "【穿越世界目前计划是漫威，一人之下，九叔僵尸世界，聊斋世界，DC宇宙，西游……】 林弦穿越《流浪地球》，在木星引力撕碎地球的前夕，向联合政府摊牌，激活诸天星海系统！ 一脚踹开空间门，对面第一个世界竟是繁华的漫威纽约！ 只要引发异界原住民震惊，就能狂刷震撼值，无限扩大传送门规模！ 开局十台重装泰坦机甲降临时代广场，六管电磁加特林十秒轰塌八层大楼！ 【叮！钢铁侠托尼·史塔克三观碎裂，文明震撼值+1500！】 神盾局黑寡妇带队设伏？五十米传送门轰然洞开，两辆陆地巡洋舰十门大炮直接顶脑门！ 【叮！尼克·弗瑞产生极度恐惧，文明震撼值+3500！】 【叮！三颗方舟反应炉强行点燃万米行星发动机，震撼值+30000！】 …… 钢铁侠托尼：贾维斯，天上那颗喷着蓝火的地球是怎么回事？那我们脚下踩的是什么？！ 神盾局长弗瑞：疯了吧！他开着十万座高达和一整颗地球来纽约进货？！ 霸天虎威震天：到底谁才是变形金刚？他脚下那颗星球怎么站起来变成机器人了！ 从漫威宇宙，到一人之下，聊斋大世界，九叔僵尸大世界，DC宇宙，三体，西游，斩神…… 星海的尽头，林弦脚踏机械地球，统御诸天远征军，给万界带来亿点点降维打击！ ……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of9acbde1f80e3095145632a0dca9c896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=IliRd9CEMiVBhs8Pe6CYnkKEL2I%3D",
-        "url": "https://fanqienovel.com/page/7702794835635211288"
-      },
-      {
-        "title": "四合院：大军进城，我系统吓跑了",
-        "author": "吃面加个蛋",
-        "reads": "19万",
-        "intro": "偏科研军工、军事类——单女主，秦淮茹！不过戏份不多。四合院的戏份不多！ 周景明来到了1949年，还是四合院的世界，本来以为有系统的他可以在这个时代活的很滋润，结果大军进城时，系统被吓跑了！只留下一个基本功能，这不完犊子了吗！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa66dafeb2cf2e8dad275bc88b49d2393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=tspWJ4TAMTkXhjcOkZyIHsc8nfc%3D",
-        "url": "https://fanqienovel.com/page/7683390156291705880"
+        "intro": "戾气不重+拆台+腹黑。非爽文 一朝踏旧巷尘烟，寂寂无名小院眠。 人前低眉藏心计，暗中翻浪搅流年。 聋婆闲语皆窥破，禽兽贪谋尽拆穿。 莫道身微无分量，轻掀风浪扰群仙。",
+        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o61b27cca35c3ea1b198ca94ab1088e4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=BeUiHpt4No4c6ApkKidk%2FVtGPD0%3D",
+        "url": "https://fanqienovel.com/page/7669007771173407769"
       }
     ]
   },
@@ -227,221 +237,231 @@
     {
       "name": "男频衍生",
       "trend": {
-        "new_count": 1,
-        "dropped_count": 1,
+        "new_count": 3,
+        "dropped_count": 3,
         "new_books": [
-          "四合院，开局总指挥，部下余则成"
+          "港综：每日结算，从太极拳开始",
+          "名义：开局舍友是祁同伟",
+          "美漫，从黑暗奇异博士开始"
         ],
         "dropped_books": [
           {
-            "title": "综影视：百般滋味",
-            "intro": "一觉醒来，成了四合院——许大茂 《情满四合院》 《人民的名义》 《红楼梦》 《大明风华》 《流金岁月》 《大宅门》 《人世间》 《甄嬛传》 《潜伏》 《知否知否应是绿肥红瘦》 …… 一个接一个的影视世"
+            "title": "表哥祁同伟，但望父成龙！",
+            "intro": "【前期有点年代】融合【名义】【破冰行动】【我主沉浮】【沉默的真相】等，更有大量自主剧情。 【从小孩哥开始写，父子两个。前期事业写父亲，但篇幅不会很多。】 别人重生是望子成龙，陈默重生是望父成龙。 85"
+          },
+          {
+            "title": "诸天：带地球跑路，开局撞碎漫威",
+            "intro": "【穿越世界目前计划是漫威，一人之下，九叔僵尸世界，聊斋世界，DC宇宙，西游……】 林弦穿越《流浪地球》，在木星引力撕碎地球的前夕，向联合政府摊牌，激活诸天星海系统！ 一脚踹开空间门，对面第一个世界竟是"
+          },
+          {
+            "title": "四合院：大军进城，我系统吓跑了",
+            "intro": "偏科研军工、军事类——单女主，秦淮茹！不过戏份不多。四合院的戏份不多！ 周景明来到了1949年，还是四合院的世界，本来以为有系统的他可以在这个时代活的很滋润，结果大军进城时，系统被吓跑了！只留下一个基"
           }
         ],
         "top_risers": [
           {
+            "title": "名义：重生祁同伟，九个一等功",
+            "change": "+3"
+          },
+          {
             "title": "神雕：全真出了个记仇真人！",
-            "change": "+6"
+            "change": "+3"
           },
           {
             "title": "全民列车求生：开局SSS级强化",
-            "change": "+5"
-          },
-          {
-            "title": "不拱火我来汉东干什么？",
-            "change": "+2"
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "神雕：我成了杨康，坟被杨过挖了",
+            "title": "四合院：1948年开局暴富躺平",
             "change": "-4"
           },
           {
-            "title": "名义：重生祁同伟，九个一等功",
-            "change": "-3"
+            "title": "四合院：暗中搞事情",
+            "change": "-4"
           },
           {
-            "title": "名义：从大风厂爆炸开始",
+            "title": "神雕：我成了杨康，坟被杨过挖了",
             "change": "-3"
           }
         ],
         "reads_growth": [
           {
             "title": "神雕：全真出了个记仇真人！",
-            "growth": "+2.5万"
+            "growth": "+1.6万"
           },
           {
             "title": "全民列车求生：开局SSS级强化",
-            "growth": "+1.8万"
+            "growth": "+9000"
           },
           {
-            "title": "四合院刚开局亲妈就去世了",
-            "growth": "+2000"
+            "title": "名义：重生祁同伟，九个一等功",
+            "growth": "+5000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《综影视：百般滋味》）；《神雕：全真出了个记仇真人！》排名上升+6位；《神雕：全真出了个记仇真人！》阅读量+2.5万。"
+        "summary": "新增3本上榜；3本掉出（《表哥祁同伟，但望父成龙！》、《诸天：带地球跑路，开局撞碎漫威》、《四合院：大军进城，我系统吓跑了》）；《名义：重生祁同伟，九个一等功》排名上升+3位；《神雕：全真出了个记仇真人！》阅读量+1.6万。"
       },
       "books": [
         {
           "title": "神雕杨过：我以九阴九阳压天下！",
           "author": "边庭雪",
-          "reads": "37.4万",
+          "reads": "36.8万",
           "intro": "一觉醒来，成了杨过。 好在，他从出生便带着前世记忆。 原本只想安安稳稳长大，顺手改改命，弥补遗憾。 直到他在嘉兴街头，以小乞丐之身遇见一个爱喝酒的老和尚。 一本《楞伽经》，让他窥见九阳真经。 从此，命运开始拐弯。 全真教看不起他？ 那就打到他们闭嘴。 江湖规矩容不下他？ 那就换一套规矩。 杨过原本只想活得痛快些。 可走着走着，他发现。 武功要练。 红颜要护。 遗憾要改。 襄阳也不能丢。 既然这天下终究要乱…… 那不如，换个人来统领。 这一世的杨过，不断臂，不苦等，不认命。 九阳筑基，九阴入道。 从嘉兴小乞丐，到名震江湖，再到执棋天下。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=rMsE6Etbb8g4Q3WycK1ZIMfUXDc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o55c4290d9c3ef0c9734c4cfbd51d7a42~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=9mbnwmXhKDFAD%2Fhd9p%2BWQshNQAE%3D",
           "url": "https://fanqienovel.com/page/7683923182574652478"
         },
         {
           "title": "综武：我是江湖乐子人",
           "author": "吾与此鱼",
-          "reads": "35.5万",
+          "reads": "34.9万",
           "intro": "【无敌+欢乐向+搞事儿+嘴炮+逗比】 江湖无聊，到处都是打打杀杀，何不多找些乐子？ 这一年，江湖上一个年轻人名声鹊起，传闻他脾气暴躁，目无尊长，还特别能打，也特别能喷…… 这一年，曲非烟莫名其妙被抢了，田伯光莫名其妙被废了，林平之莫名其妙被救了，令狐冲莫名其妙被喷了…… 这一年，江湖第一聪明人陆小凤被抢了戏份，温润如玉的花满楼被治了眼睛，天下第一庄上官海棠被教做人…… 又一年，南慕容卖了俩侍女，北乔峰拼酒输给了神秘人，吐蕃国师鸠摩智遇到了一生的知己，大理段世子决心不做痴心人。 江湖还是那个江湖，就是乐子忽然多了起来呢。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o70b1a62b2a39934fa36fe657112055b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=4FlEt2c08qkKpQfKCQL964YjMpc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o70b1a62b2a39934fa36fe657112055b3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=1encWuk08OzLoRlmDXI%2BuHys%2BxI%3D",
           "url": "https://fanqienovel.com/page/7328254987752983614"
-        },
-        {
-          "title": "四合院：1948年开局暴富躺平",
-          "author": "喜欢蓝地柏的黑蛇魂",
-          "reads": "29.1万",
-          "intro": "宋子明穿到1948年大上海，系统却要他到北京四合院才激活，偏偏还是【乐享系统】 这下子宋子明有点头大，有这享乐为主的系统，跑路到香港不好吗？赚点钱、住豪宅、再多娶几个姨太太、泡泡女明星，平时还可以打牌、出海、去澳门，再不然还可以出国，世界那么大，到处转转玩玩，享乐吗？这不就是享乐？ 为什么非要到四合院呢？没办法，只能先干一票大的，从大上海搜刮亿点钱跟物资，再到北京躺平赚积分。 ……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce1568b14a73c19d94467c7fa22a29e6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=7QSsauahCfYOQkhpTjfz6zE7CEA%3D",
-          "url": "https://fanqienovel.com/page/7691614728883276824"
         },
         {
           "title": "全民列车求生：开局SSS级强化",
           "author": "低头点烟",
-          "reads": "28.3万",
+          "reads": "29.2万",
           "intro": "【无限强化+无限求生+多女主+杀伐果断】 蓝星所有人强制拉入列车求生，生死各凭天命。 所有人随机选择天赋，艰难求生。 林凡两次穿越，手握全人类唯一SSS级全能强化，更是熟知所有副本剧情！ 首个副本——浣熊市，生化危机2。 别人仅有1立方空间、缺枪少弹、在尸潮里亡命逃窜。 林凡开局强化个人空间、强化自身体质、强化无限子弹！ 车辆、军火、食物、物资，但凡所见，全部搜刮。 当别人在副本里挣扎时，他已经在搜刮物资的路上、知道该接触什么人、从什么地方下手通关副本。 丧尸围城、资源匮乏、绝境危机？对他通通无效！ 没有特殊天赋的人，林凡一概不收。 面对追问，林凡始终淡然回应：“送外卖的。” …………",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd3c5c4a90d6bd6cca5ff72ecf237512~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=%2FmQ0O1HG%2Fq74K%2BxZZ17tqJTbYLs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ofd3c5c4a90d6bd6cca5ff72ecf237512~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=8coZH%2B0yFCSd42XySe95r5kEjXw%3D",
           "url": "https://fanqienovel.com/page/7694943666858642494"
+        },
+        {
+          "title": "名义：重生祁同伟，九个一等功",
+          "author": "七里河摸鱼王",
+          "reads": "28.3万",
+          "intro": "如果一个一等功不够，那就九个！ 重获一世祁同伟发誓要做个好人，说真话，做实事。 不知不觉伤痕满身，但同样功勋满身，沙瑞金？我何须避他锋芒？",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e4db07e0a7c0abf4d0019960aa96018~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=FoMH%2BjAyglioJwPKDwpbdAHUeQg%3D",
+          "url": "https://fanqienovel.com/page/7690134022562794558"
         },
         {
           "title": "不拱火我来汉东干什么？",
           "author": "黄四强本强",
-          "reads": "28.2万",
+          "reads": "28.1万",
           "intro": "一纸调令，怀揣拱火神技的秦河空降汉东。 而看着日益紧张的汉东局势，秦河决定在添两把柴火，发誓要把汉东拱到与世皆敌的地步。 汉东绝技，各有所长。 然，唯有拱火一道，可主沉浮！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ec5532053ce1e34c97af01606d8bcf3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=biSPRhgX6AxoCOTQR4tkuZEy3BA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ec5532053ce1e34c97af01606d8bcf3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=l%2BM6XhmU9t7Lp7NgS%2FAkUkeCa%2F8%3D",
           "url": "https://fanqienovel.com/page/7679903132029029401"
         },
         {
           "title": "名义：汉东大舞台，没活米别来",
           "author": "一年级的小狗包",
-          "reads": "28万",
+          "reads": "27.8万",
           "intro": "好消息，林望京穿越了！ 坏消息，他穿越成了赵立春的女婿！ 小金子：“我干什么都是干一件成一件，不想干的事谁都干不成。” 林望京：“这怎么能允许呢，汉东不允许有这么牛逼的存在。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o960da8baeaed331cc9fbde7ae11adf09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=J7bkGcftAopafFBtE1JDSJTGEXQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o960da8baeaed331cc9fbde7ae11adf09~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=Mos%2FIBingPU5%2FX2QsjnafkdrACc%3D",
           "url": "https://fanqienovel.com/page/7628636985464196120"
         },
         {
-          "title": "名义：重生祁同伟，九个一等功",
-          "author": "七里河摸鱼王",
-          "reads": "27.8万",
-          "intro": "如果一个一等功不够，那就九个！ 重获一世祁同伟发誓要做个好人，说真话，做实事。 不知不觉伤痕满身，但同样功勋满身，沙瑞金？我何须避他锋芒？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o6e4db07e0a7c0abf4d0019960aa96018~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=dcRwe6UtaniGEYLEmba3pljzgK4%3D",
-          "url": "https://fanqienovel.com/page/7690134022562794558"
+          "title": "四合院：1948年开局暴富躺平",
+          "author": "喜欢蓝地柏的黑蛇魂",
+          "reads": "27.4万",
+          "intro": "宋子明穿到1948年大上海，系统却要他到北京四合院才激活，偏偏还是【乐享系统】 这下子宋子明有点头大，有这享乐为主的系统，跑路到香港不好吗？赚点钱、住豪宅、再多娶几个姨太太、泡泡女明星，平时还可以打牌、出海、去澳门，再不然还可以出国，世界那么大，到处转转玩玩，享乐吗？这不就是享乐？ 为什么非要到四合院呢？没办法，只能先干一票大的，从大上海搜刮亿点钱跟物资，再到北京躺平赚积分。 ……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oce1568b14a73c19d94467c7fa22a29e6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=HJBIPiNaacja1MwIuASilctQOPo%3D",
+          "url": "https://fanqienovel.com/page/7691614728883276824"
         },
         {
           "title": "霍格沃茨：我真没想当黑魔王啊",
           "author": "风烟落墨",
-          "reads": "27.2万",
+          "reads": "27万",
           "intro": "【斯莱特林】【单女主赫敏】【男主白切黑反派】【轻松有趣】【HP 良作】【非保姆文】 希兰来到了《哈利•波特》的世界，成了赫敏的青梅竹马。 他心机腹黑，设局牟利，依靠词条系统，不断成长。 【巧舌如簧】让他哄骗人心，游刃有余。 【魔药天才】让他擅长魔药，完美率高。 【动物血脉】让他动物亲和，能够变身。 …… 就在他一边享受校园生活，一边在通往幸福生活的路上狂奔的时候，他发现有些人看他的眼神有些不对劲了。 邓布利多：孤儿院出身、混血、斯莱特林，还有……“更伟大的利益”？！ 老邓你别慌，我真没想当黑魔王。 斯内普：蛇院混血希兰，师院麻瓜出身赫敏，这简直就是我和莉莉！ 不是，我和赫敏成斯内普的爱情替身了？ 麦格：希兰和他的父亲一样，拥有一颗金子般的心！ 正在敲诈同学的希兰表示，教授说得对。 纳威、韦斯莱双子、哈利、马尔福回忆自己的一生后，有了一个共同的想法。 希兰，忠诚！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b285c6d58971dab21f60ab05c1d364c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=fW5WMeygNT0M8zRx0JkXwj9OJ8Q%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7b285c6d58971dab21f60ab05c1d364c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=eUCfbftd06mTLxEKNsE4N8a1%2BN4%3D",
           "url": "https://fanqienovel.com/page/7625275608922082329"
         },
         {
           "title": "名义：从大风厂爆炸开始",
           "author": "我一定会再回来的",
-          "reads": "26.7万",
+          "reads": "24.9万",
           "intro": "胜天半子？ 不不不不！ 我要我命由我不由天！ 沙瑞金、侯亮平、田国富、陆亦可...... 来吧！ 这一次，我要赢，我说的，耶稣都挡不住",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa28cb29aefe6258a2d3880f59dd1b516~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=xnBm3oDZ94LXnNBLER1sAKcZ%2FL8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa28cb29aefe6258a2d3880f59dd1b516~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=8xf9BjpIU6YbtYloT7TFDZXBebg%3D",
           "url": "https://fanqienovel.com/page/7696805243878640702"
-        },
-        {
-          "title": "龙族：坏了！路明非得了抑郁症",
-          "author": "献给某人的花束",
-          "reads": "24.3万",
-          "intro": "卡塞尔学院最近有些发愁，因为他们新招进来的S级好像有些不太对劲。 自由一日里，只因为有人朝着他放了冷枪吓到了他，于是他转身就抠下了一块板砖，把在场的所有人都拍出了脑震荡。 参加夔门计划，只因为诺诺说了他一句“你要经历的还有很多”，他转头就扎进了水里和次代种肉搏。 前往日本东京，只因为被蛇岐八家背刺，他转身就背着汽油桶把蛇岐八家的神社给点了。 “路明非不是疯子，他只是得了抑郁症，我们要理解他爱护他。” 学院里的心理教授富山雅史说。 “我没有得抑郁症，我只是豁然开朗。” 路明非一板砖敲晕了这个给他造谣的家伙。 “哥哥，交换吗？四分之一的生命……” “还有这种好事？梭哈，全押！” 小魔鬼愣了。 龙族世界里最不吃压力之人就此诞生。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bb134a127548a594433605ce225ac6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689061&x-signature=sU%2BXYe%2FFn8%2BB3Rm%2BU9ndW7Vq5jc%3D",
-          "url": "https://fanqienovel.com/page/7629649924644162584"
-        },
-        {
-          "title": "四合院刚开局亲妈就去世了",
-          "author": "就是上上签",
-          "reads": "22.8万",
-          "intro": "刚穿越到1958年的李无忧，开局便迎来亲妈的一碗老鼠药！ “傻儿子啊！妈快死了，妈在也护不住你了！我死了，你这傻傻的样子，会被人欺负死的，妈妈带你走，带你到下面去找你爸！” 李无忧:“妈，其实我不傻，我一个人可以活下去的！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a6dbdfc1497c7e23c15fac1dde4ee05~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=92JXux1ah4IOw0PaDaDn2fTMDVw%3D",
-          "url": "https://fanqienovel.com/page/7681478999050030105"
-        },
-        {
-          "title": "四合院：整顿家风，从我妈开始",
-          "author": "小确丧",
-          "reads": "22.5万",
-          "intro": "【四合院+系统+年代+男频+多女主+轻松搞笑】 宋向阳被大运撞飞，胎穿到一个农村，从记事起家里就只有母亲，弟弟妹妹，父亲在城里打工偶尔才回来一次，原本以为是相亲相爱的一家人。 直到有一次，母亲带着宋向阳来到城里找丈夫，看到95号的门牌号和守在门口的闫埠贵，宋向阳知道自己穿越到了四合院世界。同时也觉醒了【家风系统】 只要纠正坏习惯，就能获得奖励。 家里人乐于助人，认真工作，也能获得奖励，纠正邻居的错误也获得奖励。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41721eff95aec60a4bcfead6c8655dce~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=8FPunU%2FbvBRBQ21%2FRkuIafVzPN0%3D",
-          "url": "https://fanqienovel.com/page/7680380849337928766"
         },
         {
           "title": "神雕：全真出了个记仇真人！",
           "author": "GLANG",
-          "reads": "22.4万",
+          "reads": "24万",
           "intro": "【无ai古法手搓+不圣母+不伪君子+人设完整+不ooc】 穿越神雕，王九龄意外习得先天功。 全真派从此多了一个青阳真人。 他杀的江湖上的恶人闻风丧胆，更是千里追杀李莫愁扬名天下。 恶人们道：宁碰阎王，不惹青阳子。 王九龄还顺手把张三丰也带上了正路。 从此，王九龄成了全真的定海神针，有他在，全真也成为了武林泰斗。 多年后，世人都传青阳真人已经羽化登仙。 直到那天，众多武林门派围攻武当派，王九龄突然出现... 张三丰惊呼：你还没死啊？！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7de7209ad36b48951ce9952087f75e99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=X0oTRvMBgXt8i8JdUP3L5cn1voQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7de7209ad36b48951ce9952087f75e99~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774487&x-signature=VJEzIOL2fDJx30xZDR6SeuCq48Y%3D",
           "url": "https://fanqienovel.com/page/7636445564585921598"
+        },
+        {
+          "title": "龙族：坏了！路明非得了抑郁症",
+          "author": "献给某人的花束",
+          "reads": "23.6万",
+          "intro": "卡塞尔学院最近有些发愁，因为他们新招进来的S级好像有些不太对劲。 自由一日里，只因为有人朝着他放了冷枪吓到了他，于是他转身就抠下了一块板砖，把在场的所有人都拍出了脑震荡。 参加夔门计划，只因为诺诺说了他一句“你要经历的还有很多”，他转头就扎进了水里和次代种肉搏。 前往日本东京，只因为被蛇岐八家背刺，他转身就背着汽油桶把蛇岐八家的神社给点了。 “路明非不是疯子，他只是得了抑郁症，我们要理解他爱护他。” 学院里的心理教授富山雅史说。 “我没有得抑郁症，我只是豁然开朗。” 路明非一板砖敲晕了这个给他造谣的家伙。 “哥哥，交换吗？四分之一的生命……” “还有这种好事？梭哈，全押！” 小魔鬼愣了。 龙族世界里最不吃压力之人就此诞生。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bb134a127548a594433605ce225ac6b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=TmaRFilLSMcwS8MgcdkdaG%2BLgGw%3D",
+          "url": "https://fanqienovel.com/page/7629649924644162584"
+        },
+        {
+          "title": "四合院：整顿家风，从我妈开始",
+          "author": "小确丧",
+          "reads": "22.8万",
+          "intro": "【四合院+系统+年代+男频+多女主+轻松搞笑】 宋向阳被大运撞飞，胎穿到一个农村，从记事起家里就只有母亲，弟弟妹妹，父亲在城里打工偶尔才回来一次，原本以为是相亲相爱的一家人。 直到有一次，母亲带着宋向阳来到城里找丈夫，看到95号的门牌号和守在门口的闫埠贵，宋向阳知道自己穿越到了四合院世界。同时也觉醒了【家风系统】 只要纠正坏习惯，就能获得奖励。 家里人乐于助人，认真工作，也能获得奖励，纠正邻居的错误也获得奖励。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o41721eff95aec60a4bcfead6c8655dce~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=%2FjnzLEeqhqo3%2Bba7t4NTX7ptCkg%3D",
+          "url": "https://fanqienovel.com/page/7680380849337928766"
+        },
+        {
+          "title": "四合院刚开局亲妈就去世了",
+          "author": "就是上上签",
+          "reads": "22.5万",
+          "intro": "刚穿越到1958年的李无忧，开局便迎来亲妈的一碗老鼠药！ “傻儿子啊！妈快死了，妈在也护不住你了！我死了，你这傻傻的样子，会被人欺负死的，妈妈带你走，带你到下面去找你爸！” 李无忧:“妈，其实我不傻，我一个人可以活下去的！”",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o8a6dbdfc1497c7e23c15fac1dde4ee05~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=4%2Bgkd6%2FtaeQm6ZVaBCMCTDv6vOE%3D",
+          "url": "https://fanqienovel.com/page/7681478999050030105"
+        },
+        {
+          "title": "港综：每日结算，从太极拳开始",
+          "author": "冷酷茄子",
+          "reads": "21.1万",
+          "intro": "〖小孩子才做选择我全都要〗 沈飞穿越到九十年代港岛，在靓坤手底下混饭吃，想着靠帮社团收烂账勉强度日，直到每日结算系统激活...... 沈飞只是顺手练了一遍穿越前随便学的太极拳。 〖今日结算：运动5公里，收账200块，领悟太极拳(入门)〗 〖每日结算奖励额外×1〗 〖获得：体魄+0.2，港币400块，结算经验+6，太极拳经验+2，通用经验+0.2〗 结算经验可提升结算等级，每提升一级，结算奖励倍率加一。 通用经验可提升体魄、精神或者任何武学熟练度。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1d68162dda44786bb664410e281957f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=riO9TDtPYxKYqINTLIuUjeJpqj4%3D",
+          "url": "https://fanqienovel.com/page/7693031409086123032"
         },
         {
           "title": "龙族：我的强化每月刷新",
           "author": "养只小狗叫港港",
-          "reads": "21.4万",
+          "reads": "21.1万",
           "intro": "【已压分】 好消息：沈疏穿越了，是他最喜欢的小说《龙族》，还有金手指。 坏消息：他开局选了两个前期乏力的强化。 【延迟满足：在三年后获得S级血统，期间无法获得新的强化】 【越挫越勇：选定一名目标进行挑战，将其战胜后可获得奖励，在此之前，失败的次数越多，最终的奖励就越丰厚。】 当三年之期已到，卡塞尔学院的大门洞开，临近高考的沈疏终于迎来了属于自己的肆意青春。 接下来向你走来的，是卡塞尔学院的新锐S级之一、路明非最好的使用者、昂热校长最宝贝的爱徒、狮心会会长与学生会主席的挚友兼对手、执行部最锋利的王牌、某位大小姐最在意的冤家，沈疏！ 【原创主角】【不拆原著CP】【楚夏】【凯诺】【路绘或路零（待定）】【龙族】【战斗爽！！一般情况下不留隔夜仇】 【不是保姆文】 【金手指其实就是金铲铲里的海克斯强化 但是防止读者宝贝们没玩过 就叫随机强化了OvO】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o236fbc3d0e4f50cd0bcb6a34a636d403~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=RVsEJ0cZBNFsUXnvhfrUSv%2FqSzc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o236fbc3d0e4f50cd0bcb6a34a636d403~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=vouRl6LE0g5CmTUD0pk8lUTR4zw%3D",
           "url": "https://fanqienovel.com/page/7682611293668248600"
-        },
-        {
-          "title": "神雕：我成了杨康，坟被杨过挖了",
-          "author": "柳檀",
-          "reads": "20.9万",
-          "intro": "[过芙！不喜小龙女。] 一觉醒来，杨康的魂魄竟然钻进了已经死去多年同名同姓神雕里杨康的尸身！ 人人都说杨康是卖国求荣的奸贼，早已化作一抔黄土。 可没人知道，他的坟墓里面，换了一个来自后世的灵魂。 知道原主儿子杨过受尽世人白眼，背负生父是奸贼的骂名。 杨康使用系统能力，给儿子做梦，让儿子来挖他出来。 杨康： “过儿，掘开为父的坟墓，爹带你飞。” 当少年杨过一铲刨开泥土，掀开棺盖的那一刻。 棺中 “死去多年” 的杨康，缓缓睁开双眼！ 从此，神雕江湖，掀起滔天巨浪。 郭靖：蓉儿，这才是我的康弟。 郭靖：过儿，你也是我的康弟pro max至尊侠义版。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o943eaf4349e297be5f4916325b6d47b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=NIXmrB%2BwuN7FiuNCtsPNZEhcNrY%3D",
-          "url": "https://fanqienovel.com/page/7320186337779256382"
-        },
-        {
-          "title": "四合院：暗中搞事情",
-          "author": "一v瞬v间",
-          "reads": "20万",
-          "intro": "戾气不重+拆台+腹黑。非爽文 一朝踏旧巷尘烟，寂寂无名小院眠。 人前低眉藏心计，暗中翻浪搅流年。 聋婆闲语皆窥破，禽兽贪谋尽拆穿。 莫道身微无分量，轻掀风浪扰群仙。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o61b27cca35c3ea1b198ca94ab1088e4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=BZAo95oyj05LHgHFkUI7RCm9ooQ%3D",
-          "url": "https://fanqienovel.com/page/7669007771173407769"
         },
         {
           "title": "四合院，开局总指挥，部下余则成",
           "author": "万历中兴",
-          "reads": "19.7万",
+          "reads": "19.9万",
           "intro": "杨万年抵达指挥部时，是津港战役总指挥刘雅楼出来接的。 他看到杨万年笑哈哈地走了过来，握住了杨万年的手。 “好呀，盼星星盼月亮，可把你盼来了。” “这次能不能三十个小时拿下津港，就得看你杨万年的精准爆破咯。” 杨万年笑哈哈地说，“老刘，你放心吧。” “总攻开始，炮就能打到陈长街司令部。” “别说三十小时，要我看，二十五小时就能结束战斗。” “五个小时擦皮鞋的时间，够不够呀？” 说白了，这场战役就是老刘的毕业论文。 同时也是杨万年的毕业论文..........",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07b12f2d0bed5cb626bcb3478454d8f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=uddr2i4eX9eESB7TIgulb0tbZIc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07b12f2d0bed5cb626bcb3478454d8f2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=mikQAH108dRYfca0KGffaNTcnU0%3D",
           "url": "https://fanqienovel.com/page/7678562998998273086"
         },
         {
-          "title": "表哥祁同伟，但望父成龙！",
-          "author": "清水拌豆腐",
+          "title": "名义：开局舍友是祁同伟",
+          "author": "天天熬夜修仙",
+          "reads": "19.8万",
+          "intro": "重生一世，周明远发现自己的大学舍友居然是祁同伟，本来希望依靠自己前世的剧情，稳健发育。没想到居然会被梁璐追求。那还能怎么办？当然是吃软饭啦。不得不说，真香。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o604ee7c7865b65539379b20f21047ae2~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=SK1BzQL2I6XJeone%2BapRF%2BWXs9E%3D",
+          "url": "https://fanqienovel.com/page/7697287169118833726"
+        },
+        {
+          "title": "神雕：我成了杨康，坟被杨过挖了",
+          "author": "柳檀",
           "reads": "19.5万",
-          "intro": "【前期有点年代】融合【名义】【破冰行动】【我主沉浮】【沉默的真相】等，更有大量自主剧情。 【从小孩哥开始写，父子两个。前期事业写父亲，但篇幅不会很多。】 别人重生是望子成龙，陈默重生是望父成龙。 85年末，他只有一个目标：让父亲转业，别走前世的老路。 结果父亲一路升迁，陈默躺在家里的沙发上，看着新闻里父亲的身影，陷入了沉思。 “我就想让家里团圆，没让你当这么大的官啊。” 更离谱的是，家里还多出一个叫祁同伟的表哥。 陈默：“……这剧本我没写过。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2odba6b9d41583d2c758a7c28ff7b5aff6~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=ZWKW1iy1zwDm3d2L2r2MmoamdCU%3D",
-          "url": "https://fanqienovel.com/page/7637186548525435966"
+          "intro": "[过芙！不喜小龙女。] 一觉醒来，杨康的魂魄竟然钻进了已经死去多年同名同姓神雕里杨康的尸身！ 人人都说杨康是卖国求荣的奸贼，早已化作一抔黄土。 可没人知道，他的坟墓里面，换了一个来自后世的灵魂。 知道原主儿子杨过受尽世人白眼，背负生父是奸贼的骂名。 杨康使用系统能力，给儿子做梦，让儿子来挖他出来。 杨康： “过儿，掘开为父的坟墓，爹带你飞。” 当少年杨过一铲刨开泥土，掀开棺盖的那一刻。 棺中 “死去多年” 的杨康，缓缓睁开双眼！ 从此，神雕江湖，掀起滔天巨浪。 郭靖：蓉儿，这才是我的康弟。 郭靖：过儿，你也是我的康弟pro max至尊侠义版。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o943eaf4349e297be5f4916325b6d47b1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=jrK3AYkV6ep3ASVfXOR6FopCJ38%3D",
+          "url": "https://fanqienovel.com/page/7320186337779256382"
         },
         {
-          "title": "诸天：带地球跑路，开局撞碎漫威",
-          "author": "快给我神奇道具",
+          "title": "美漫，从黑暗奇异博士开始",
+          "author": "两元一串的钵钵鸡",
+          "reads": "19.4万",
+          "intro": "【漫威】【DC】 下面登场的是。 毁灭博士的救母恩人 卡玛泰姬的太上长老 斯塔克工业的二股东 三位一体维山帝的第四位 雷神索尔的四叔 天堂的司法天使 而一开始，林旭只想做一个混吃等死的资本家",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o864c9025d1c505d623c49dde68feff1f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=gDfBF1kmeAMDyyITgK3DzgWuIPU%3D",
+          "url": "https://fanqienovel.com/page/7595538355538889790"
+        },
+        {
+          "title": "四合院：暗中搞事情",
+          "author": "一v瞬v间",
           "reads": "19.1万",
-          "intro": "【穿越世界目前计划是漫威，一人之下，九叔僵尸世界，聊斋世界，DC宇宙，西游……】 林弦穿越《流浪地球》，在木星引力撕碎地球的前夕，向联合政府摊牌，激活诸天星海系统！ 一脚踹开空间门，对面第一个世界竟是繁华的漫威纽约！ 只要引发异界原住民震惊，就能狂刷震撼值，无限扩大传送门规模！ 开局十台重装泰坦机甲降临时代广场，六管电磁加特林十秒轰塌八层大楼！ 【叮！钢铁侠托尼·史塔克三观碎裂，文明震撼值+1500！】 神盾局黑寡妇带队设伏？五十米传送门轰然洞开，两辆陆地巡洋舰十门大炮直接顶脑门！ 【叮！尼克·弗瑞产生极度恐惧，文明震撼值+3500！】 【叮！三颗方舟反应炉强行点燃万米行星发动机，震撼值+30000！】 …… 钢铁侠托尼：贾维斯，天上那颗喷着蓝火的地球是怎么回事？那我们脚下踩的是什么？！ 神盾局长弗瑞：疯了吧！他开着十万座高达和一整颗地球来纽约进货？！ 霸天虎威震天：到底谁才是变形金刚？他脚下那颗星球怎么站起来变成机器人了！ 从漫威宇宙，到一人之下，聊斋大世界，九叔僵尸大世界，DC宇宙，三体，西游，斩神…… 星海的尽头，林弦脚踏机械地球，统御诸天远征军，给万界带来亿点点降维打击！ ……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of9acbde1f80e3095145632a0dca9c896~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=IliRd9CEMiVBhs8Pe6CYnkKEL2I%3D",
-          "url": "https://fanqienovel.com/page/7702794835635211288"
-        },
-        {
-          "title": "四合院：大军进城，我系统吓跑了",
-          "author": "吃面加个蛋",
-          "reads": "19万",
-          "intro": "偏科研军工、军事类——单女主，秦淮茹！不过戏份不多。四合院的戏份不多！ 周景明来到了1949年，还是四合院的世界，本来以为有系统的他可以在这个时代活的很滋润，结果大军进城时，系统被吓跑了！只留下一个基本功能，这不完犊子了吗！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa66dafeb2cf2e8dad275bc88b49d2393~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798689064&x-signature=tspWJ4TAMTkXhjcOkZyIHsc8nfc%3D",
-          "url": "https://fanqienovel.com/page/7683390156291705880"
+          "intro": "戾气不重+拆台+腹黑。非爽文 一朝踏旧巷尘烟，寂寂无名小院眠。 人前低眉藏心计，暗中翻浪搅流年。 聋婆闲语皆窥破，禽兽贪谋尽拆穿。 莫道身微无分量，轻掀风浪扰群仙。",
+          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o61b27cca35c3ea1b198ca94ab1088e4c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774490&x-signature=BeUiHpt4No4c6ApkKidk%2FVtGPD0%3D",
+          "url": "https://fanqienovel.com/page/7669007771173407769"
         }
       ]
     }
