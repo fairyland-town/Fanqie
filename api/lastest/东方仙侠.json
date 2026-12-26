@@ -1,89 +1,83 @@
 {
   "type": "东方仙侠",
-  "date": "2026-12-25",
-  "prev_date": "2026-12-24",
+  "date": "2026-12-26",
+  "prev_date": "2026-12-25",
   "category": {
     "name": "东方仙侠",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
-      "top_risers": [
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        "我，许仙，誓要成仙！"
+      ],
+      "dropped_books": [
         {
-          "title": "不是道友？你又悟了？！",
-          "change": "+2"
+          "title": "西游：圣僧的自我修养",
+          "intro": "【类型】：西游/历史玄奘/重走西游/佛修/非洪荒/仅有大劫设定/无阴谋流。 观音菩萨最近很头疼。 　　大劫将起，佛祖要他寻取经人来西天取经，本来一切已经安排好 　　可这取经人，好像有点不对劲？ 　　观"
+        }
+      ],
+      "top_risers": [],
+      "top_fallers": [
+        {
+          "title": "洪荒：三清小弟，开局给鸿钧搅局",
+          "change": "-1"
+        },
+        {
+          "title": "这龙傲天你要当不明白，让我来",
+          "change": "-1"
         },
         {
           "title": "洪荒：开局带着白莲绿茶拜师三清",
-          "change": "+2"
-        },
-        {
-          "title": "洪荒：穿越蚩尤，掘盘古骸骨",
-          "change": "+2"
-        }
-      ],
-      "top_fallers": [
-        {
-          "title": "西游：圣僧的自我修养",
-          "change": "-3"
-        },
-        {
-          "title": "凡人仙葫",
-          "change": "-2"
-        },
-        {
-          "title": "人在合欢宗，开局成为圣女道侣！",
-          "change": "-2"
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "不是道友？你又悟了？！",
-          "growth": "+3.0万"
+          "growth": "+2.8万"
         },
         {
           "title": "高武：这个和尚太能装了",
-          "growth": "+9000"
+          "growth": "+3000"
         },
         {
-          "title": "洪荒：穿越蚩尤，掘盘古骸骨",
-          "growth": "+7000"
+          "title": "这龙傲天你要当不明白，让我来",
+          "growth": "+3000"
         }
       ],
-      "summary": "《不是道友？你又悟了？！》排名上升+2位；《不是道友？你又悟了？！》阅读量+3.0万。"
+      "summary": "新增1本上榜；1本掉出（《西游：圣僧的自我修养》）；《不是道友？你又悟了？！》阅读量+2.8万。"
     },
     "books": [
       {
         "title": "凡骨",
         "author": "壹更大师",
-        "reads": "49.5万",
+        "reads": "49万",
         "intro": "（实体书已出可网购）世间灵骨，共分四品。 一品，天灵骨。二品，金灵骨。三品，玄灵骨。四品，白灵骨。 余者，皆为凡骨，无缘修行。 一介凡骨许太平，誓要向这修行界证明，凡骨亦能斩妖，凡骨亦能除魔，凡骨亦能登仙！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oab63dc9453b797dc4e499ad254f803fc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=6yxC6NUQll847oKdUuvOyM9W1mo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oab63dc9453b797dc4e499ad254f803fc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=edv5JaBL0JTwl5m9bJknFTO6m3c%3D",
         "url": "https://fanqienovel.com/page/7077516958534470656"
       },
       {
         "title": "不是道友？你又悟了？！",
         "author": "CR紫枫",
-        "reads": "35.6万",
+        "reads": "38.4万",
         "intro": "本书又名《灵石是怎样炼成的》 余白穿越修仙界，成了一个没有灵根，无法踏入修行的废物。 但是余白有妹妹。 别人修炼靠灵石，灵丹妙药，上古传承，夺天地之造化。 而余白纯靠悟，感悟到了，老天直接灌顶。 转眼间，余白突然又悄无声息的突破了一个大境界，惊掉了旁人的下巴。 不是哥们？！你又悟啥了？！ 余白淡淡一笑。 “我悟到一抹赤红了。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o422c9bf4a3c1f4e1482145ab042a03f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=LRSLjRAQShuDSHNXlt%2FYz0quMVg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o422c9bf4a3c1f4e1482145ab042a03f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=8s5nszimJCcMFDkTBBXt4g8cQK4%3D",
         "url": "https://fanqienovel.com/page/7713177277550316568"
       },
       {
         "title": "高武：这个和尚太能装了",
         "author": "躺平摆烂二选一",
-        "reads": "33.5万",
+        "reads": "33.8万",
         "intro": "“真玄，寺里面三令五申，开常委会期间不准修炼！！” 穿越高武佛门，真玄觉醒佛缘：[装逼就变强]。 天道判装逼为极难佛缘，一装就狂涨修为，副作用却把怕死刻进骨子里。 当全寺最苟的和尚，做大玄最装的巨佬。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o42ca12b24b11d537ba0b35181bb1a0e5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=WRZcT0nC%2FNcyK2LPgN%2BdWOoEr1U%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o42ca12b24b11d537ba0b35181bb1a0e5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=lZU0jGQllTFEyoPaPtihnb7obVE%3D",
         "url": "https://fanqienovel.com/page/7623236326292212761"
       },
       {
         "title": "凡人仙葫",
         "author": "西门卧雪",
-        "reads": "32.4万",
+        "reads": "30.9万",
         "intro": "二狗子是个老实本分的庄稼人，最大的梦想就是攒几亩地，当个小地主，再娶个腰粗腿壮的媳妇，人生就完美了。却因意外得到一只葫芦，又被老骗子忽悠，不小心踏入仙道，不得已卷入纷争，但他初心不改，只想种地……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4fccd060bb22f7cf4ea611a7b180c0b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=93wfnB2sT27naMl5V3%2Bi0jNg2TU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4fccd060bb22f7cf4ea611a7b180c0b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=QD9Hisuo0X2qsM9qX%2B1M1uEFaNM%3D",
         "url": "https://fanqienovel.com/page/7382148713285684286"
       },
       {
@@ -91,31 +85,31 @@
         "author": "辣椒炒肉冯冯",
         "reads": "29.8万",
         "intro": "练气筑基起步家族的太多，想写一部关于金丹家族开始中兴的小说。 简介乏力～感兴趣的可以进来看五十章～目前主角已结婴～ 【家族流】【天才流】 境界传统：练气，筑基，金丹，元婴，化神",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec7efc53585e507c1d052705aa5422a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=ln6kz7R74NBblUhcXHBvunkltIA%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec7efc53585e507c1d052705aa5422a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=j0DjOOZcevyhRE7Z8Ncz3eq15kA%3D",
         "url": "https://fanqienovel.com/page/7624183298310278168"
       },
       {
         "title": "聚宝仙盆",
         "author": "香果味奶茶",
-        "reads": "29.8万",
+        "reads": "29.6万",
         "intro": "【凡人流】【无系统】，太虚门杂役弟子【贺平生】机缘巧合之下获得了一个【聚宝盆】，从此走上了修仙道路。 下品【聚气丹】放进盆里，一日之后，聚气丹变成两个，而且都是极品。 普通功法放进去，变成天阶功法。 法宝、草药、灵石等等，都可以放入其中强化。 贺平生从此走上了强者巅峰……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa52cb4e26960b709f39d799713678b82~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=Q%2FFI21EGUPJPWFYNFJFaPAzVKVc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa52cb4e26960b709f39d799713678b82~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=zJgZitSpA%2FPUwyaIikteOpxjHlI%3D",
         "url": "https://fanqienovel.com/page/7445188900496083992"
       },
       {
         "title": "刚进宗门，绝美师尊彻底沦陷了！",
         "author": "南城遗址kl",
-        "reads": "27万",
+        "reads": "26.5万",
         "intro": "【爽文+无敌+杀伐果断+不圣母+扮猪吃虎】 林辰，二十岁炼气二层，修仙界公认的废材。 入宗前夜，醉后被竟被一位绝色女子一夜荒唐。 反抗?不存在的，天亮落荒而逃。 对方竟是青云宗寒月峰峰主苏清寒，化神巅峰冰山美人。 好消息：她百年寒毒一夜清除，瓶颈松动。 坏消息：林辰进的正是青云宗。 入门大典上：“那个杂役男弟子，我要了。” 全场死寂，寒月峰从不收男弟子，她破例了。寒月峰大殿中她逼问，他扑通跪下：“师尊，是您先动的手!我一个炼气二层，根本反抗不了……” 她气恼却无法反驳，最终林辰被留在了寒月峰。 苏清寒发现他体内竟然有隐藏的未知血脉，对她有致命吸引，她耗尽心力帮他觉醒。 觉醒之后苏清寒就后悔了，因为林辰的血脉专克她，“大胆，逆徒……”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee12c7a1177a0ca8a6141b490b2420a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=LkzuisJ%2ByegOqRkPaZgEWL%2BMMTE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee12c7a1177a0ca8a6141b490b2420a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=ZVVK%2FxL%2FCtZLVrwE2i1W%2FyEW2do%3D",
         "url": "https://fanqienovel.com/page/7662410067341233177"
       },
       {
         "title": "我真不想修仙啊！",
         "author": "吾欲证道",
-        "reads": "26.3万",
+        "reads": "24.7万",
         "intro": "[简介得来终觉浅，欲知好坏，请阅正文] “你刚问我什么？” “修仙很苦，你怕吗？” “上一句？” “你想修仙吗？” 许闲略一沉吟，“修仙可以，吃苦不行！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ae528b4094800cb6c4e2a4eb57a3a6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=W9asebWplV1H7B5uS7OrdZ%2FHuN8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ae528b4094800cb6c4e2a4eb57a3a6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=%2BsAO%2Fzu6Q7cdArJ6UWALv5SETcM%3D",
         "url": "https://fanqienovel.com/page/7506458079534271550"
       },
       {
@@ -123,95 +117,95 @@
         "author": "番茄蘸大酱",
         "reads": "21.9万",
         "intro": "【凡人流，无系统。】 放牛娃徐长寿，因救绿仙宗杂役弟子被带入修仙界，后觉醒血脉玉符，获得符道传承。从画符开始步入修仙界，登仙路，斩妖魔，得长生，问苍穹，开创符之大道，成就符祖果位。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o916182858fc527bc08857aea787a6472~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=lvIS3QePfe0Ky9P2xmG3IJ4XAgc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o916182858fc527bc08857aea787a6472~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=71huCueWan9K9ln6zdc32bWyyPw%3D",
         "url": "https://fanqienovel.com/page/7364671902251502616"
+      },
+      {
+        "title": "我，许仙，誓要成仙！",
+        "author": "旧衣柜里深呼吸",
+        "reads": "21.2万",
+        "intro": "【修仙】【聊斋】 一梦千年，醒来已是钱塘县的一名小小药徒。 本以为拿的是断桥借伞、白蛇报恩的软饭剧本。 睁眼才发现，这人间早已烂透。 高门绣榻，画皮恶鬼点朱唇； 郭北郊外，兰若枯骨叠作冢； 枉死城中，黑山老妖坐阎罗； 朝堂之上，普渡老僧诵梵音； 金山寺内，泥胎泣血闭山门…… 人命薄如纸，凡胎皆血食。 看着手中快翻烂的医书，许仙悟了—— 学医，救不了这吃人的世道！ 医得了疑难杂症，医不了人心鬼蜮。 救得了百姓黎民，救不了妖乱人间！ 这一世，他不求神佛垂怜，更无需娘子庇护！ 左手悬壶，洗净人间疮痍； 右手提剑，斩尽天下妖魔！ “妖孽，我一眼就看出你不是人！” “大威天龙……咳，串词了。” 不过无妨—— 剑出鞘，三界无仙我来做，人间无路我自开！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00f023d5ed3613288429de1b0b590ec8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=cYUdnTlBAovvSgMcSLgMNT3KxJY%3D",
+        "url": "https://fanqienovel.com/page/7678270580621052953"
       },
       {
         "title": "洪荒：三清小弟，开局给鸿钧搅局",
         "author": "日角偃月",
-        "reads": "21.7万",
+        "reads": "20.9万",
         "intro": "穿越洪荒，成了本不存在的第四清，玄清天尊道玄。 三清相继化形，唯独道玄却迟迟未能化形。 老子：此子先天不足，恐怕是化形无望了。 元始：能否化形皆是他的机缘，咱们也是爱莫能助。 通天：既是咱们兄弟，岂能袖手旁观？ 直到紫霄宫一讲，道玄仍然未能化形，这可急坏了通天。 通天提议，三清分出本源，一同助道玄化形。 元始却说，为了一个废物自损根基，那是自毁前程。 就连老子也点了点头，同样觉得道玄没有将来。 可通天却不管不顾地分出本源，打入道玄的玄清气团之中。 这也让道玄终于可以提醒通天，紫霄宫讲道就是个坑。 通天：小弟，你说鸿钧要算计咱们盘古正宗？ 道玄：三哥，你按小弟说的去干，准没错。 通天：行吧，三哥信你。 看着三清离开的背影，道玄在心中暗暗下定决心。 老大老二，这是你们自找的，到时候就别怪我坑你们了……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9563c412a2c509e5875e243c330ec1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=32IbW712%2FzQG51DKsyRqso6fJbE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9563c412a2c509e5875e243c330ec1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=3okg3FezHG%2B9LMCScAb0NoKWb5Y%3D",
         "url": "https://fanqienovel.com/page/7639056453654809625"
       },
       {
         "title": "这龙傲天你要当不明白，让我来",
         "author": "几重云岫",
-        "reads": "19.7万",
+        "reads": "20万",
         "intro": "【伪龙傲天的卷王修仙界营销咖日常实录】 叶昭死后才知，他同胞兄长乃是此方世界的龙傲天，出生之时天生异象，根骨不凡，以及背负灭族之恨的龙傲天，叶昭，就是被灭掉的那个族里的其中一个人。 很好，全家都成了龙傲天奋发路上的垫脚石。 叶昭看着从前只知道傻乐呵的兄长，跌跌撞撞的走上复仇之路，报仇雪恨，飞升之时又因心魔难灭被一道雷劈死了。 再次睁开眼，叶昭回到了他们兄弟出生的时候，他比兄长晚了一刻钟，一刻钟而已，人生便截然相反，叶昭看着叶峥，一脚将人踹过去，这龙傲天你要当不明白，那就让我来。 叶峥曾觉得自己该有波澜壮阔的一生，然而每次这个念头刚出，他就会被自己手黑心黑的兄长狠狠教训一顿，让他老老实实去当纨绔，不然，揍死他。 叶峥老实了，谁不知道，叶家大公子叶昭，出生之时天降异象，得天道所钟爱，天赋卓绝，无人能及。 至于叶家二公子，貌似是个被兄长光辉死死压住的“平庸之人”。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obce34d109af6db93ae3884c3272a2ebb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=Xv0oory16SPQMV9lzY9ChwHZqng%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obce34d109af6db93ae3884c3272a2ebb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=MywfsLyL3h%2Fl4XH4nslkYNxm%2FOc%3D",
         "url": "https://fanqienovel.com/page/7694179523662728217"
       },
       {
         "title": "洪荒：开局带着白莲绿茶拜师三清",
         "author": "的啦鸽子",
-        "reads": "19.4万",
+        "reads": "19.6万",
         "intro": "现代青年穿越洪荒，变成了三光神水，身边还有净世白莲与悟道茶树伴生。 他辛辛苦苦，日夜灌溉，本想着养出两个打手，结果化形之后，出来的却是两个妹妹。 于是他带着两个妹妹，一人卖惨，一人拱火，自己负责讲道理。 从此，道德天尊多了个一肚子坏水的大弟子。 元始天尊多了朵比广成子还爱哭的白莲花。 灵宝天尊多了棵贪财惹事的绿茶树………",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od58816d7ca42a6ae231b25f12c260ec5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=fyob%2FCdRqh%2Fk%2BPUAU5p9lg1ahXg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od58816d7ca42a6ae231b25f12c260ec5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=DVOBI10iqR0cegYlja3YeqAm0jo%3D",
         "url": "https://fanqienovel.com/page/7686053177874975768"
       },
       {
         "title": "人在合欢宗，开局成为圣女道侣！",
         "author": "安月雅",
-        "reads": "19.4万",
+        "reads": "18.9万",
         "intro": "【无系统｜多女主修罗场｜纯阳圣体｜海王逆袭｜后期硬核仙侠】 开局十灵根废材，却做了圣女道侣鼎炉！ 前世海王穿越修仙界，陆尘觉醒逆天纯阳圣体，交流修炼心得即可突破！ 圣女为天命云傲天弃他而去？ 没关系，我纯阳圣体自能招蜂引蝶！ 昔日圣女悔断肝肠，万千绝色仙子苦苦倒追。 各路天命之子视他为死敌，处处布下杀局！ 修罗爱恨只是过客，闯秘境、争机缘、鏖战群雄，真正的硬核修仙之路方才启程。 陆尘：诸位仙子莫急，我的修仙大业，才刚刚开始！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o016b824a306fb479f0492e26b877af10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=1VktAFBWBDMQhZRL3NG4VLi67X8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o016b824a306fb479f0492e26b877af10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=njBOwjT9BfkSIIUHAwtr60dYNeA%3D",
         "url": "https://fanqienovel.com/page/7560509095371885593"
       },
       {
         "title": "长生：仙庭关系户下界摸鱼",
         "author": "混沌核心",
-        "reads": "19.2万",
+        "reads": "18.9万",
         "intro": "【长生流+无系统+非爽文+慢节奏+无女主+伪群像，不喜慎入】 煌煌天威如镜，照尽仙凡因果。 渺渺众生似砂，碾作山河劫灰。 一面玄镜悬于九霄，映照三界众生相—— 有人见镜中玉宇琼楼，痴求长生逍遥； 有人窥镜外血海尸山，誓要逆天改命； 而镜外更有镜，命里复藏命。 荆雨坐拥【长生久视】命格，寿元无尽，且看他以玄镜观世间天骄命途，修命数证尊。 【本书境界体系：练气，筑基，金丹，元婴，化神，洞天，大乘，天仙，真仙，金仙，道君，道尊】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe2a6cf90884f3aba9adc0798e7d22f89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=LKDkuU5t8xPzuFqnf5XCDG6zF%2FE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe2a6cf90884f3aba9adc0798e7d22f89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=pN1wXuG32uv9heFZxGnrkseVUFA%3D",
         "url": "https://fanqienovel.com/page/7377931562463005720"
       },
       {
         "title": "炼气家族，我有一个造化空间",
         "author": "金火旺甲木",
-        "reads": "18.7万",
+        "reads": "18.5万",
         "intro": "【传统修仙+慢热升级+家族团结+杀伐果断+双亲健在。空间+凡人+稳健+老六+不废柴】 【境界：炼气、筑基、结丹、元婴、化神……】 李青元，身患先天心脏病，英年早逝的他胎穿修仙界，出生在一个炼气家族。 得知这是修仙世界后，修仙长生成了李青元最大的追求。 穿越后的他拥有一个体内空间，得大造化。 灵石、灵植、符纸、丹药、法器……筑基丹……一切资源，全部翻倍。 从此李青元在修仙路上拥有双倍资源。 此外，造化空间还有学习功能——画符、炼丹、阵法、傀儡、炼器……掌握修仙百艺的李青元在修仙界过得风生水起。 … 中国人对修仙的执念，已经攀升到了一个无法衡量的高度！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cacf1d4121a7b695787d4e5c0908532~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=xMsBC%2FB0KqBJyCvhg%2FKMidL0ecE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cacf1d4121a7b695787d4e5c0908532~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=12Nz7lJVSfRhavwPcN8HDYygEkE%3D",
         "url": "https://fanqienovel.com/page/7437721356977851416"
       },
       {
         "title": "洪荒：穿越蚩尤，掘盘古骸骨",
         "author": "临江的小凤霞",
-        "reads": "18.1万",
+        "reads": "18.4万",
         "intro": "穿越洪荒，成为盘古血池中的蚩尤血茧。 巫妖量劫注定惨烈，巫族注定覆灭，诸天大能皆为棋子。 无金手指？那就深入不周山，掘盘古骸骨重塑自身！ 鸿钧合道，当真为守护洪荒？ 循环往复的量劫，真是天地自然轮回？ 巫族天生无元神，那就自创武道法相推演大道！ 血脉遭天道压制，那就再造至尊盘古血打破枷锁！ 众生皆落于天道棋局之内， 蚩尤自死局之中而起，步步推演，层层勘破迷雾， 保全巫族，探寻盘古开天的真相，逆转无量量劫！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8355f6808264fb810c7db2d178d209cd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=S1JPWNPZrH8hgopgjcIWOtmSgM8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8355f6808264fb810c7db2d178d209cd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=cL1APyMS7v8I2SFbFKFWIXhQARs%3D",
         "url": "https://fanqienovel.com/page/7687253985945734168"
       },
       {
         "title": "西游：地府遇大圣，我转世成太子",
         "author": "柳山南",
-        "reads": "17.7万",
+        "reads": "17.4万",
         "intro": "【纯西游】【无洪荒】【无系统】【走取经路线】 李乾救人死后，却被地府冤判畜生道，恰逢孙悟空大闹地府。 李乾借乱入轮回，转世成了大唐太子李承乾。 本该取经的江流儿早已成家，西游剧情彻底跑偏。 观音现身点破他金蝉子身份，钦命西行求经。 李世民拍案不许：大唐储君，岂能行佛门之事！ 李承乾：取经？取经好啊！我取的就是真经！ 佛法能东渡，王化为什么不能西进？ 猴哥负责斩妖除魔，大唐负责收复各国。 若干年后 如来佛：取经人到哪里了？ 什么叫过去了？ 什么叫真经已经在大唐了？？？",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o71b09a8f38233604197f4282f5639751~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=GWUafR4owTtaNayzFyZEFPkP6v4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o71b09a8f38233604197f4282f5639751~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=oGh%2B39Y37fzQFoF%2BBzp3LMzMLiE%3D",
         "url": "https://fanqienovel.com/page/7697407407403584537"
-      },
-      {
-        "title": "西游：圣僧的自我修养",
-        "author": "夏木山人",
-        "reads": "17.6万",
-        "intro": "【类型】：西游/历史玄奘/重走西游/佛修/非洪荒/仅有大劫设定/无阴谋流。 观音菩萨最近很头疼。 　　大劫将起，佛祖要他寻取经人来西天取经，本来一切已经安排好 　　可这取经人，好像有点不对劲？ 　　观音：“这袈裟穿了不堕地狱。” 　　玄奘：“若穿件衣服就能如此，那世间修行岂不成了笑话？” 　　观音：“大乘佛法在西天，能消灾解难，度尽世人，等人来取。” 　　玄奘：“既然有如此妙法，为何不自己送来？这是慈悲还是傲慢？” 　　观音：“……” 　　当圆寂后的历史真玄奘，魂穿进《西游记》的世界—— 　　看着脑海中那个窝囊、怯懦、是非不分、动辄落泪的取经人，他笑了。 　　让他卑躬屈膝？让他靠徒弟施舍保护？让他把慈悲挂在嘴边却视而不见众生疾苦？让他就这样成佛？ 　　抱歉，这经，我不取；这佛，我不做；这西行路，我按我的走。 　　这一世，不是凡人求佛，而是圣僧以此身证道，去灵山问问如来，什么才是真正的“佛”。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o302a8e358beb54fdbc23d09b9d9a9517~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=YdoM%2FXO3ZDkuH9czvbASmQWnKk4%3D",
-        "url": "https://fanqienovel.com/page/7597386306053753918"
       },
       {
         "title": "凡人修仙，捡个仙子做老婆",
         "author": "落笔乾坤",
-        "reads": "16.9万",
+        "reads": "17万",
         "intro": "无系统+稳健修仙+腹黑+杀伐流+多女主+热血 “爷爷给你改命了。” 爷爷临终前的呓语，困了周元三年。 三年后，周元在后山捡到了身中欲毒的绝美仙子。 自此，周元以凡人之躯缔结仙缘，以平凡之资叩问仙门。 没天赋？没资源？没背景？ 我能凝炼命血，推演大道。 一滴命血可照破山河万朵，一滴命血可夺九天造化，一滴命血可窥长生大道，一滴命血可压黄金万族！ 机缘因果天注定？ 我以命血换天缘！ 吾辈凡修，亦可问天。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of04531f1a86e62198f2b3ab7db35a5f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=S%2FkcHM3s7GWes8t50gRHNoq64%2Bo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of04531f1a86e62198f2b3ab7db35a5f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=tij159XUL%2FQh68mBKzb6fyQm7Xw%3D",
         "url": "https://fanqienovel.com/page/7589077128222624793"
       },
       {
         "title": "仙凡分界",
         "author": "流浪的加菲猫",
-        "reads": "16.7万",
+        "reads": "16.8万",
         "intro": "陆同风独守破庙六年，不知道自己在修仙。 直到他十六岁时，云天宗仙女云扶摇从天而降，他这才知道六年前去世的邋遢师父，竟是人间修真大派云天宗的太上长老，人间第一强者。 六年前邋遢师父咽气时，留给陆同风四样遗产，一条永远不会死的大黑狗、一把锈铁剑、一只破葫芦，还有一篇耐寒扛饿的奇怪心法。 于是陆同风骑上黑狗、扛起锈剑，晃晃悠悠闯进了修真界。 他本以为自己是个凡人，没想到自己竟是高人……还是云天宗最年轻的小师叔！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1b18b2483f96ba8ebe6813abbb79d86~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=A%2BhDtv3LvavVN3hl1F5nqbvunTc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1b18b2483f96ba8ebe6813abbb79d86~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=WuoHfPYO4tyRlA0z4eUop1en9u0%3D",
         "url": "https://fanqienovel.com/page/7450181849587911704"
       }
     ]
@@ -220,85 +214,79 @@
     {
       "name": "东方仙侠",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
-        "top_risers": [
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          "我，许仙，誓要成仙！"
+        ],
+        "dropped_books": [
           {
-            "title": "不是道友？你又悟了？！",
-            "change": "+2"
+            "title": "西游：圣僧的自我修养",
+            "intro": "【类型】：西游/历史玄奘/重走西游/佛修/非洪荒/仅有大劫设定/无阴谋流。 观音菩萨最近很头疼。 　　大劫将起，佛祖要他寻取经人来西天取经，本来一切已经安排好 　　可这取经人，好像有点不对劲？ 　　观"
+          }
+        ],
+        "top_risers": [],
+        "top_fallers": [
+          {
+            "title": "洪荒：三清小弟，开局给鸿钧搅局",
+            "change": "-1"
+          },
+          {
+            "title": "这龙傲天你要当不明白，让我来",
+            "change": "-1"
           },
           {
             "title": "洪荒：开局带着白莲绿茶拜师三清",
-            "change": "+2"
-          },
-          {
-            "title": "洪荒：穿越蚩尤，掘盘古骸骨",
-            "change": "+2"
-          }
-        ],
-        "top_fallers": [
-          {
-            "title": "西游：圣僧的自我修养",
-            "change": "-3"
-          },
-          {
-            "title": "凡人仙葫",
-            "change": "-2"
-          },
-          {
-            "title": "人在合欢宗，开局成为圣女道侣！",
-            "change": "-2"
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "不是道友？你又悟了？！",
-            "growth": "+3.0万"
+            "growth": "+2.8万"
           },
           {
             "title": "高武：这个和尚太能装了",
-            "growth": "+9000"
+            "growth": "+3000"
           },
           {
-            "title": "洪荒：穿越蚩尤，掘盘古骸骨",
-            "growth": "+7000"
+            "title": "这龙傲天你要当不明白，让我来",
+            "growth": "+3000"
           }
         ],
-        "summary": "《不是道友？你又悟了？！》排名上升+2位；《不是道友？你又悟了？！》阅读量+3.0万。"
+        "summary": "新增1本上榜；1本掉出（《西游：圣僧的自我修养》）；《不是道友？你又悟了？！》阅读量+2.8万。"
       },
       "books": [
         {
           "title": "凡骨",
           "author": "壹更大师",
-          "reads": "49.5万",
+          "reads": "49万",
           "intro": "（实体书已出可网购）世间灵骨，共分四品。 一品，天灵骨。二品，金灵骨。三品，玄灵骨。四品，白灵骨。 余者，皆为凡骨，无缘修行。 一介凡骨许太平，誓要向这修行界证明，凡骨亦能斩妖，凡骨亦能除魔，凡骨亦能登仙！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oab63dc9453b797dc4e499ad254f803fc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=6yxC6NUQll847oKdUuvOyM9W1mo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oab63dc9453b797dc4e499ad254f803fc~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=edv5JaBL0JTwl5m9bJknFTO6m3c%3D",
           "url": "https://fanqienovel.com/page/7077516958534470656"
         },
         {
           "title": "不是道友？你又悟了？！",
           "author": "CR紫枫",
-          "reads": "35.6万",
+          "reads": "38.4万",
           "intro": "本书又名《灵石是怎样炼成的》 余白穿越修仙界，成了一个没有灵根，无法踏入修行的废物。 但是余白有妹妹。 别人修炼靠灵石，灵丹妙药，上古传承，夺天地之造化。 而余白纯靠悟，感悟到了，老天直接灌顶。 转眼间，余白突然又悄无声息的突破了一个大境界，惊掉了旁人的下巴。 不是哥们？！你又悟啥了？！ 余白淡淡一笑。 “我悟到一抹赤红了。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o422c9bf4a3c1f4e1482145ab042a03f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=LRSLjRAQShuDSHNXlt%2FYz0quMVg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o422c9bf4a3c1f4e1482145ab042a03f0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=8s5nszimJCcMFDkTBBXt4g8cQK4%3D",
           "url": "https://fanqienovel.com/page/7713177277550316568"
         },
         {
           "title": "高武：这个和尚太能装了",
           "author": "躺平摆烂二选一",
-          "reads": "33.5万",
+          "reads": "33.8万",
           "intro": "“真玄，寺里面三令五申，开常委会期间不准修炼！！” 穿越高武佛门，真玄觉醒佛缘：[装逼就变强]。 天道判装逼为极难佛缘，一装就狂涨修为，副作用却把怕死刻进骨子里。 当全寺最苟的和尚，做大玄最装的巨佬。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o42ca12b24b11d537ba0b35181bb1a0e5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=WRZcT0nC%2FNcyK2LPgN%2BdWOoEr1U%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o42ca12b24b11d537ba0b35181bb1a0e5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=lZU0jGQllTFEyoPaPtihnb7obVE%3D",
           "url": "https://fanqienovel.com/page/7623236326292212761"
         },
         {
           "title": "凡人仙葫",
           "author": "西门卧雪",
-          "reads": "32.4万",
+          "reads": "30.9万",
           "intro": "二狗子是个老实本分的庄稼人，最大的梦想就是攒几亩地，当个小地主，再娶个腰粗腿壮的媳妇，人生就完美了。却因意外得到一只葫芦，又被老骗子忽悠，不小心踏入仙道，不得已卷入纷争，但他初心不改，只想种地……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4fccd060bb22f7cf4ea611a7b180c0b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=93wfnB2sT27naMl5V3%2Bi0jNg2TU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4fccd060bb22f7cf4ea611a7b180c0b8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=QD9Hisuo0X2qsM9qX%2B1M1uEFaNM%3D",
           "url": "https://fanqienovel.com/page/7382148713285684286"
         },
         {
@@ -306,31 +294,31 @@
           "author": "辣椒炒肉冯冯",
           "reads": "29.8万",
           "intro": "练气筑基起步家族的太多，想写一部关于金丹家族开始中兴的小说。 简介乏力～感兴趣的可以进来看五十章～目前主角已结婴～ 【家族流】【天才流】 境界传统：练气，筑基，金丹，元婴，化神",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec7efc53585e507c1d052705aa5422a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=ln6kz7R74NBblUhcXHBvunkltIA%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oec7efc53585e507c1d052705aa5422a0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=j0DjOOZcevyhRE7Z8Ncz3eq15kA%3D",
           "url": "https://fanqienovel.com/page/7624183298310278168"
         },
         {
           "title": "聚宝仙盆",
           "author": "香果味奶茶",
-          "reads": "29.8万",
+          "reads": "29.6万",
           "intro": "【凡人流】【无系统】，太虚门杂役弟子【贺平生】机缘巧合之下获得了一个【聚宝盆】，从此走上了修仙道路。 下品【聚气丹】放进盆里，一日之后，聚气丹变成两个，而且都是极品。 普通功法放进去，变成天阶功法。 法宝、草药、灵石等等，都可以放入其中强化。 贺平生从此走上了强者巅峰……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa52cb4e26960b709f39d799713678b82~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=Q%2FFI21EGUPJPWFYNFJFaPAzVKVc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa52cb4e26960b709f39d799713678b82~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=zJgZitSpA%2FPUwyaIikteOpxjHlI%3D",
           "url": "https://fanqienovel.com/page/7445188900496083992"
         },
         {
           "title": "刚进宗门，绝美师尊彻底沦陷了！",
           "author": "南城遗址kl",
-          "reads": "27万",
+          "reads": "26.5万",
           "intro": "【爽文+无敌+杀伐果断+不圣母+扮猪吃虎】 林辰，二十岁炼气二层，修仙界公认的废材。 入宗前夜，醉后被竟被一位绝色女子一夜荒唐。 反抗?不存在的，天亮落荒而逃。 对方竟是青云宗寒月峰峰主苏清寒，化神巅峰冰山美人。 好消息：她百年寒毒一夜清除，瓶颈松动。 坏消息：林辰进的正是青云宗。 入门大典上：“那个杂役男弟子，我要了。” 全场死寂，寒月峰从不收男弟子，她破例了。寒月峰大殿中她逼问，他扑通跪下：“师尊，是您先动的手!我一个炼气二层，根本反抗不了……” 她气恼却无法反驳，最终林辰被留在了寒月峰。 苏清寒发现他体内竟然有隐藏的未知血脉，对她有致命吸引，她耗尽心力帮他觉醒。 觉醒之后苏清寒就后悔了，因为林辰的血脉专克她，“大胆，逆徒……”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee12c7a1177a0ca8a6141b490b2420a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=LkzuisJ%2ByegOqRkPaZgEWL%2BMMTE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oee12c7a1177a0ca8a6141b490b2420a3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=ZVVK%2FxL%2FCtZLVrwE2i1W%2FyEW2do%3D",
           "url": "https://fanqienovel.com/page/7662410067341233177"
         },
         {
           "title": "我真不想修仙啊！",
           "author": "吾欲证道",
-          "reads": "26.3万",
+          "reads": "24.7万",
           "intro": "[简介得来终觉浅，欲知好坏，请阅正文] “你刚问我什么？” “修仙很苦，你怕吗？” “上一句？” “你想修仙吗？” 许闲略一沉吟，“修仙可以，吃苦不行！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ae528b4094800cb6c4e2a4eb57a3a6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=W9asebWplV1H7B5uS7OrdZ%2FHuN8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3ae528b4094800cb6c4e2a4eb57a3a6c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=%2BsAO%2Fzu6Q7cdArJ6UWALv5SETcM%3D",
           "url": "https://fanqienovel.com/page/7506458079534271550"
         },
         {
@@ -338,95 +326,95 @@
           "author": "番茄蘸大酱",
           "reads": "21.9万",
           "intro": "【凡人流，无系统。】 放牛娃徐长寿，因救绿仙宗杂役弟子被带入修仙界，后觉醒血脉玉符，获得符道传承。从画符开始步入修仙界，登仙路，斩妖魔，得长生，问苍穹，开创符之大道，成就符祖果位。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o916182858fc527bc08857aea787a6472~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=lvIS3QePfe0Ky9P2xmG3IJ4XAgc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o916182858fc527bc08857aea787a6472~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=71huCueWan9K9ln6zdc32bWyyPw%3D",
           "url": "https://fanqienovel.com/page/7364671902251502616"
+        },
+        {
+          "title": "我，许仙，誓要成仙！",
+          "author": "旧衣柜里深呼吸",
+          "reads": "21.2万",
+          "intro": "【修仙】【聊斋】 一梦千年，醒来已是钱塘县的一名小小药徒。 本以为拿的是断桥借伞、白蛇报恩的软饭剧本。 睁眼才发现，这人间早已烂透。 高门绣榻，画皮恶鬼点朱唇； 郭北郊外，兰若枯骨叠作冢； 枉死城中，黑山老妖坐阎罗； 朝堂之上，普渡老僧诵梵音； 金山寺内，泥胎泣血闭山门…… 人命薄如纸，凡胎皆血食。 看着手中快翻烂的医书，许仙悟了—— 学医，救不了这吃人的世道！ 医得了疑难杂症，医不了人心鬼蜮。 救得了百姓黎民，救不了妖乱人间！ 这一世，他不求神佛垂怜，更无需娘子庇护！ 左手悬壶，洗净人间疮痍； 右手提剑，斩尽天下妖魔！ “妖孽，我一眼就看出你不是人！” “大威天龙……咳，串词了。” 不过无妨—— 剑出鞘，三界无仙我来做，人间无路我自开！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00f023d5ed3613288429de1b0b590ec8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860617&x-signature=cYUdnTlBAovvSgMcSLgMNT3KxJY%3D",
+          "url": "https://fanqienovel.com/page/7678270580621052953"
         },
         {
           "title": "洪荒：三清小弟，开局给鸿钧搅局",
           "author": "日角偃月",
-          "reads": "21.7万",
+          "reads": "20.9万",
           "intro": "穿越洪荒，成了本不存在的第四清，玄清天尊道玄。 三清相继化形，唯独道玄却迟迟未能化形。 老子：此子先天不足，恐怕是化形无望了。 元始：能否化形皆是他的机缘，咱们也是爱莫能助。 通天：既是咱们兄弟，岂能袖手旁观？ 直到紫霄宫一讲，道玄仍然未能化形，这可急坏了通天。 通天提议，三清分出本源，一同助道玄化形。 元始却说，为了一个废物自损根基，那是自毁前程。 就连老子也点了点头，同样觉得道玄没有将来。 可通天却不管不顾地分出本源，打入道玄的玄清气团之中。 这也让道玄终于可以提醒通天，紫霄宫讲道就是个坑。 通天：小弟，你说鸿钧要算计咱们盘古正宗？ 道玄：三哥，你按小弟说的去干，准没错。 通天：行吧，三哥信你。 看着三清离开的背影，道玄在心中暗暗下定决心。 老大老二，这是你们自找的，到时候就别怪我坑你们了……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9563c412a2c509e5875e243c330ec1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774289&x-signature=32IbW712%2FzQG51DKsyRqso6fJbE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o9563c412a2c509e5875e243c330ec1bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=3okg3FezHG%2B9LMCScAb0NoKWb5Y%3D",
           "url": "https://fanqienovel.com/page/7639056453654809625"
         },
         {
           "title": "这龙傲天你要当不明白，让我来",
           "author": "几重云岫",
-          "reads": "19.7万",
+          "reads": "20万",
           "intro": "【伪龙傲天的卷王修仙界营销咖日常实录】 叶昭死后才知，他同胞兄长乃是此方世界的龙傲天，出生之时天生异象，根骨不凡，以及背负灭族之恨的龙傲天，叶昭，就是被灭掉的那个族里的其中一个人。 很好，全家都成了龙傲天奋发路上的垫脚石。 叶昭看着从前只知道傻乐呵的兄长，跌跌撞撞的走上复仇之路，报仇雪恨，飞升之时又因心魔难灭被一道雷劈死了。 再次睁开眼，叶昭回到了他们兄弟出生的时候，他比兄长晚了一刻钟，一刻钟而已，人生便截然相反，叶昭看着叶峥，一脚将人踹过去，这龙傲天你要当不明白，那就让我来。 叶峥曾觉得自己该有波澜壮阔的一生，然而每次这个念头刚出，他就会被自己手黑心黑的兄长狠狠教训一顿，让他老老实实去当纨绔，不然，揍死他。 叶峥老实了，谁不知道，叶家大公子叶昭，出生之时天降异象，得天道所钟爱，天赋卓绝，无人能及。 至于叶家二公子，貌似是个被兄长光辉死死压住的“平庸之人”。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obce34d109af6db93ae3884c3272a2ebb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=Xv0oory16SPQMV9lzY9ChwHZqng%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2obce34d109af6db93ae3884c3272a2ebb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=MywfsLyL3h%2Fl4XH4nslkYNxm%2FOc%3D",
           "url": "https://fanqienovel.com/page/7694179523662728217"
         },
         {
           "title": "洪荒：开局带着白莲绿茶拜师三清",
           "author": "的啦鸽子",
-          "reads": "19.4万",
+          "reads": "19.6万",
           "intro": "现代青年穿越洪荒，变成了三光神水，身边还有净世白莲与悟道茶树伴生。 他辛辛苦苦，日夜灌溉，本想着养出两个打手，结果化形之后，出来的却是两个妹妹。 于是他带着两个妹妹，一人卖惨，一人拱火，自己负责讲道理。 从此，道德天尊多了个一肚子坏水的大弟子。 元始天尊多了朵比广成子还爱哭的白莲花。 灵宝天尊多了棵贪财惹事的绿茶树………",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od58816d7ca42a6ae231b25f12c260ec5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=fyob%2FCdRqh%2Fk%2BPUAU5p9lg1ahXg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od58816d7ca42a6ae231b25f12c260ec5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=DVOBI10iqR0cegYlja3YeqAm0jo%3D",
           "url": "https://fanqienovel.com/page/7686053177874975768"
         },
         {
           "title": "人在合欢宗，开局成为圣女道侣！",
           "author": "安月雅",
-          "reads": "19.4万",
+          "reads": "18.9万",
           "intro": "【无系统｜多女主修罗场｜纯阳圣体｜海王逆袭｜后期硬核仙侠】 开局十灵根废材，却做了圣女道侣鼎炉！ 前世海王穿越修仙界，陆尘觉醒逆天纯阳圣体，交流修炼心得即可突破！ 圣女为天命云傲天弃他而去？ 没关系，我纯阳圣体自能招蜂引蝶！ 昔日圣女悔断肝肠，万千绝色仙子苦苦倒追。 各路天命之子视他为死敌，处处布下杀局！ 修罗爱恨只是过客，闯秘境、争机缘、鏖战群雄，真正的硬核修仙之路方才启程。 陆尘：诸位仙子莫急，我的修仙大业，才刚刚开始！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o016b824a306fb479f0492e26b877af10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=1VktAFBWBDMQhZRL3NG4VLi67X8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o016b824a306fb479f0492e26b877af10~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=njBOwjT9BfkSIIUHAwtr60dYNeA%3D",
           "url": "https://fanqienovel.com/page/7560509095371885593"
         },
         {
           "title": "长生：仙庭关系户下界摸鱼",
           "author": "混沌核心",
-          "reads": "19.2万",
+          "reads": "18.9万",
           "intro": "【长生流+无系统+非爽文+慢节奏+无女主+伪群像，不喜慎入】 煌煌天威如镜，照尽仙凡因果。 渺渺众生似砂，碾作山河劫灰。 一面玄镜悬于九霄，映照三界众生相—— 有人见镜中玉宇琼楼，痴求长生逍遥； 有人窥镜外血海尸山，誓要逆天改命； 而镜外更有镜，命里复藏命。 荆雨坐拥【长生久视】命格，寿元无尽，且看他以玄镜观世间天骄命途，修命数证尊。 【本书境界体系：练气，筑基，金丹，元婴，化神，洞天，大乘，天仙，真仙，金仙，道君，道尊】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe2a6cf90884f3aba9adc0798e7d22f89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=LKDkuU5t8xPzuFqnf5XCDG6zF%2FE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe2a6cf90884f3aba9adc0798e7d22f89~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=pN1wXuG32uv9heFZxGnrkseVUFA%3D",
           "url": "https://fanqienovel.com/page/7377931562463005720"
         },
         {
           "title": "炼气家族，我有一个造化空间",
           "author": "金火旺甲木",
-          "reads": "18.7万",
+          "reads": "18.5万",
           "intro": "【传统修仙+慢热升级+家族团结+杀伐果断+双亲健在。空间+凡人+稳健+老六+不废柴】 【境界：炼气、筑基、结丹、元婴、化神……】 李青元，身患先天心脏病，英年早逝的他胎穿修仙界，出生在一个炼气家族。 得知这是修仙世界后，修仙长生成了李青元最大的追求。 穿越后的他拥有一个体内空间，得大造化。 灵石、灵植、符纸、丹药、法器……筑基丹……一切资源，全部翻倍。 从此李青元在修仙路上拥有双倍资源。 此外，造化空间还有学习功能——画符、炼丹、阵法、傀儡、炼器……掌握修仙百艺的李青元在修仙界过得风生水起。 … 中国人对修仙的执念，已经攀升到了一个无法衡量的高度！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cacf1d4121a7b695787d4e5c0908532~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=xMsBC%2FB0KqBJyCvhg%2FKMidL0ecE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6cacf1d4121a7b695787d4e5c0908532~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=12Nz7lJVSfRhavwPcN8HDYygEkE%3D",
           "url": "https://fanqienovel.com/page/7437721356977851416"
         },
         {
           "title": "洪荒：穿越蚩尤，掘盘古骸骨",
           "author": "临江的小凤霞",
-          "reads": "18.1万",
+          "reads": "18.4万",
           "intro": "穿越洪荒，成为盘古血池中的蚩尤血茧。 巫妖量劫注定惨烈，巫族注定覆灭，诸天大能皆为棋子。 无金手指？那就深入不周山，掘盘古骸骨重塑自身！ 鸿钧合道，当真为守护洪荒？ 循环往复的量劫，真是天地自然轮回？ 巫族天生无元神，那就自创武道法相推演大道！ 血脉遭天道压制，那就再造至尊盘古血打破枷锁！ 众生皆落于天道棋局之内， 蚩尤自死局之中而起，步步推演，层层勘破迷雾， 保全巫族，探寻盘古开天的真相，逆转无量量劫！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8355f6808264fb810c7db2d178d209cd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=S1JPWNPZrH8hgopgjcIWOtmSgM8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8355f6808264fb810c7db2d178d209cd~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=cL1APyMS7v8I2SFbFKFWIXhQARs%3D",
           "url": "https://fanqienovel.com/page/7687253985945734168"
         },
         {
           "title": "西游：地府遇大圣，我转世成太子",
           "author": "柳山南",
-          "reads": "17.7万",
+          "reads": "17.4万",
           "intro": "【纯西游】【无洪荒】【无系统】【走取经路线】 李乾救人死后，却被地府冤判畜生道，恰逢孙悟空大闹地府。 李乾借乱入轮回，转世成了大唐太子李承乾。 本该取经的江流儿早已成家，西游剧情彻底跑偏。 观音现身点破他金蝉子身份，钦命西行求经。 李世民拍案不许：大唐储君，岂能行佛门之事！ 李承乾：取经？取经好啊！我取的就是真经！ 佛法能东渡，王化为什么不能西进？ 猴哥负责斩妖除魔，大唐负责收复各国。 若干年后 如来佛：取经人到哪里了？ 什么叫过去了？ 什么叫真经已经在大唐了？？？",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o71b09a8f38233604197f4282f5639751~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=GWUafR4owTtaNayzFyZEFPkP6v4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o71b09a8f38233604197f4282f5639751~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=oGh%2B39Y37fzQFoF%2BBzp3LMzMLiE%3D",
           "url": "https://fanqienovel.com/page/7697407407403584537"
-        },
-        {
-          "title": "西游：圣僧的自我修养",
-          "author": "夏木山人",
-          "reads": "17.6万",
-          "intro": "【类型】：西游/历史玄奘/重走西游/佛修/非洪荒/仅有大劫设定/无阴谋流。 观音菩萨最近很头疼。 　　大劫将起，佛祖要他寻取经人来西天取经，本来一切已经安排好 　　可这取经人，好像有点不对劲？ 　　观音：“这袈裟穿了不堕地狱。” 　　玄奘：“若穿件衣服就能如此，那世间修行岂不成了笑话？” 　　观音：“大乘佛法在西天，能消灾解难，度尽世人，等人来取。” 　　玄奘：“既然有如此妙法，为何不自己送来？这是慈悲还是傲慢？” 　　观音：“……” 　　当圆寂后的历史真玄奘，魂穿进《西游记》的世界—— 　　看着脑海中那个窝囊、怯懦、是非不分、动辄落泪的取经人，他笑了。 　　让他卑躬屈膝？让他靠徒弟施舍保护？让他把慈悲挂在嘴边却视而不见众生疾苦？让他就这样成佛？ 　　抱歉，这经，我不取；这佛，我不做；这西行路，我按我的走。 　　这一世，不是凡人求佛，而是圣僧以此身证道，去灵山问问如来，什么才是真正的“佛”。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o302a8e358beb54fdbc23d09b9d9a9517~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=YdoM%2FXO3ZDkuH9czvbASmQWnKk4%3D",
-          "url": "https://fanqienovel.com/page/7597386306053753918"
         },
         {
           "title": "凡人修仙，捡个仙子做老婆",
           "author": "落笔乾坤",
-          "reads": "16.9万",
+          "reads": "17万",
           "intro": "无系统+稳健修仙+腹黑+杀伐流+多女主+热血 “爷爷给你改命了。” 爷爷临终前的呓语，困了周元三年。 三年后，周元在后山捡到了身中欲毒的绝美仙子。 自此，周元以凡人之躯缔结仙缘，以平凡之资叩问仙门。 没天赋？没资源？没背景？ 我能凝炼命血，推演大道。 一滴命血可照破山河万朵，一滴命血可夺九天造化，一滴命血可窥长生大道，一滴命血可压黄金万族！ 机缘因果天注定？ 我以命血换天缘！ 吾辈凡修，亦可问天。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of04531f1a86e62198f2b3ab7db35a5f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=S%2FkcHM3s7GWes8t50gRHNoq64%2Bo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of04531f1a86e62198f2b3ab7db35a5f1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=tij159XUL%2FQh68mBKzb6fyQm7Xw%3D",
           "url": "https://fanqienovel.com/page/7589077128222624793"
         },
         {
           "title": "仙凡分界",
           "author": "流浪的加菲猫",
-          "reads": "16.7万",
+          "reads": "16.8万",
           "intro": "陆同风独守破庙六年，不知道自己在修仙。 直到他十六岁时，云天宗仙女云扶摇从天而降，他这才知道六年前去世的邋遢师父，竟是人间修真大派云天宗的太上长老，人间第一强者。 六年前邋遢师父咽气时，留给陆同风四样遗产，一条永远不会死的大黑狗、一把锈铁剑、一只破葫芦，还有一篇耐寒扛饿的奇怪心法。 于是陆同风骑上黑狗、扛起锈剑，晃晃悠悠闯进了修真界。 他本以为自己是个凡人，没想到自己竟是高人……还是云天宗最年轻的小师叔！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1b18b2483f96ba8ebe6813abbb79d86~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774293&x-signature=A%2BhDtv3LvavVN3hl1F5nqbvunTc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od1b18b2483f96ba8ebe6813abbb79d86~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860621&x-signature=WuoHfPYO4tyRlA0z4eUop1en9u0%3D",
           "url": "https://fanqienovel.com/page/7450181849587911704"
         }
       ]

@@ -1,225 +1,225 @@
 {
   "type": "都市脑洞",
-  "date": "2026-12-25",
-  "prev_date": "2026-12-24",
+  "date": "2026-12-26",
+  "prev_date": "2026-12-25",
   "category": {
     "name": "都市脑洞",
     "trend": {
       "new_count": 1,
       "dropped_count": 1,
       "new_books": [
-        "往返民国：我用山寨货换巡洋舰"
+        "童星退圈读名校，归来全网舔疯了"
       ],
       "dropped_books": [
         {
-          "title": "人性预知，我选择性做好人",
-          "intro": "【渣人鉴定+预测人性+不圣母…】 正义也许会迟到，但绝不会缺席！ 这是郑义最讨厌的一句话，他总爱遇到各种麻烦事。 　　送个外卖能遇到摔倒的老人。 　　河边散个步能见到落水少妇。 　　还有五百块和76个"
+          "title": "往返民国：我用山寨货换巡洋舰",
+          "intro": "谁能想到，批发市场几块钱的小东西，在1927上海能卖出天价？ 林川靠着爷爷遗留的时空老钟，自由穿梭现代与民国！ 华强北牌腕表哄得领事千金芳心暗许，化妆品让租界贵妇抢破头，莫桑钻换巡洋舰！ 上至军阀将领"
         }
       ],
       "top_risers": [
         {
           "title": "顶级大医：从羊水栓塞到国医圣手",
-          "change": "+3"
-        },
-        {
-          "title": "弹幕说，我未婚妻要嫁给她助理！",
-          "change": "+3"
-        },
-        {
-          "title": "实习教出金牌班，家长要换班主任",
           "change": "+2"
+        },
+        {
+          "title": "我的植物人老婆醒后，咋成病娇了",
+          "change": "+1"
+        },
+        {
+          "title": "恋综摆烂，却被京圈大小姐赖上了",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "都重生了谁还复读？去当兵吧",
-          "change": "-3"
-        },
-        {
-          "title": "从小学三年级开始的完美人生",
-          "change": "-2"
-        },
-        {
           "title": "都市风水奇人",
+          "change": "-6"
+        },
+        {
+          "title": "荒岛求生？我是来享乐的！",
           "change": "-2"
+        },
+        {
+          "title": "美警：开局逮到局长千金酒驾超速",
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "顶级大医：从羊水栓塞到国医圣手",
-          "growth": "+3.5万"
+          "growth": "+3.1万"
         },
         {
-          "title": "弹幕说，我未婚妻要嫁给她助理！",
-          "growth": "+2000"
+          "title": "改运奇书",
+          "growth": "-3000"
         },
         {
-          "title": "美警：开局逮到局长千金酒驾超速",
+          "title": "恋综摆烂，却被京圈大小姐赖上了",
           "growth": "-3000"
         }
       ],
-      "summary": "新增1本上榜；1本掉出（《人性预知，我选择性做好人》）；《顶级大医：从羊水栓塞到国医圣手》排名上升+3位；《顶级大医：从羊水栓塞到国医圣手》阅读量+3.5万。"
+      "summary": "新增1本上榜；1本掉出（《往返民国：我用山寨货换巡洋舰》）；《顶级大医：从羊水栓塞到国医圣手》排名上升+2位；《顶级大医：从羊水栓塞到国医圣手》阅读量+3.1万。"
     },
     "books": [
       {
         "title": "系统想害我，我选择上交国家",
         "author": "超级吹宝泡泡糖",
-        "reads": "111.6万",
+        "reads": "110万",
         "intro": "【已签实体出版】 【非常规上交文，聚焦主角人物成长与国家双向奔赴】 好消息！有系统！ 坏消息！系统貌似出bug了总想弄死我！ 面对致力于将宿主抹杀的系统，李策做出了‘违背祖宗’的决定。 将系统上交国家！ ps：作者只在点子写过，大精品，不太会快节奏，也不会起名写简介，都是慢热起步，几百订涨上去的，还请读者多多包涵",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=cwB2CQwpn65m64LlIcrBV1PUUFc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=p8UmubmvV8VGQ4A%2Bgk5fyFscXo8%3D",
         "url": "https://fanqienovel.com/page/7650499837250522137"
       },
       {
         "title": "中奖一个亿，我回县城享受人生！",
         "author": "会飞的猪zz",
-        "reads": "58.6万",
+        "reads": "55.6万",
         "intro": "陈言原本是一个在大城市工作的996牛马。 可一张一个亿的彩票改变了他的人生。 他本打算辞掉工作回老家县城躺平。 可躺着躺着他突然发现： 妈的！怎么生意越做越大了？ 唉！ 身边的女人也是越来越不省心，一天天的就知道撕逼宫斗…",
-        "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o67120c595c69978a58900f4433eb11d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=53stukElWhZI%2BEujXB%2BNw78y6H0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ba08973558afde20a9c2d98268bc7e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=LarusjJzmlmxhv3Sun%2FMsX%2Bomw4%3D",
         "url": "https://fanqienovel.com/page/7697291286692252697"
       },
       {
         "title": "改运奇书",
         "author": "写小说的斯巴达",
-        "reads": "44.3万",
+        "reads": "44万",
         "intro": "这不过是一本普通的网络小说，没有书友说得那么神！ 你之所以能点击阅读，无非是你已经开始走运了。 当你从第一个章节开始，认真阅读，你的命运齿轮，或许已然开始转动。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od77270396e84be50085def55e53ad9b0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=IPaOa2siaEdK3BnsbKLlD0rfVfE%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od77270396e84be50085def55e53ad9b0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=THOpjZEZNU6Gzg%2B43uKwLhlM%2BaI%3D",
         "url": "https://fanqienovel.com/page/7573616392256097305"
       },
       {
         "title": "我的防御好像没有上限",
         "author": "传说中的葡萄",
-        "reads": "42.8万",
+        "reads": "42.1万",
         "intro": "【搞笑轻松流】【微惊悚】 段凛觉得自己大概是个穿越者，为什么是大概？ 他有三个证据。 第一，他一出生就有意识。 第二，他能看见一些别人看不见的脏东西。 第三，他出生时，有词条....《吹弹可破》。 他的每一次心跳，都会让身体变得结实那么一点。 这个“一点”，确实很少。 但好消息是，他的心脏从不偷懒。 1岁：《不太好捏》，2岁：《略有嚼劲》，3岁：《有点硌牙》，4岁《无从下口》... 7岁这年，他成了《会走路的小石墩》。 什么？你问我有没有官方机构？有的，兄弟，有的。 “喂，特污处吗？我报案。” “对，还是我。” “是的，我们校长这次又被吃掉了。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob0a8a06d79f4cdafc1429ab81bf0b886~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=ROQU71gLsXpNGjT8jHijL28YYDU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob0a8a06d79f4cdafc1429ab81bf0b886~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=1EKy0NRkHjwc8FjIx%2BbTuIR%2FvCM%3D",
         "url": "https://fanqienovel.com/page/7675435935353293848"
-      },
-      {
-        "title": "荒岛求生？我是来享乐的！",
-        "author": "光名",
-        "reads": "41.8万",
-        "intro": "【超多女＋求生＋爽文＋暴力＋慢热】 这里是荒岛，这里没有文明，这里唯一的生存法则就是活下去。 一艘豪华游轮被海啸乱入一座怪异的岛屿。 金钱在这个荒岛是一团废纸。 无论你以前多么高高在上，总裁、明星、贵族千金、在这里你只有一个目的活下去。 李大雕，意外觉醒每日选择系统，开局得到储存空间提前准备大量食物。 高冷总裁，绝美校花，为了一口吃的乞求怜悯。 无数的人为了一口吃的，互相背刺。 而李大雕却以高做钓鱼台，开始了自己的争霸之路！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bd8b02e6553fbbf45edec38687dbbbb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=s1q2H1af2J4vf4b17u7%2FaZ9gz%2B8%3D",
-        "url": "https://fanqienovel.com/page/7699777075455986713"
       },
       {
         "title": "我的植物人老婆醒后，咋成病娇了",
         "author": "三桂今天只想摆烂",
-        "reads": "41.6万",
+        "reads": "41.2万",
         "intro": "【穿书反派＋病娇女主＋偷听心声＋修罗场】 穿成植物人女总裁的协议赘婿，为了避免老婆醒来后被秋后算账，楚言在病床前深情伺候了五个月。 表面不离不弃：“老婆，我会守着你一辈子。” 心里度日如年：‘祖宗快醒吧！签完离婚协议我好去南方潇洒！’ 可他不知道，只要肌肤接触，老婆裴语棠就能听见他的全部心声！ 五个月里，楚言一边在心里盘算跑路，一边替她揪出内鬼、撑起家族，还不小心招惹了豪门千金与顶流女星。 直到外面排队抢人的女神找上门，病床上的裴语棠终于睁开了眼。 楚言欣喜若狂地掏出离婚协议。 向来清冷偏执的女总裁却当场撕碎协议，反手锁死房门： “招惹了我五个月还想跑？晚了。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=mEpWNRRHW1kP3FqjH3RmBoNVBLY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=K8oJq69Do%2FQ22IP2II93vEwXdjQ%3D",
         "url": "https://fanqienovel.com/page/7701746603899505689"
       },
       {
         "title": "恋综摆烂，却被京圈大小姐赖上了",
         "author": "辉皇皇",
-        "reads": "41.4万",
+        "reads": "41.1万",
         "intro": "【娱乐圈+选择性摆烂+单女主+纯爱小甜文】 陈逸穿越成小糊咖一年，刷系统攒够老本，果断离开公司。 活着就是为了爽。他要去开启地球online的大地图了！ 因为不想付违约金，第一站就是去恋综《炼爱之岛》，顺便旅游。 没成想，系统居然转变成“躺平系统”。那正好，锦上添花。 于是，观众就看到—— 别人精心研究匹配策略。他嫌天热，直接把票投给了最不可能选他的女嘉宾，却匹配到了最清纯漂亮的大小姐。 别人在烈日下比铁人十项赛，内卷拿第一名。他直接弃权去钓鱼。 被问起原因，他答得理所当然：因为去流放区，比卷比赛更轻松啊。 更让大家没想到的是： 大小姐居然又放弃出岛约会，跟着他去了流放区。 偏偏他俩把流放区过成了度假区！ 一次又一次，观众逐渐发现—— 【他不是摆烂，而是选择性摆烂！】 【这小子精得很，从不吃亏】 【师父，我真想追这种，求你出书吧！】 …… 直到有一天，大家忽然发现，这家伙居然开始认真了。 正要追问原因，就见那位大小姐忽出现在镜头里： “陈逸陈逸，医生说我湿气太重了，需要亲热解毒，要你配合一下。” 陈逸连忙挡住镜头。 【受不了了！你要不还是摆烂吧！】",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=VtNA9F%2FP6kfiNtIU1u0HjA6EjCw%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=WhNiWFGubbEr5S04qmNRW90W8bc%3D",
         "url": "https://fanqienovel.com/page/7693938460234632216"
+      },
+      {
+        "title": "荒岛求生？我是来享乐的！",
+        "author": "光名",
+        "reads": "39.8万",
+        "intro": "【超多女＋求生＋爽文＋暴力＋慢热】 这里是荒岛，这里没有文明，这里唯一的生存法则就是活下去。 一艘豪华游轮被海啸乱入一座怪异的岛屿。 金钱在这个荒岛是一团废纸。 无论你以前多么高高在上，总裁、明星、贵族千金、在这里你只有一个目的活下去。 李大雕，意外觉醒每日选择系统，开局得到储存空间提前准备大量食物。 高冷总裁，绝美校花，为了一口吃的乞求怜悯。 无数的人为了一口吃的，互相背刺。 而李大雕却以高做钓鱼台，开始了自己的争霸之路！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bd8b02e6553fbbf45edec38687dbbbb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=zZOTcLXhCrt0ewz3O5hG4Zk59mU%3D",
+        "url": "https://fanqienovel.com/page/7699777075455986713"
+      },
+      {
+        "title": "顶级大医：从羊水栓塞到国医圣手",
+        "author": "咸包谷",
+        "reads": "37.6万",
+        "intro": "《大医林枫》 + 《外科之神》 + 《国医圣手》 + 《不忘初心》 + 《权贵人脉》 　　林枫本是外科天才，却被恶意调剂到妇产科，虽是副主任医师，可因为被打压，再加上是个男的，使得门诊门可罗雀，手术逐渐无人问津，只能苦逼的常年值夜班。 　　直到他怀着一颗赤诚之心觉醒【因果清算系统】，中西医大成并开启【真实之眼】，便一飞冲天，一发不可收拾了…… 　　深夜值班， 　　大佬的夫人突发“产科死神”羊水栓塞，全院专家下达死亡通知……林枫手持太乙神针，中西合璧逆天改命！大佬狂喜，大手一挥：捐款成立基金，给予参与的医护，每人奖三百万！ 　　全院震怖！ 　　从此，从胎儿镜世界第一，到肝胆外科世界第一，再到心外科世界第一，再到大外科第一……林枫不忘初心，手握各大顶刊，创造了一个个奇迹，一步一步的成为了国之大医！！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc893afdf8ee19ec1acdc9841296d59fa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=jKgSxs2tK0AGEqNdSG99%2Bn%2F1ENY%3D",
+        "url": "https://fanqienovel.com/page/7624202089656241177"
       },
       {
         "title": "美警：开局逮到局长千金酒驾超速",
         "author": "森秋海阳",
-        "reads": "35.5万",
+        "reads": "34.5万",
         "intro": "【美利坚】【警探】【多女主】【雷霆语言系统】【美利坚的名义】 林恩重生美利坚警员，二十万美刀的助学贷款压的他喘不过气。 本以为当上警长，生活可以好过一点，警长位置却因为他是亚裔而被夺走。 直到这一天，他逮到局长千金酒驾超速，从而觉醒人生路线抉择系统，在与女人们的交往中，做出不同的抉择，获得对应的奖励。 【力量+1】 【存款+一万美刀】 【枪法精通·大师级】 “亲爱的凯瑟琳，你也不想酒驾超速的事情，在网上曝光从而影响你母亲竞选议员吧？” …… 多年以后。 “请大总统阁下发表宣言！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a0256e52f0d9e2c9c9dd17c737ec5f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=Bw0XCIonMcbu3FiSQiHVnSG2cvc%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a0256e52f0d9e2c9c9dd17c737ec5f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=yQqjfUe8oF4axVrUwVHLXEvZoy4%3D",
         "url": "https://fanqienovel.com/page/7663827077837098008"
       },
       {
         "title": "高考出分前一晚，兑换北大录取书",
         "author": "西瓜要涨价",
-        "reads": "35.3万",
+        "reads": "34.2万",
         "intro": "高考出分前夜，季白刷到一条帖子： 【给你十块钱，你怎么花？】 1、回到十年前（6元） 2、北京一套房（2元） 3、模特身材（1元） 4、跟喜欢的人在一起（5元） 5、北大录取通知书（8元） 这种意淫帖季白见多了，随手评论了一句“我选5+2，刚好十块”。 【叮！系统绑定完成！消费成功！】 季白傻了！ 不是，系统你来真的？ 让他一学渣上北大，不是分分钟露馅？ 直到他看见第二天的选择题： 【给你十块钱，你怎么花？】 1、过目不忘（5元） 2、高数精通（3元） 3、大物精通（3元） …… 季白放心了，原来系统每天都有一次十元选择！ 第三天： 1、军训时校花学姐为你送水（5元） 2、军训时班花为你擦汗（3元） 3、南娘室友给你洗袜子（1元） …… 第N天： 1、可控核聚变小型应用原理… 2、第十代空天战机完整方案… 3、天基防空反导护国大阵蓝图… …… 季白盯着面板，陷入沉思。 于是，大一报到当天…… 某神秘部门拉响红色警报—— “全国进入一级战备状态！！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1df7e5c677acbd358e12cb5b0a6c99c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=PCMdJOckkmBcP5%2FUoDO1bxvYTRk%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1df7e5c677acbd358e12cb5b0a6c99c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=bo4Zq8ddPas4Y66EPFApJPzQ1Qs%3D",
         "url": "https://fanqienovel.com/page/7650159645603941438"
       },
       {
-        "title": "顶级大医：从羊水栓塞到国医圣手",
-        "author": "咸包谷",
-        "reads": "34.5万",
-        "intro": "《大医林枫》 + 《外科之神》 + 《国医圣手》 + 《不忘初心》 + 《权贵人脉》 　　林枫本是外科天才，却被恶意调剂到妇产科，虽是副主任医师，可因为被打压，再加上是个男的，使得门诊门可罗雀，手术逐渐无人问津，只能苦逼的常年值夜班。 　　直到他怀着一颗赤诚之心觉醒【因果清算系统】，中西医大成并开启【真实之眼】，便一飞冲天，一发不可收拾了…… 　　深夜值班， 　　大佬的夫人突发“产科死神”羊水栓塞，全院专家下达死亡通知……林枫手持太乙神针，中西合璧逆天改命！大佬狂喜，大手一挥：捐款成立基金，给予参与的医护，每人奖三百万！ 　　全院震怖！ 　　从此，从胎儿镜世界第一，到肝胆外科世界第一，再到心外科世界第一，再到大外科第一……林枫不忘初心，手握各大顶刊，创造了一个个奇迹，一步一步的成为了国之大医！！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc893afdf8ee19ec1acdc9841296d59fa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=L8kqlga%2FypbjgBPJGMHn%2BX9W4Y0%3D",
-        "url": "https://fanqienovel.com/page/7624202089656241177"
+        "title": "童星退圈读名校，归来全网舔疯了",
+        "author": "幽幽子",
+        "reads": "34万",
+        "intro": "【文娱+选秀+世界第一神颜+过气童星+吃瓜乐子人】 别人家的文娱系统，都是催着宿主唱歌拍戏、制霸娱乐圈。 沈星河的系统倒好，刚把他捧成火遍全国的国民童星，转头就逼他退圈去读书！ 考不上国内第一学府？解绑！ 拿不到毕业证？解绑！ 没办法，正处于事业巅峰期的沈星河只能含泪告别聚光灯，一头扎进题海里日夜苦读。 几年后，当他终于捧着最高学府的毕业证走出校门时，外面的娱乐圈早就变了天。 曾经的最火童星，无人问津。 全网都在叹息他“伤仲永”，沦为了彻头彻尾的过气童星。 直到脑海里久违的系统提示音再次响起，迟到多年的神秘大礼包正式到账…… 迎着全网惋惜或看戏的目光，沈星河重新踏入名利场。 “我不过是去读了几年书，怎么现在的内娱，阿猫阿狗都能叫顶流了？”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o322d52c85e68d5db31de191a1cf225ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=D4L01eTxLkpCZz2Qz1lUSnRMprU%3D",
+        "url": "https://fanqienovel.com/page/7716248844761041944"
       },
       {
         "title": "我在苦主世界每天殴打黄毛",
         "author": "生吞萝卜",
-        "reads": "34.2万",
+        "reads": "33.6万",
         "intro": "【本质黄毛】【多女主】【路人苦主】【微超自然现象】【战斗爽】 街边无所事事的混混？ 住在隔壁的阴暗肥宅？ 莫名掌握催眠力量的教练？ 季阳：“一切邪恶终将绳之以法！该死的黄毛，吃我的狮子之牙吧！” “哦，你说我怎么也是黄毛？” “那能一样嘛，我是好黄毛，他们明显是坏黄毛啊！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d6f538c3c23249444abd179c8d59f48~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=hA6slDL14xxNNNtoQn24TnV7Rwg%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d6f538c3c23249444abd179c8d59f48~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=hvXdyWbKsOIVxoL%2Ff7T5xx1XvRw%3D",
         "url": "https://fanqienovel.com/page/7701332290885930008"
       },
       {
         "title": "从小学三年级开始的完美人生",
         "author": "记得少吃薄荷糖",
-        "reads": "33.8万",
+        "reads": "33万",
         "intro": "作为理科生的方洛重生到小学三年级，在别人还在烦恼背诵加减乘除时，已经可以口解一次方程而被同学膜拜。 《静思夜》背诵？秒了！加减乘除？秒了！英语短文？哎哟我去更加秒了！ “他居然解出来了我五年级表哥都不会的方程！” “天，天才！” 时光荏苒回首过往，青梅竹马无忧无虑的学生时代，这是一段谁都渴望拥有的完美人生。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1259f66bea57e906d5e5d1b1a44a775b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=73olLNe0NnJQQl0moyOj1gsVVq8%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1259f66bea57e906d5e5d1b1a44a775b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=qlUhOIlyiztLF9r662Id0wDVTHU%3D",
         "url": "https://fanqienovel.com/page/7680442123375610904"
       },
       {
         "title": "弹幕说，我未婚妻要嫁给她助理！",
         "author": "妄语139",
-        "reads": "30.3万",
+        "reads": "29.8万",
         "intro": "【短剧世界】+【追夫火葬场】+【超多女主】+【弹幕提醒】 江城机场。 叶川和柳清漪神情相拥。 柳清漪倚偎在他怀里：“老公，我好爱你，等我出差回来我们就结婚！” 叶川亲吻她的眼角：“我也爱你，等你回来。” 可分别时，叶川眼前突然飘过弹幕。 【男主好可怜，柳清漪都要和陆辰回老家结婚了，他还被蒙在鼓里呢。】 【等一周后叶川和柳清漪结婚，她的初婚、初夜都没了...】 【真可怜。】 【柳清漪的孩子就是在明天的洞房花烛夜怀上的吧。】 【... ...】 叶川瞳孔剧颤！ 什么！我生活在一个短剧世界里。 而我，是这个故事的男主。 柳清漪这次出差，是去助理陆辰老家结婚！ 还把肚子搞大了！ 我给陆辰养了6年儿子！ 柳清漪追父火葬场。 最后，我居然原谅了柳清漪！？ 编剧脑子有病吧！ 去你M的！ ... ... 通过弹幕不断爆料，叶川才知道，他生活的世界是一个短剧神人世界。 无时无刻都有各种狗血事情正在上演。 而他，是这个世界唯一的变数。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of664edc29e077a53a4c62a448500172b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=u17gKmAdWflP3u2NKpTKK72mhKU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of664edc29e077a53a4c62a448500172b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=CKNmXKTwzOTOzJbh%2B%2BgbGPxHTwk%3D",
         "url": "https://fanqienovel.com/page/7691611973443669016"
-      },
-      {
-        "title": "都市风水奇人",
-        "author": "七月江南",
-        "reads": "30.2万",
-        "intro": "（涉及风水学，医学，心理学，道家佛家，干货满满） 下山投奔小姨，却发现小姨被人欺压得交不起房租。 曹阳冷笑：我一身玄门风水真传，能让小姨受这委屈？ 随手一算，带着小姨怒中偏财大奖；随脚一踢花盆，作恶多端的无良老板当场横死！ 零元白嫖极阴凶宅，改煞为旺狂赚千万；一语道破黑道大佬夺命死局，买命钱双手奉上！ 当曹阳在冰城开起第一家风水铺子时，整个冰城的权贵大佬、顶级名流，都开始在门外连夜排队。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21e619e681255499c3ecf549474294a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=TyYc8RF9Ekv8jo1x27PhjxAphcc%3D",
-        "url": "https://fanqienovel.com/page/7611409797094575129"
       },
       {
         "title": "实习教出金牌班，家长要换班主任",
         "author": "碧水红潮",
-        "reads": "29.2万",
+        "reads": "28.6万",
         "intro": "【脑洞+系统+不憋屈+buff+卡牌+词条+爽文】 陆谦毕业后，成为高二七班的实习班主任。 入职当天，觉醒【最强教师系统】，给学生上buff，提高学习效率和天赋。 其他学生一天学会，七班学生一小时学会。 其他学生学习疲惫，七班学生神采奕奕。 疑难题目顿悟理解，单词古诗轻松背诵。 …… 很快，七班中上游的成绩突飞猛进，一跃成为金牌班！ 但因成绩提升太过轻松，众家长不满足，又发现陆谦平平无奇，联合起来找到校方，强烈要求更换更好的老师！ 校长迫于压力，只好更换班主任，把陆谦调到其他班级。 面对诸多家长的言论和部分学生的自我感觉良好，陆谦默默收回全部的卡牌buff。 陆谦离开后。 学生状态瞬间下滑。 “好困啊，老师在讲什么……昨晚那打野真菜啊……” “这题好难，根本看不懂啊！” “这么多单词……以前我是怎么记住的？” 七班学生学习状态下滑，分数直线下降。 陆谦新带领的差班，成绩突飞猛进，再度成为最强金牌班！ 更是带出无数保送生！ 曾经的学生家长后悔莫及：“陆老师，求你了，能不能让我孩子去您的班，站着旁听也行！” 陆谦淡淡开口：“抱歉啊，屋里太小，站不下太多的人。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o559debb0cab90a7cc1b4c337ee14db67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=scOaf4O9YVngc9qYNW4YUrOCTkQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o559debb0cab90a7cc1b4c337ee14db67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=nRVfKfMROHSXoI2xV%2BKelNGbJ3I%3D",
         "url": "https://fanqienovel.com/page/7649016386907278361"
-      },
-      {
-        "title": "重生92：隔壁天仙成了小尾巴",
-        "author": "麻飞升仙",
-        "reads": "29万",
-        "intro": "高完读，不落俗套，50万字才起量。 【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主】【双向奔赴】 陈江重生回到了1992年红星轧钢厂的分房现场。 全厂挤破头去抢工厂边刚建好的“红星模范新村”，七岁的陈江却深知五年后大下岗的惨烈。 于是他撒泼打滚，硬逼着八级钳工的老爹，选了市歌舞剧院旁的旧单元房。 全厂都笑话老陈家犯浑，放着亮堂的新洋楼不要，去守又老又偏的破院子。 谁知搬进大院头一天，一个扎着两只小羊角辫、粉雕玉琢的五岁小姑娘，踩着芭蕾舞鞋，眼泪汪汪地敲响了陈家的门：“小哥哥，我练功压腿好疼，能不能给我一口大白兔……” 陈江看着眼前的小姑娘，心脏猛地一跳——这软萌的小团子，不正是未来颠倒众生的神仙姐姐安风？！ 下岗潮呼啸而至，厂区新楼沦为烂摊子；陈江家却守着黄金商圈和市重点，悄无声息包揽了第一桶金。 而那个全亚洲眼中的白月光，这辈子最骄傲的身份，却永远是陈江身后甩不掉的小尾巴。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o53d1ac5ca737193bf59e53524934db2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=HyqBP9%2BOxcVDvKHpE8nQYA0ff9A%3D",
-        "url": "https://fanqienovel.com/page/7685271683908783129"
       },
       {
         "title": "直播我和徐妙云，老朱全家破防了",
         "author": "馒头不香吧",
-        "reads": "28.5万",
+        "reads": "27.8万",
         "intro": "苏明醒来时，旁边正躺着一位古装少女，自称大明魏国公长女，徐妙云。 与此同时，天幕在大明洪武八年展开，现代的一切呈现在古人面前。 老朱得知了晚年悲惨，当即破防。 访客系统加载： 第一波：大明，洪武八年，徐妙云 第二波：大秦，赢阴曼+扶苏 第三波：大唐，小兕子+长乐 …… 古今思想对碰，历史遗憾修正。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f1045f948bb707e1c40da6f4b1cfe55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=c5oUkx5iL3zXHzZAPX3UptbFeBo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f1045f948bb707e1c40da6f4b1cfe55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=BgZsUNxIT%2BoZXEJO9YCqKOqe5gQ%3D",
         "url": "https://fanqienovel.com/page/7658515148906187800"
+      },
+      {
+        "title": "重生92：隔壁天仙成了小尾巴",
+        "author": "麻飞升仙",
+        "reads": "27.6万",
+        "intro": "高完读，不落俗套，50万字才起量。 【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主】【双向奔赴】 陈江重生回到了1992年红星轧钢厂的分房现场。 全厂挤破头去抢工厂边刚建好的“红星模范新村”，七岁的陈江却深知五年后大下岗的惨烈。 于是他撒泼打滚，硬逼着八级钳工的老爹，选了市歌舞剧院旁的旧单元房。 全厂都笑话老陈家犯浑，放着亮堂的新洋楼不要，去守又老又偏的破院子。 谁知搬进大院头一天，一个扎着两只小羊角辫、粉雕玉琢的五岁小姑娘，踩着芭蕾舞鞋，眼泪汪汪地敲响了陈家的门：“小哥哥，我练功压腿好疼，能不能给我一口大白兔……” 陈江看着眼前的小姑娘，心脏猛地一跳——这软萌的小团子，不正是未来颠倒众生的神仙姐姐安风？！ 下岗潮呼啸而至，厂区新楼沦为烂摊子；陈江家却守着黄金商圈和市重点，悄无声息包揽了第一桶金。 而那个全亚洲眼中的白月光，这辈子最骄傲的身份，却永远是陈江身后甩不掉的小尾巴。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o53d1ac5ca737193bf59e53524934db2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=CNu95ddHyV5qCxWxcRFeic9gijc%3D",
+        "url": "https://fanqienovel.com/page/7685271683908783129"
       },
       {
         "title": "都重生了谁还复读？去当兵吧",
         "author": "酸辣榔头",
-        "reads": "28.3万",
+        "reads": "27.2万",
         "intro": "【日常+传统+群像+成长+喜欢无脑爽的慎点】 “将军，您在写什么呢？” “灭佣兵，斩毒枭，创建猎人学校，您是在写军事题材小说吗？” “我在写回忆录，书名都想好了，叫《霸道将军初长成》或者《将军岂非池中物》。” “您开心就好......” “所以首长，过去您真坐教室最后一排吗？” “嗯。” “那您当初，为什么会选择来部队当兵？” “那年高考，没考好。” “没考上大学？” “不是，是没考上大专；差一点就去新东方学厨子，去蓝翔开挖机了。” “......” 若干年后，陆阳扛着将星荣归故里，功勋牌匾开道，乡亲父老瞠目结舌。 父母更是满脸错愕，惊掉下巴：“儿啊，让你参军戒小说，你咋还成元戎虎将了？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o76b2c9aa468096188bd6c522a07fb1ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=%2BHdJP4kgfGynve%2FBG0usjaLCC3Q%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o76b2c9aa468096188bd6c522a07fb1ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=lCJsNlfRpxxaAUd2FSiZjqEzGUs%3D",
         "url": "https://fanqienovel.com/page/7569412731514670104"
-      },
-      {
-        "title": "往返民国：我用山寨货换巡洋舰",
-        "author": "狸花猫起司猫",
-        "reads": "27.7万",
-        "intro": "谁能想到，批发市场几块钱的小东西，在1927上海能卖出天价？ 林川靠着爷爷遗留的时空老钟，自由穿梭现代与民国！ 华强北牌腕表哄得领事千金芳心暗许，化妆品让租界贵妇抢破头，莫桑钻换巡洋舰！ 上至军阀将领、外国领事，下至前朝遗老、沪上富商，全都排队求购他手里的“西洋奇货”。 一边在现代轻松变现古董银元，一边在乱世上海积攒人脉财富。 不起眼的小商品，成了他称霸十里洋场的底牌，往返百年，他坐拥两世无尽财富！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of966afba8f94d282bb65f171a7103e96~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=AwPtlmctZ7dI0oT0Bv1wfrbGwVU%3D",
-        "url": "https://fanqienovel.com/page/7673410548247039038"
       },
       {
         "title": "我一黄毛，就不能吃软饭了吗",
         "author": "桥洞下睡觉",
-        "reads": "27.3万",
+        "reads": "26.5万",
         "intro": "【都市】+【日常】+【系统】+【男神】+【恋爱】 正躺在豪华别墅享受生活的秦川一眨眼就穿越了。 听着耳边的读书声，秦川环视四周，一脸懵逼。 给我干哪来了，这还是国内吗？ 看着镜子中一头黄毛，体重快二百斤的自己，秦川欲哭无泪。 秦川怎么也想不通，自己怎么就穿越了，而且还是一个黄毛肥胖小伙。 还好这时觉醒【男神改造系统】，只要完成系统任务，逐渐将自己改造成完美男神。 秦川瞬间精神了起来：“黄毛咋了？只要努力，也可以变成男神！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob14c20ae466cea6a2303654fb8434507~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=EA34tMwk0Bc3RBuaLwQ7%2BUtEXjM%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob14c20ae466cea6a2303654fb8434507~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=BO1EtokkpTWw82EZQ1N2berIuDk%3D",
         "url": "https://fanqienovel.com/page/7644165146209684505"
+      },
+      {
+        "title": "都市风水奇人",
+        "author": "七月江南",
+        "reads": "25.9万",
+        "intro": "（涉及风水学，医学，心理学，道家佛家，干货满满） 下山投奔小姨，却发现小姨被人欺压得交不起房租。 曹阳冷笑：我一身玄门风水真传，能让小姨受这委屈？ 随手一算，带着小姨怒中偏财大奖；随脚一踢花盆，作恶多端的无良老板当场横死！ 零元白嫖极阴凶宅，改煞为旺狂赚千万；一语道破黑道大佬夺命死局，买命钱双手奉上！ 当曹阳在冰城开起第一家风水铺子时，整个冰城的权贵大佬、顶级名流，都开始在门外连夜排队。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21e619e681255499c3ecf549474294a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=lYSyInJTxYC%2B0uhoKqzDXGgGivs%3D",
+        "url": "https://fanqienovel.com/page/7611409797094575129"
       }
     ]
   },
@@ -230,218 +230,218 @@
         "new_count": 1,
         "dropped_count": 1,
         "new_books": [
-          "往返民国：我用山寨货换巡洋舰"
+          "童星退圈读名校，归来全网舔疯了"
         ],
         "dropped_books": [
           {
-            "title": "人性预知，我选择性做好人",
-            "intro": "【渣人鉴定+预测人性+不圣母…】 正义也许会迟到，但绝不会缺席！ 这是郑义最讨厌的一句话，他总爱遇到各种麻烦事。 　　送个外卖能遇到摔倒的老人。 　　河边散个步能见到落水少妇。 　　还有五百块和76个"
+            "title": "往返民国：我用山寨货换巡洋舰",
+            "intro": "谁能想到，批发市场几块钱的小东西，在1927上海能卖出天价？ 林川靠着爷爷遗留的时空老钟，自由穿梭现代与民国！ 华强北牌腕表哄得领事千金芳心暗许，化妆品让租界贵妇抢破头，莫桑钻换巡洋舰！ 上至军阀将领"
           }
         ],
         "top_risers": [
           {
             "title": "顶级大医：从羊水栓塞到国医圣手",
-            "change": "+3"
-          },
-          {
-            "title": "弹幕说，我未婚妻要嫁给她助理！",
-            "change": "+3"
-          },
-          {
-            "title": "实习教出金牌班，家长要换班主任",
             "change": "+2"
+          },
+          {
+            "title": "我的植物人老婆醒后，咋成病娇了",
+            "change": "+1"
+          },
+          {
+            "title": "恋综摆烂，却被京圈大小姐赖上了",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "都重生了谁还复读？去当兵吧",
-            "change": "-3"
-          },
-          {
-            "title": "从小学三年级开始的完美人生",
-            "change": "-2"
-          },
-          {
             "title": "都市风水奇人",
+            "change": "-6"
+          },
+          {
+            "title": "荒岛求生？我是来享乐的！",
             "change": "-2"
+          },
+          {
+            "title": "美警：开局逮到局长千金酒驾超速",
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "顶级大医：从羊水栓塞到国医圣手",
-            "growth": "+3.5万"
+            "growth": "+3.1万"
           },
           {
-            "title": "弹幕说，我未婚妻要嫁给她助理！",
-            "growth": "+2000"
+            "title": "改运奇书",
+            "growth": "-3000"
           },
           {
-            "title": "美警：开局逮到局长千金酒驾超速",
+            "title": "恋综摆烂，却被京圈大小姐赖上了",
             "growth": "-3000"
           }
         ],
-        "summary": "新增1本上榜；1本掉出（《人性预知，我选择性做好人》）；《顶级大医：从羊水栓塞到国医圣手》排名上升+3位；《顶级大医：从羊水栓塞到国医圣手》阅读量+3.5万。"
+        "summary": "新增1本上榜；1本掉出（《往返民国：我用山寨货换巡洋舰》）；《顶级大医：从羊水栓塞到国医圣手》排名上升+2位；《顶级大医：从羊水栓塞到国医圣手》阅读量+3.1万。"
       },
       "books": [
         {
           "title": "系统想害我，我选择上交国家",
           "author": "超级吹宝泡泡糖",
-          "reads": "111.6万",
+          "reads": "110万",
           "intro": "【已签实体出版】 【非常规上交文，聚焦主角人物成长与国家双向奔赴】 好消息！有系统！ 坏消息！系统貌似出bug了总想弄死我！ 面对致力于将宿主抹杀的系统，李策做出了‘违背祖宗’的决定。 将系统上交国家！ ps：作者只在点子写过，大精品，不太会快节奏，也不会起名写简介，都是慢热起步，几百订涨上去的，还请读者多多包涵",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=cwB2CQwpn65m64LlIcrBV1PUUFc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o4d282abdaf4117792b83f7f4c851c914~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=p8UmubmvV8VGQ4A%2Bgk5fyFscXo8%3D",
           "url": "https://fanqienovel.com/page/7650499837250522137"
         },
         {
           "title": "中奖一个亿，我回县城享受人生！",
           "author": "会飞的猪zz",
-          "reads": "58.6万",
+          "reads": "55.6万",
           "intro": "陈言原本是一个在大城市工作的996牛马。 可一张一个亿的彩票改变了他的人生。 他本打算辞掉工作回老家县城躺平。 可躺着躺着他突然发现： 妈的！怎么生意越做越大了？ 唉！ 身边的女人也是越来越不省心，一天天的就知道撕逼宫斗…",
-          "cover": "https://p9-reading-sign.fqnovelpic.com/novel-pic/p2o67120c595c69978a58900f4433eb11d1~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=53stukElWhZI%2BEujXB%2BNw78y6H0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1ba08973558afde20a9c2d98268bc7e9~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=LarusjJzmlmxhv3Sun%2FMsX%2Bomw4%3D",
           "url": "https://fanqienovel.com/page/7697291286692252697"
         },
         {
           "title": "改运奇书",
           "author": "写小说的斯巴达",
-          "reads": "44.3万",
+          "reads": "44万",
           "intro": "这不过是一本普通的网络小说，没有书友说得那么神！ 你之所以能点击阅读，无非是你已经开始走运了。 当你从第一个章节开始，认真阅读，你的命运齿轮，或许已然开始转动。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od77270396e84be50085def55e53ad9b0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=IPaOa2siaEdK3BnsbKLlD0rfVfE%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od77270396e84be50085def55e53ad9b0~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=THOpjZEZNU6Gzg%2B43uKwLhlM%2BaI%3D",
           "url": "https://fanqienovel.com/page/7573616392256097305"
         },
         {
           "title": "我的防御好像没有上限",
           "author": "传说中的葡萄",
-          "reads": "42.8万",
+          "reads": "42.1万",
           "intro": "【搞笑轻松流】【微惊悚】 段凛觉得自己大概是个穿越者，为什么是大概？ 他有三个证据。 第一，他一出生就有意识。 第二，他能看见一些别人看不见的脏东西。 第三，他出生时，有词条....《吹弹可破》。 他的每一次心跳，都会让身体变得结实那么一点。 这个“一点”，确实很少。 但好消息是，他的心脏从不偷懒。 1岁：《不太好捏》，2岁：《略有嚼劲》，3岁：《有点硌牙》，4岁《无从下口》... 7岁这年，他成了《会走路的小石墩》。 什么？你问我有没有官方机构？有的，兄弟，有的。 “喂，特污处吗？我报案。” “对，还是我。” “是的，我们校长这次又被吃掉了。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob0a8a06d79f4cdafc1429ab81bf0b886~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=ROQU71gLsXpNGjT8jHijL28YYDU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob0a8a06d79f4cdafc1429ab81bf0b886~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=1EKy0NRkHjwc8FjIx%2BbTuIR%2FvCM%3D",
           "url": "https://fanqienovel.com/page/7675435935353293848"
-        },
-        {
-          "title": "荒岛求生？我是来享乐的！",
-          "author": "光名",
-          "reads": "41.8万",
-          "intro": "【超多女＋求生＋爽文＋暴力＋慢热】 这里是荒岛，这里没有文明，这里唯一的生存法则就是活下去。 一艘豪华游轮被海啸乱入一座怪异的岛屿。 金钱在这个荒岛是一团废纸。 无论你以前多么高高在上，总裁、明星、贵族千金、在这里你只有一个目的活下去。 李大雕，意外觉醒每日选择系统，开局得到储存空间提前准备大量食物。 高冷总裁，绝美校花，为了一口吃的乞求怜悯。 无数的人为了一口吃的，互相背刺。 而李大雕却以高做钓鱼台，开始了自己的争霸之路！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bd8b02e6553fbbf45edec38687dbbbb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=s1q2H1af2J4vf4b17u7%2FaZ9gz%2B8%3D",
-          "url": "https://fanqienovel.com/page/7699777075455986713"
         },
         {
           "title": "我的植物人老婆醒后，咋成病娇了",
           "author": "三桂今天只想摆烂",
-          "reads": "41.6万",
+          "reads": "41.2万",
           "intro": "【穿书反派＋病娇女主＋偷听心声＋修罗场】 穿成植物人女总裁的协议赘婿，为了避免老婆醒来后被秋后算账，楚言在病床前深情伺候了五个月。 表面不离不弃：“老婆，我会守着你一辈子。” 心里度日如年：‘祖宗快醒吧！签完离婚协议我好去南方潇洒！’ 可他不知道，只要肌肤接触，老婆裴语棠就能听见他的全部心声！ 五个月里，楚言一边在心里盘算跑路，一边替她揪出内鬼、撑起家族，还不小心招惹了豪门千金与顶流女星。 直到外面排队抢人的女神找上门，病床上的裴语棠终于睁开了眼。 楚言欣喜若狂地掏出离婚协议。 向来清冷偏执的女总裁却当场撕碎协议，反手锁死房门： “招惹了我五个月还想跑？晚了。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=mEpWNRRHW1kP3FqjH3RmBoNVBLY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o321501882abd386376078e6b9f50a712~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=K8oJq69Do%2FQ22IP2II93vEwXdjQ%3D",
           "url": "https://fanqienovel.com/page/7701746603899505689"
         },
         {
           "title": "恋综摆烂，却被京圈大小姐赖上了",
           "author": "辉皇皇",
-          "reads": "41.4万",
+          "reads": "41.1万",
           "intro": "【娱乐圈+选择性摆烂+单女主+纯爱小甜文】 陈逸穿越成小糊咖一年，刷系统攒够老本，果断离开公司。 活着就是为了爽。他要去开启地球online的大地图了！ 因为不想付违约金，第一站就是去恋综《炼爱之岛》，顺便旅游。 没成想，系统居然转变成“躺平系统”。那正好，锦上添花。 于是，观众就看到—— 别人精心研究匹配策略。他嫌天热，直接把票投给了最不可能选他的女嘉宾，却匹配到了最清纯漂亮的大小姐。 别人在烈日下比铁人十项赛，内卷拿第一名。他直接弃权去钓鱼。 被问起原因，他答得理所当然：因为去流放区，比卷比赛更轻松啊。 更让大家没想到的是： 大小姐居然又放弃出岛约会，跟着他去了流放区。 偏偏他俩把流放区过成了度假区！ 一次又一次，观众逐渐发现—— 【他不是摆烂，而是选择性摆烂！】 【这小子精得很，从不吃亏】 【师父，我真想追这种，求你出书吧！】 …… 直到有一天，大家忽然发现，这家伙居然开始认真了。 正要追问原因，就见那位大小姐忽出现在镜头里： “陈逸陈逸，医生说我湿气太重了，需要亲热解毒，要你配合一下。” 陈逸连忙挡住镜头。 【受不了了！你要不还是摆烂吧！】",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=VtNA9F%2FP6kfiNtIU1u0HjA6EjCw%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1acfa185981363f2f6025a42937adcfe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=WhNiWFGubbEr5S04qmNRW90W8bc%3D",
           "url": "https://fanqienovel.com/page/7693938460234632216"
+        },
+        {
+          "title": "荒岛求生？我是来享乐的！",
+          "author": "光名",
+          "reads": "39.8万",
+          "intro": "【超多女＋求生＋爽文＋暴力＋慢热】 这里是荒岛，这里没有文明，这里唯一的生存法则就是活下去。 一艘豪华游轮被海啸乱入一座怪异的岛屿。 金钱在这个荒岛是一团废纸。 无论你以前多么高高在上，总裁、明星、贵族千金、在这里你只有一个目的活下去。 李大雕，意外觉醒每日选择系统，开局得到储存空间提前准备大量食物。 高冷总裁，绝美校花，为了一口吃的乞求怜悯。 无数的人为了一口吃的，互相背刺。 而李大雕却以高做钓鱼台，开始了自己的争霸之路！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8bd8b02e6553fbbf45edec38687dbbbb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=zZOTcLXhCrt0ewz3O5hG4Zk59mU%3D",
+          "url": "https://fanqienovel.com/page/7699777075455986713"
+        },
+        {
+          "title": "顶级大医：从羊水栓塞到国医圣手",
+          "author": "咸包谷",
+          "reads": "37.6万",
+          "intro": "《大医林枫》 + 《外科之神》 + 《国医圣手》 + 《不忘初心》 + 《权贵人脉》 　　林枫本是外科天才，却被恶意调剂到妇产科，虽是副主任医师，可因为被打压，再加上是个男的，使得门诊门可罗雀，手术逐渐无人问津，只能苦逼的常年值夜班。 　　直到他怀着一颗赤诚之心觉醒【因果清算系统】，中西医大成并开启【真实之眼】，便一飞冲天，一发不可收拾了…… 　　深夜值班， 　　大佬的夫人突发“产科死神”羊水栓塞，全院专家下达死亡通知……林枫手持太乙神针，中西合璧逆天改命！大佬狂喜，大手一挥：捐款成立基金，给予参与的医护，每人奖三百万！ 　　全院震怖！ 　　从此，从胎儿镜世界第一，到肝胆外科世界第一，再到心外科世界第一，再到大外科第一……林枫不忘初心，手握各大顶刊，创造了一个个奇迹，一步一步的成为了国之大医！！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc893afdf8ee19ec1acdc9841296d59fa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=jKgSxs2tK0AGEqNdSG99%2Bn%2F1ENY%3D",
+          "url": "https://fanqienovel.com/page/7624202089656241177"
         },
         {
           "title": "美警：开局逮到局长千金酒驾超速",
           "author": "森秋海阳",
-          "reads": "35.5万",
+          "reads": "34.5万",
           "intro": "【美利坚】【警探】【多女主】【雷霆语言系统】【美利坚的名义】 林恩重生美利坚警员，二十万美刀的助学贷款压的他喘不过气。 本以为当上警长，生活可以好过一点，警长位置却因为他是亚裔而被夺走。 直到这一天，他逮到局长千金酒驾超速，从而觉醒人生路线抉择系统，在与女人们的交往中，做出不同的抉择，获得对应的奖励。 【力量+1】 【存款+一万美刀】 【枪法精通·大师级】 “亲爱的凯瑟琳，你也不想酒驾超速的事情，在网上曝光从而影响你母亲竞选议员吧？” …… 多年以后。 “请大总统阁下发表宣言！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a0256e52f0d9e2c9c9dd17c737ec5f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=Bw0XCIonMcbu3FiSQiHVnSG2cvc%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8a0256e52f0d9e2c9c9dd17c737ec5f5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=yQqjfUe8oF4axVrUwVHLXEvZoy4%3D",
           "url": "https://fanqienovel.com/page/7663827077837098008"
         },
         {
           "title": "高考出分前一晚，兑换北大录取书",
           "author": "西瓜要涨价",
-          "reads": "35.3万",
+          "reads": "34.2万",
           "intro": "高考出分前夜，季白刷到一条帖子： 【给你十块钱，你怎么花？】 1、回到十年前（6元） 2、北京一套房（2元） 3、模特身材（1元） 4、跟喜欢的人在一起（5元） 5、北大录取通知书（8元） 这种意淫帖季白见多了，随手评论了一句“我选5+2，刚好十块”。 【叮！系统绑定完成！消费成功！】 季白傻了！ 不是，系统你来真的？ 让他一学渣上北大，不是分分钟露馅？ 直到他看见第二天的选择题： 【给你十块钱，你怎么花？】 1、过目不忘（5元） 2、高数精通（3元） 3、大物精通（3元） …… 季白放心了，原来系统每天都有一次十元选择！ 第三天： 1、军训时校花学姐为你送水（5元） 2、军训时班花为你擦汗（3元） 3、南娘室友给你洗袜子（1元） …… 第N天： 1、可控核聚变小型应用原理… 2、第十代空天战机完整方案… 3、天基防空反导护国大阵蓝图… …… 季白盯着面板，陷入沉思。 于是，大一报到当天…… 某神秘部门拉响红色警报—— “全国进入一级战备状态！！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1df7e5c677acbd358e12cb5b0a6c99c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=PCMdJOckkmBcP5%2FUoDO1bxvYTRk%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1df7e5c677acbd358e12cb5b0a6c99c8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860745&x-signature=bo4Zq8ddPas4Y66EPFApJPzQ1Qs%3D",
           "url": "https://fanqienovel.com/page/7650159645603941438"
         },
         {
-          "title": "顶级大医：从羊水栓塞到国医圣手",
-          "author": "咸包谷",
-          "reads": "34.5万",
-          "intro": "《大医林枫》 + 《外科之神》 + 《国医圣手》 + 《不忘初心》 + 《权贵人脉》 　　林枫本是外科天才，却被恶意调剂到妇产科，虽是副主任医师，可因为被打压，再加上是个男的，使得门诊门可罗雀，手术逐渐无人问津，只能苦逼的常年值夜班。 　　直到他怀着一颗赤诚之心觉醒【因果清算系统】，中西医大成并开启【真实之眼】，便一飞冲天，一发不可收拾了…… 　　深夜值班， 　　大佬的夫人突发“产科死神”羊水栓塞，全院专家下达死亡通知……林枫手持太乙神针，中西合璧逆天改命！大佬狂喜，大手一挥：捐款成立基金，给予参与的医护，每人奖三百万！ 　　全院震怖！ 　　从此，从胎儿镜世界第一，到肝胆外科世界第一，再到心外科世界第一，再到大外科第一……林枫不忘初心，手握各大顶刊，创造了一个个奇迹，一步一步的成为了国之大医！！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oc893afdf8ee19ec1acdc9841296d59fa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774417&x-signature=L8kqlga%2FypbjgBPJGMHn%2BX9W4Y0%3D",
-          "url": "https://fanqienovel.com/page/7624202089656241177"
+          "title": "童星退圈读名校，归来全网舔疯了",
+          "author": "幽幽子",
+          "reads": "34万",
+          "intro": "【文娱+选秀+世界第一神颜+过气童星+吃瓜乐子人】 别人家的文娱系统，都是催着宿主唱歌拍戏、制霸娱乐圈。 沈星河的系统倒好，刚把他捧成火遍全国的国民童星，转头就逼他退圈去读书！ 考不上国内第一学府？解绑！ 拿不到毕业证？解绑！ 没办法，正处于事业巅峰期的沈星河只能含泪告别聚光灯，一头扎进题海里日夜苦读。 几年后，当他终于捧着最高学府的毕业证走出校门时，外面的娱乐圈早就变了天。 曾经的最火童星，无人问津。 全网都在叹息他“伤仲永”，沦为了彻头彻尾的过气童星。 直到脑海里久违的系统提示音再次响起，迟到多年的神秘大礼包正式到账…… 迎着全网惋惜或看戏的目光，沈星河重新踏入名利场。 “我不过是去读了几年书，怎么现在的内娱，阿猫阿狗都能叫顶流了？”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o322d52c85e68d5db31de191a1cf225ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=D4L01eTxLkpCZz2Qz1lUSnRMprU%3D",
+          "url": "https://fanqienovel.com/page/7716248844761041944"
         },
         {
           "title": "我在苦主世界每天殴打黄毛",
           "author": "生吞萝卜",
-          "reads": "34.2万",
+          "reads": "33.6万",
           "intro": "【本质黄毛】【多女主】【路人苦主】【微超自然现象】【战斗爽】 街边无所事事的混混？ 住在隔壁的阴暗肥宅？ 莫名掌握催眠力量的教练？ 季阳：“一切邪恶终将绳之以法！该死的黄毛，吃我的狮子之牙吧！” “哦，你说我怎么也是黄毛？” “那能一样嘛，我是好黄毛，他们明显是坏黄毛啊！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d6f538c3c23249444abd179c8d59f48~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=hA6slDL14xxNNNtoQn24TnV7Rwg%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7d6f538c3c23249444abd179c8d59f48~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=hvXdyWbKsOIVxoL%2Ff7T5xx1XvRw%3D",
           "url": "https://fanqienovel.com/page/7701332290885930008"
         },
         {
           "title": "从小学三年级开始的完美人生",
           "author": "记得少吃薄荷糖",
-          "reads": "33.8万",
+          "reads": "33万",
           "intro": "作为理科生的方洛重生到小学三年级，在别人还在烦恼背诵加减乘除时，已经可以口解一次方程而被同学膜拜。 《静思夜》背诵？秒了！加减乘除？秒了！英语短文？哎哟我去更加秒了！ “他居然解出来了我五年级表哥都不会的方程！” “天，天才！” 时光荏苒回首过往，青梅竹马无忧无虑的学生时代，这是一段谁都渴望拥有的完美人生。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1259f66bea57e906d5e5d1b1a44a775b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=73olLNe0NnJQQl0moyOj1gsVVq8%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o1259f66bea57e906d5e5d1b1a44a775b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=qlUhOIlyiztLF9r662Id0wDVTHU%3D",
           "url": "https://fanqienovel.com/page/7680442123375610904"
         },
         {
           "title": "弹幕说，我未婚妻要嫁给她助理！",
           "author": "妄语139",
-          "reads": "30.3万",
+          "reads": "29.8万",
           "intro": "【短剧世界】+【追夫火葬场】+【超多女主】+【弹幕提醒】 江城机场。 叶川和柳清漪神情相拥。 柳清漪倚偎在他怀里：“老公，我好爱你，等我出差回来我们就结婚！” 叶川亲吻她的眼角：“我也爱你，等你回来。” 可分别时，叶川眼前突然飘过弹幕。 【男主好可怜，柳清漪都要和陆辰回老家结婚了，他还被蒙在鼓里呢。】 【等一周后叶川和柳清漪结婚，她的初婚、初夜都没了...】 【真可怜。】 【柳清漪的孩子就是在明天的洞房花烛夜怀上的吧。】 【... ...】 叶川瞳孔剧颤！ 什么！我生活在一个短剧世界里。 而我，是这个故事的男主。 柳清漪这次出差，是去助理陆辰老家结婚！ 还把肚子搞大了！ 我给陆辰养了6年儿子！ 柳清漪追父火葬场。 最后，我居然原谅了柳清漪！？ 编剧脑子有病吧！ 去你M的！ ... ... 通过弹幕不断爆料，叶川才知道，他生活的世界是一个短剧神人世界。 无时无刻都有各种狗血事情正在上演。 而他，是这个世界唯一的变数。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of664edc29e077a53a4c62a448500172b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=u17gKmAdWflP3u2NKpTKK72mhKU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of664edc29e077a53a4c62a448500172b~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=CKNmXKTwzOTOzJbh%2B%2BgbGPxHTwk%3D",
           "url": "https://fanqienovel.com/page/7691611973443669016"
-        },
-        {
-          "title": "都市风水奇人",
-          "author": "七月江南",
-          "reads": "30.2万",
-          "intro": "（涉及风水学，医学，心理学，道家佛家，干货满满） 下山投奔小姨，却发现小姨被人欺压得交不起房租。 曹阳冷笑：我一身玄门风水真传，能让小姨受这委屈？ 随手一算，带着小姨怒中偏财大奖；随脚一踢花盆，作恶多端的无良老板当场横死！ 零元白嫖极阴凶宅，改煞为旺狂赚千万；一语道破黑道大佬夺命死局，买命钱双手奉上！ 当曹阳在冰城开起第一家风水铺子时，整个冰城的权贵大佬、顶级名流，都开始在门外连夜排队。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21e619e681255499c3ecf549474294a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=TyYc8RF9Ekv8jo1x27PhjxAphcc%3D",
-          "url": "https://fanqienovel.com/page/7611409797094575129"
         },
         {
           "title": "实习教出金牌班，家长要换班主任",
           "author": "碧水红潮",
-          "reads": "29.2万",
+          "reads": "28.6万",
           "intro": "【脑洞+系统+不憋屈+buff+卡牌+词条+爽文】 陆谦毕业后，成为高二七班的实习班主任。 入职当天，觉醒【最强教师系统】，给学生上buff，提高学习效率和天赋。 其他学生一天学会，七班学生一小时学会。 其他学生学习疲惫，七班学生神采奕奕。 疑难题目顿悟理解，单词古诗轻松背诵。 …… 很快，七班中上游的成绩突飞猛进，一跃成为金牌班！ 但因成绩提升太过轻松，众家长不满足，又发现陆谦平平无奇，联合起来找到校方，强烈要求更换更好的老师！ 校长迫于压力，只好更换班主任，把陆谦调到其他班级。 面对诸多家长的言论和部分学生的自我感觉良好，陆谦默默收回全部的卡牌buff。 陆谦离开后。 学生状态瞬间下滑。 “好困啊，老师在讲什么……昨晚那打野真菜啊……” “这题好难，根本看不懂啊！” “这么多单词……以前我是怎么记住的？” 七班学生学习状态下滑，分数直线下降。 陆谦新带领的差班，成绩突飞猛进，再度成为最强金牌班！ 更是带出无数保送生！ 曾经的学生家长后悔莫及：“陆老师，求你了，能不能让我孩子去您的班，站着旁听也行！” 陆谦淡淡开口：“抱歉啊，屋里太小，站不下太多的人。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o559debb0cab90a7cc1b4c337ee14db67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=scOaf4O9YVngc9qYNW4YUrOCTkQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o559debb0cab90a7cc1b4c337ee14db67~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=nRVfKfMROHSXoI2xV%2BKelNGbJ3I%3D",
           "url": "https://fanqienovel.com/page/7649016386907278361"
-        },
-        {
-          "title": "重生92：隔壁天仙成了小尾巴",
-          "author": "麻飞升仙",
-          "reads": "29万",
-          "intro": "高完读，不落俗套，50万字才起量。 【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主】【双向奔赴】 陈江重生回到了1992年红星轧钢厂的分房现场。 全厂挤破头去抢工厂边刚建好的“红星模范新村”，七岁的陈江却深知五年后大下岗的惨烈。 于是他撒泼打滚，硬逼着八级钳工的老爹，选了市歌舞剧院旁的旧单元房。 全厂都笑话老陈家犯浑，放着亮堂的新洋楼不要，去守又老又偏的破院子。 谁知搬进大院头一天，一个扎着两只小羊角辫、粉雕玉琢的五岁小姑娘，踩着芭蕾舞鞋，眼泪汪汪地敲响了陈家的门：“小哥哥，我练功压腿好疼，能不能给我一口大白兔……” 陈江看着眼前的小姑娘，心脏猛地一跳——这软萌的小团子，不正是未来颠倒众生的神仙姐姐安风？！ 下岗潮呼啸而至，厂区新楼沦为烂摊子；陈江家却守着黄金商圈和市重点，悄无声息包揽了第一桶金。 而那个全亚洲眼中的白月光，这辈子最骄傲的身份，却永远是陈江身后甩不掉的小尾巴。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o53d1ac5ca737193bf59e53524934db2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=HyqBP9%2BOxcVDvKHpE8nQYA0ff9A%3D",
-          "url": "https://fanqienovel.com/page/7685271683908783129"
         },
         {
           "title": "直播我和徐妙云，老朱全家破防了",
           "author": "馒头不香吧",
-          "reads": "28.5万",
+          "reads": "27.8万",
           "intro": "苏明醒来时，旁边正躺着一位古装少女，自称大明魏国公长女，徐妙云。 与此同时，天幕在大明洪武八年展开，现代的一切呈现在古人面前。 老朱得知了晚年悲惨，当即破防。 访客系统加载： 第一波：大明，洪武八年，徐妙云 第二波：大秦，赢阴曼+扶苏 第三波：大唐，小兕子+长乐 …… 古今思想对碰，历史遗憾修正。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f1045f948bb707e1c40da6f4b1cfe55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=c5oUkx5iL3zXHzZAPX3UptbFeBo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o8f1045f948bb707e1c40da6f4b1cfe55~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=BgZsUNxIT%2BoZXEJO9YCqKOqe5gQ%3D",
           "url": "https://fanqienovel.com/page/7658515148906187800"
+        },
+        {
+          "title": "重生92：隔壁天仙成了小尾巴",
+          "author": "麻飞升仙",
+          "reads": "27.6万",
+          "intro": "高完读，不落俗套，50万字才起量。 【正能量】【顺应时代】【轻松治愈】【非无脑爽文】【单女主】【双向奔赴】 陈江重生回到了1992年红星轧钢厂的分房现场。 全厂挤破头去抢工厂边刚建好的“红星模范新村”，七岁的陈江却深知五年后大下岗的惨烈。 于是他撒泼打滚，硬逼着八级钳工的老爹，选了市歌舞剧院旁的旧单元房。 全厂都笑话老陈家犯浑，放着亮堂的新洋楼不要，去守又老又偏的破院子。 谁知搬进大院头一天，一个扎着两只小羊角辫、粉雕玉琢的五岁小姑娘，踩着芭蕾舞鞋，眼泪汪汪地敲响了陈家的门：“小哥哥，我练功压腿好疼，能不能给我一口大白兔……” 陈江看着眼前的小姑娘，心脏猛地一跳——这软萌的小团子，不正是未来颠倒众生的神仙姐姐安风？！ 下岗潮呼啸而至，厂区新楼沦为烂摊子；陈江家却守着黄金商圈和市重点，悄无声息包揽了第一桶金。 而那个全亚洲眼中的白月光，这辈子最骄傲的身份，却永远是陈江身后甩不掉的小尾巴。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o53d1ac5ca737193bf59e53524934db2a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=CNu95ddHyV5qCxWxcRFeic9gijc%3D",
+          "url": "https://fanqienovel.com/page/7685271683908783129"
         },
         {
           "title": "都重生了谁还复读？去当兵吧",
           "author": "酸辣榔头",
-          "reads": "28.3万",
+          "reads": "27.2万",
           "intro": "【日常+传统+群像+成长+喜欢无脑爽的慎点】 “将军，您在写什么呢？” “灭佣兵，斩毒枭，创建猎人学校，您是在写军事题材小说吗？” “我在写回忆录，书名都想好了，叫《霸道将军初长成》或者《将军岂非池中物》。” “您开心就好......” “所以首长，过去您真坐教室最后一排吗？” “嗯。” “那您当初，为什么会选择来部队当兵？” “那年高考，没考好。” “没考上大学？” “不是，是没考上大专；差一点就去新东方学厨子，去蓝翔开挖机了。” “......” 若干年后，陆阳扛着将星荣归故里，功勋牌匾开道，乡亲父老瞠目结舌。 父母更是满脸错愕，惊掉下巴：“儿啊，让你参军戒小说，你咋还成元戎虎将了？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o76b2c9aa468096188bd6c522a07fb1ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=%2BHdJP4kgfGynve%2FBG0usjaLCC3Q%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o76b2c9aa468096188bd6c522a07fb1ee~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=lCJsNlfRpxxaAUd2FSiZjqEzGUs%3D",
           "url": "https://fanqienovel.com/page/7569412731514670104"
-        },
-        {
-          "title": "往返民国：我用山寨货换巡洋舰",
-          "author": "狸花猫起司猫",
-          "reads": "27.7万",
-          "intro": "谁能想到，批发市场几块钱的小东西，在1927上海能卖出天价？ 林川靠着爷爷遗留的时空老钟，自由穿梭现代与民国！ 华强北牌腕表哄得领事千金芳心暗许，化妆品让租界贵妇抢破头，莫桑钻换巡洋舰！ 上至军阀将领、外国领事，下至前朝遗老、沪上富商，全都排队求购他手里的“西洋奇货”。 一边在现代轻松变现古董银元，一边在乱世上海积攒人脉财富。 不起眼的小商品，成了他称霸十里洋场的底牌，往返百年，他坐拥两世无尽财富！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2of966afba8f94d282bb65f171a7103e96~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=AwPtlmctZ7dI0oT0Bv1wfrbGwVU%3D",
-          "url": "https://fanqienovel.com/page/7673410548247039038"
         },
         {
           "title": "我一黄毛，就不能吃软饭了吗",
           "author": "桥洞下睡觉",
-          "reads": "27.3万",
+          "reads": "26.5万",
           "intro": "【都市】+【日常】+【系统】+【男神】+【恋爱】 正躺在豪华别墅享受生活的秦川一眨眼就穿越了。 听着耳边的读书声，秦川环视四周，一脸懵逼。 给我干哪来了，这还是国内吗？ 看着镜子中一头黄毛，体重快二百斤的自己，秦川欲哭无泪。 秦川怎么也想不通，自己怎么就穿越了，而且还是一个黄毛肥胖小伙。 还好这时觉醒【男神改造系统】，只要完成系统任务，逐渐将自己改造成完美男神。 秦川瞬间精神了起来：“黄毛咋了？只要努力，也可以变成男神！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob14c20ae466cea6a2303654fb8434507~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798774420&x-signature=EA34tMwk0Bc3RBuaLwQ7%2BUtEXjM%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2ob14c20ae466cea6a2303654fb8434507~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=BO1EtokkpTWw82EZQ1N2berIuDk%3D",
           "url": "https://fanqienovel.com/page/7644165146209684505"
+        },
+        {
+          "title": "都市风水奇人",
+          "author": "七月江南",
+          "reads": "25.9万",
+          "intro": "（涉及风水学，医学，心理学，道家佛家，干货满满） 下山投奔小姨，却发现小姨被人欺压得交不起房租。 曹阳冷笑：我一身玄门风水真传，能让小姨受这委屈？ 随手一算，带着小姨怒中偏财大奖；随脚一踢花盆，作恶多端的无良老板当场横死！ 零元白嫖极阴凶宅，改煞为旺狂赚千万；一语道破黑道大佬夺命死局，买命钱双手奉上！ 当曹阳在冰城开起第一家风水铺子时，整个冰城的权贵大佬、顶级名流，都开始在门外连夜排队。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o21e619e681255499c3ecf549474294a4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1798860749&x-signature=lYSyInJTxYC%2B0uhoKqzDXGgGivs%3D",
+          "url": "https://fanqienovel.com/page/7611409797094575129"
         }
       ]
     }
