@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
-  "prev_date": "2026-12-27",
+  "date": "2026-12-29",
+  "prev_date": "2026-12-28",
   "types": [
     {
       "type": "all",
       "url": "api/lastest/all.json",
       "category_count": 19,
-      "book_count": 350
+      "book_count": 380
     },
     {
       "type": "西方奇幻",
@@ -21,7 +21,7 @@
     {
       "type": "科幻末世",
       "url": "api/lastest/%E7%A7%91%E5%B9%BB%E6%9C%AB%E4%B8%96.json",
-      "book_count": 10
+      "book_count": 20
     },
     {
       "type": "都市日常",
@@ -51,7 +51,7 @@
     {
       "type": "都市种田",
       "url": "api/lastest/%E9%83%BD%E5%B8%82%E7%A7%8D%E7%94%B0.json",
-      "book_count": 0
+      "book_count": 20
     },
     {
       "type": "传统玄幻",
