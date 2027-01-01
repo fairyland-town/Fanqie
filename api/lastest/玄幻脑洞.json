@@ -1,218 +1,225 @@
 {
   "type": "玄幻脑洞",
-  "date": "2026-12-31",
-  "prev_date": "2026-12-30",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
   "category": {
     "name": "玄幻脑洞",
     "trend": {
-      "new_count": 0,
-      "dropped_count": 0,
-      "new_books": [],
-      "dropped_books": [],
+      "new_count": 1,
+      "dropped_count": 1,
+      "new_books": [
+        "天道酬勤，从杀猪匠练成人间武圣"
+      ],
+      "dropped_books": [
+        {
+          "title": "洪荒：我体内有八亿四千万尊圣人",
+          "intro": "穿越洪荒，陈元觉醒签到系统，拜入截教通天教主门下，成为大弟子。 大道镇狱劲，八亿四千万神象化成天仙，化成真仙，直至化成八亿四千万尊圣人！ 鸿钧算计、阐教刁难、巫妖争霸、龙凤劫杀？ 但凡敢惹截教、敢犯他"
+        }
+      ],
       "top_risers": [
         {
-          "title": "让你御兽，你进化一支动物杀手团",
-          "change": "+5"
-        },
-        {
-          "title": "苦练十年，你说基础武学没招式？",
+          "title": "长生：我在修仙世界做天使投资人",
           "change": "+3"
         },
         {
-          "title": "修仙界搞回收，破产仙子请自重",
-          "change": "+2"
+          "title": "苦练十年，你说基础武学没招式？",
+          "change": "+1"
+        },
+        {
+          "title": "让你御兽，你进化一支动物杀手团",
+          "change": "+1"
         }
       ],
       "top_fallers": [
         {
-          "title": "庇护村庄刚致富，村民就想换野神",
-          "change": "-3"
+          "title": "反派：我的弟弟是天选之子",
+          "change": "-2"
         },
         {
-          "title": "藏书阁中百万年，我成仙帝了",
-          "change": "-3"
+          "title": "一年抽取一词条，模拟的也可以？",
+          "change": "-2"
         },
         {
-          "title": "洪荒：我体内有八亿四千万尊圣人",
-          "change": "-3"
+          "title": "女尊：开局不退婚，女主都懵了！",
+          "change": "-1"
         }
       ],
       "reads_growth": [
         {
           "title": "八十岁乞丐，我一铜板涨一年功力",
-          "growth": "+3.2万"
+          "growth": "+3.4万"
         },
         {
           "title": "让你御兽，你进化一支动物杀手团",
-          "growth": "+3.1万"
+          "growth": "+2.1万"
         },
         {
           "title": "苦练十年，你说基础武学没招式？",
-          "growth": "+2.0万"
+          "growth": "+1.7万"
         }
       ],
-      "summary": "《让你御兽，你进化一支动物杀手团》排名上升+5位；《八十岁乞丐，我一铜板涨一年功力》阅读量+3.2万。"
+      "summary": "新增1本上榜；1本掉出（《洪荒：我体内有八亿四千万尊圣人》）；《长生：我在修仙世界做天使投资人》排名上升+3位；《八十岁乞丐，我一铜板涨一年功力》阅读量+3.4万。"
     },
     "books": [
       {
         "title": "这个游戏不对劲，我挖矿成神！",
         "author": "道不易",
-        "reads": "178.4万",
+        "reads": "177.1万",
         "intro": "【神域降临全球】 职业打金人杨凌只是想在「神域」这款游戏里放松放松，结果却发现这里环境恶劣，无法离线。 无奈之下，为了自身安全，他只能开始不断挖矿冲级加点，努力活下去！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=rtQqof%2B0xyXa8N6z8CZm%2FgGZrNo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=XErTO%2FJ5T5uUMlPOTMOqIFvzJnc%3D",
         "url": "https://fanqienovel.com/page/7590221243043826712"
       },
       {
         "title": "文字武侠：开局破庙夜会帮主夫人",
         "author": "我想下海",
-        "reads": "91.9万",
+        "reads": "91.1万",
         "intro": "【文字游戏】【影响现实】【高武】【无女主多女人】 陈玄无意之间接触了一款文字类的‘游戏’《武道》，他惊讶的发现，这个看上去不起眼的小游戏，不仅逼真的可怕，甚至于，还会影响到现实。 而他也觉醒了特殊天赋，以自身属性归0为代价，可以看到游戏之中所有的奇遇任务触发！ 【触发凡级奇遇‘多年领悟’，学会基础武功‘打鱼杆法’。】 【触发地级奇遇‘毒师传承’，学会武功‘春风化雨针’，‘神农枯木桩’……】 【触发玄级奇遇‘深闺寂寞’……】 当然了，这些还不是最重要的，最重要的是，面对这个要在游戏中拿了‘刀白凤’剧本的帮主夫人，陈玄觉得，他得做点什么了。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=HZUWjZnKtaEFFkszVmGs0%2Bv51W0%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=7Fo3%2B0gVTygrjZPcQSgkqEMWNj8%3D",
         "url": "https://fanqienovel.com/page/7636702239288986649"
       },
       {
         "title": "系统赋我长生，我熬死了所有人",
         "author": "一只榴莲3号",
-        "reads": "51.6万",
+        "reads": "50.8万",
         "intro": "【实体书《不死帝师》已上市，各大平台有售！】以生命之外的身份，去观察时间长河中修仙者的红尘情仇。 　　从不算繁华的小镇中走出，踏入了精彩纷呈修仙世界，一路上时快时慢，或走或休息，但他从未停下自己的脚步。 　　末法时代，诸帝时代，黑暗动乱时代...... 　　所有的时代都有他的身影，而他唯一能做的事情，就是亲眼看着曾经的故人死去，然后为他们送葬...... 　　陈长生穿越到浩瀚的修仙世界，觉醒了长生系统。 　　沉睡一年就增长一年的寿命，并且还能并且还能获得一个属性点。 　　我陈长生对打打杀杀没有兴趣，我只想好好的睡觉，顺便送故人最后一程。 　　沉睡十年，曾经的村子已经物是人非。 　　沉睡百年，昔日的皇朝已经不在。 　　沉睡千年，随手种下的花朵，已经成为无数修士争抢的灵药。 　　沉睡万年，原来养的小鸟已经变成了一方妖帝。 　　当某一天陈长生随手掏出腰间的柴刀轻轻一划，整个天空瞬间裂成了两半。 　　人族大帝：老师，是你回来了吗？ 　　禁地之主：曾经的故人呀，我该怎么面对你。 　　......",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=GiocxS7ifaYRw%2FpRr%2FHKAt2YUR4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=AAf06YvAoDomTQ7x%2FxoYqAjDQ4A%3D",
         "url": "https://fanqienovel.com/page/7228940788351110182"
       },
       {
         "title": "八十岁乞丐，我一铜板涨一年功力",
         "author": "天徙",
-        "reads": "45.9万",
+        "reads": "49.3万",
         "intro": "林东升闭上眼，寻思着自己怕是熬不过这个冬天了。 就在这时，脑子里突然“叮”的一声脆响。 声音很大，震得他脑瓜子嗡嗡的。 【铜板系统激活：一枚铜板，可涨一百年功力。】 林东升猛地睁开眼，浑浊的眼珠子在黑漆漆的破庙里乱转。 没人。 只有神像掉了一半的泥塑脸，在月光下显得格外瘆人。 “饿出幻觉了？” 林东升嘟囔了一句，抬起枯树皮似的手，照着自己老脸就是一巴掌。 啪！ 劲儿不大，但脸上火辣辣的。 紧接着，脑子里又“叮”了一声。 【请宿主不要自残，本系统童叟无欺，一枚铜板即可兑换一百年修仙功力。】 林东升愣住了，呼吸一下子变得粗重起来。 不是幻觉！ 在这凡人命如草芥的城里，他也听茶馆说书的讲过，有些被仙人看中的家伙会得到什么“仙缘”、“贝”。难道自己八十岁了，棺材本都没着落，老天爷终于睁眼了？ 他咽了口唾沫，在心里试探着问了一句：“那个……系统大老爷？能不能先借我一枚铜板当本钱？等我有了力气，肯定连本带利还你！” 【系统不提供启动资金，请宿主自行搞钱。】 冷冰冰的声音直接把他的算盘珠子砸碎了。 “真抠门……”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o458520dba7188d6f717a6c782035a27d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=CYJQTNNkCFy21eEK7hEObYlNSgI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o458520dba7188d6f717a6c782035a27d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=EYCbrUrFnVrqZsaF0iCWNudkjXw%3D",
         "url": "https://fanqienovel.com/page/7701158465514785817"
       },
       {
         "title": "凡人修仙：我一块灵石涨一年修为",
         "author": "飞天小鱼仔",
-        "reads": "34.4万",
+        "reads": "36万",
         "intro": "【升级流+慢节奏慢爽文+老头修仙+杀伐果断+不太在乎情感+全员恶人】 　　百岁大寿，儿女皆是炼气修士，孙儿更是三灵根的天之骄子，被青云门收入门墙，有望筑基！ 　　可他们却嫌陆良是个五行废灵根的糟老头子，怕丢了未来筑基老祖的脸，每两年才施舍几两碎银，巴不得他早死！ 　　大寿当日，陆良觉醒系统：【一块下品灵石，可兑换一年修为！】 　　他向儿女讨要十块灵石续命，却换来满堂嗤笑与一纸断亲书！ 　　“爹，灵石是仙家之物，给你这废灵根用就是糟蹋！赶紧签字，别耽误我儿前程！” 　　陆良笑了，颤巍巍签下名字。 　　从此，世间少了一个卑微老父，多了一个嗜灵石如命的幕后老魔！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe28335a9d754d014fc4fc13406586994~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=JFx4luPlcfMizyb36DzPhYZ4kiU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe28335a9d754d014fc4fc13406586994~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=GePfzmtvEvA9t9Un0ZdWRJDxXhs%3D",
         "url": "https://fanqienovel.com/page/7702017300756450366"
       },
       {
         "title": "从变身少女开始斩妖除魔",
         "author": "八爪触手怪",
-        "reads": "34.1万",
+        "reads": "34.2万",
         "intro": "（评分刚出）【变身】+【单身】+【斩妖除魔】+【爽文】 以妖魔之血为墨，以百妖谱为卷。 可摹画其形，夺其神通。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74c60ebf1b26ca188d7bff707d503bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=NMlirOf6lUXqnIAAN7%2FcIQXxDHs%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74c60ebf1b26ca188d7bff707d503bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=YZIQRMrPC4lRjulri6g6FS%2F86kc%3D",
         "url": "https://fanqienovel.com/page/7544766518324644889"
       },
       {
         "title": "双修就变强，苦修哪有双修香！",
         "author": "山水墨色图",
-        "reads": "32.5万",
+        "reads": "33.1万",
         "intro": "穿越成青云宗杂役，周元身中剧毒命不久矣，意外绑定系统！ 从此夜夜勤修不缀，修为突飞猛进，一路逆袭，从杂役干到宗门老祖！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9baade1388fb6ab69c7591d2c9044f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=M1FRKclXsUrFk7%2BPv2MsOH%2BWZas%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9baade1388fb6ab69c7591d2c9044f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=cQXfmpmFaULqfQGE%2FjHpARmqnm4%3D",
         "url": "https://fanqienovel.com/page/7674269494105082942"
-      },
-      {
-        "title": "反派：我的弟弟是天选之子",
-        "author": "家养了只肥兔",
-        "reads": "30.9万",
-        "intro": "实体书《风起荒古》已上市，各大平台在售 《贱萌反派+爽文+腹黑+轻松+老六+无节操+非无敌文》 秦风穿越荒古成为秦家大少爷，双胞胎二弟还是传说中的天选之子，更是拥有一块万中无一至尊骨。 本以为能抱着二弟的大腿走上人生巅峰，偏偏遇到个不正经系统跟他说做反派有前途。 “叮咚，挖出弟弟至尊骨，获得无敌重瞳！” ……… 秦风：开什么玩笑，那可是我的挚爱亲朋，手足兄弟啊……桀桀桀桀，我愚蠢的欧豆豆，你感受到绝望了吗？ 从此整个荒古都在唾弃他为了力量不择手段，可当真相曝光的那天，无数人被感动流泪，秦风这些年太不容易了…… 新书《谁教他这样获取正能量的？》已发布，欢迎各位新老读者阅读……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a188a9f57bb6e0cd92b8e49da1f1a832~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=qYwI6To2a7%2FWfEmsUlFdFy3wTNI%3D",
-        "url": "https://fanqienovel.com/page/7097114126693960704"
-      },
-      {
-        "title": "开局长生万古，苟到天荒地老",
-        "author": "紫灵风雪",
-        "reads": "30.8万",
-        "intro": "【已出版实体书】【非爽文+平淡日常+轻松诙谐+无女主+无刀子+苟王】入坑谨慎。 一本以长生者视角跨越几个修仙大时代的长生文，从平凡小山村走出小界域，跨入修仙大世，经历修仙界蓬勃发展时代、黄金鼎盛时代、规则崩灭时代，黑暗大动乱时代，万灵皆寂时代…… 陈浔穿越到浩瀚无垠的修仙界，觉醒长生系统，竟然还送了一头长生灵兽为伴。 我陈浔对打打杀杀没有兴趣，也不想招惹任何人，只想带着老牛看遍世间繁华。 一个不经意，他露出了腰间的三把开山斧，又一个不经意，露出了那十六块腹肌。 他缓缓戴上了悍匪头套，露出阴沉微笑：“我陈浔和老牛最讲道理。” 整个诸天万界颤抖了，他套……套上了。 一个炼气期的火球术突然被激发，像是被加成了数千上万倍，无尽业火燃尽天穹，万灵寂灭…… “阁下虽然很强，但还不足以让我用出第三把开山斧。” —尼古拉斯悍匪，陈浔。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/baa65a198607b52168aa1338740642f8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=WKXtVP%2F27YeahT9oNuWYjQK2jKk%3D",
-        "url": "https://fanqienovel.com/page/7147596144942517284"
-      },
-      {
-        "title": "女尊：开局不退婚，女主都懵了！",
-        "author": "陈大魔王",
-        "reads": "30.8万",
-        "intro": "（漫剧已上线） 【多女主】【女追男】【不扮猪】【冲徒逆师】【主角有图】【慢节奏】 好消息，重生了，还是个女尊男卑的修仙界。 坏消息，没系统，没金手指。 更坏的消息，正在去古家退婚的路上。 叶清风凭借着自己十年书虫的经验，如履薄冰！ “这不就是妥妥的天命女主，三年之约流？” “不行，这个不能得罪。” “宁做古灵儿兄弟，也不做唐山师傅！” ………… 古灵儿：“师尊，他不一样！” 烟清月：“灵儿，他是纯阳圣体，你把握不住！” 古灵儿：“师尊，我决定了，三年后我就去青云宗提亲！” ………… 凤仙凰：“本帝重生了？” 在年少时，本帝为了大道而放弃了自己的白月光。 重活一世，本帝不再独断万古。 本帝这一世，要带他君临九天！ ………… 李诗雨：“狗系统，你让我攻略我的徒弟？” 李诗雨：“抱歉了徒儿，为师有说不出的苦衷。” ………… 三年之后，叶清风本想着交好气运女主们，结果一个个都想跟他提亲，甚至打起来了？ “不是，你们不要再打了啦！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe89e0753598f81cb4fc72b0ec6380db5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=hryWy8mizPn4QHU%2F3sKwL4aBGm8%3D",
-        "url": "https://fanqienovel.com/page/7680574158022904857"
       },
       {
         "title": "长生：我在修仙世界做天使投资人",
         "author": "跳舞的小雨滴",
-        "reads": "30.2万",
+        "reads": "30.7万",
         "intro": "【长生】【升级】【快节奏】【投资天才】【岁月流逝】【非无脑爽文】【没有白眼狼】 穿越到修仙世界，却没有灵根？ 不慌，我有系统。 只要投资目标死亡，就能获得回报。 而我长生不死，最不缺的就是时间。 ... 无数年后。 “长生仙帝？我投的。” “无上天尊？我投的。” “不死女帝？我投的。” “...” “嘿嘿，等他们都死了，天道都得跪着喊我爸爸。”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o415719447041e36e4311532949828b02~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=WzH%2FuBGdDr2uoS2F3Amz20kQXlY%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o415719447041e36e4311532949828b02~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=GBeE7iG4z6uYmcN2SqPHrZLBv5E%3D",
         "url": "https://fanqienovel.com/page/7684588801196313625"
       },
       {
-        "title": "一年抽取一词条，模拟的也可以？",
-        "author": "六大六子",
-        "reads": "28.6万",
-        "intro": "【词条抽取+模拟器+全部继承+仙武】（漫剧已上线） 陈奕穿越武道世界，获得了一个一年抽一个词条的系统。 可惜抽到的全是没啥用的白色词条，高品质词条概率很低，最高的神话词条甚至只有0.001%！ 要提升概率必须提升武道境界，可他没有根骨无法修炼。 十八岁这年，陈奕不幸落入黑帮手中，被迫做苦力。 眼看这辈子就要这么凄凉下去，人生的第18个词条，竟抽出了神话词条——模拟器！ 模拟里每过一年竟然也能抽一个词条，模拟结束会继承全部词条和武道境界！ 第一次模拟，陈奕拼了命的活着，多活一年就能多一个词条！ 终于，满头华发时，抽到了梦寐以求的词条——低阶根骨！ “哈哈哈！莫欺老年穷，开始修炼，继承修为！” …… 从此，陈奕不断模拟不断抽，武道境界节节高！ 史诗、传说，乃至神话词条纷纷收入囊中！ “什么妖族魔族？什么黑暗动乱？我不知道啊，他们喊着‘凭什么你能成仙啊’就冲上来了，粘在我拳头上甩也甩不开，视野盲区，减速带，和我的模拟器说吧，我们都在用力的活着，我都这么用力了他们怎么还活着？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25721c86df780c788a2bd9ab196c60b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=mInvAl6MCuyfngWlITOHnwNTK7M%3D",
-        "url": "https://fanqienovel.com/page/7583949514948496409"
+        "title": "开局长生万古，苟到天荒地老",
+        "author": "紫灵风雪",
+        "reads": "30.7万",
+        "intro": "【已出版实体书】【非爽文+平淡日常+轻松诙谐+无女主+无刀子+苟王】入坑谨慎。 一本以长生者视角跨越几个修仙大时代的长生文，从平凡小山村走出小界域，跨入修仙大世，经历修仙界蓬勃发展时代、黄金鼎盛时代、规则崩灭时代，黑暗大动乱时代，万灵皆寂时代…… 陈浔穿越到浩瀚无垠的修仙界，觉醒长生系统，竟然还送了一头长生灵兽为伴。 我陈浔对打打杀杀没有兴趣，也不想招惹任何人，只想带着老牛看遍世间繁华。 一个不经意，他露出了腰间的三把开山斧，又一个不经意，露出了那十六块腹肌。 他缓缓戴上了悍匪头套，露出阴沉微笑：“我陈浔和老牛最讲道理。” 整个诸天万界颤抖了，他套……套上了。 一个炼气期的火球术突然被激发，像是被加成了数千上万倍，无尽业火燃尽天穹，万灵寂灭…… “阁下虽然很强，但还不足以让我用出第三把开山斧。” —尼古拉斯悍匪，陈浔。",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/baa65a198607b52168aa1338740642f8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=oVjhn2hLgQc4VPEcIZJpGnJj%2FIw%3D",
+        "url": "https://fanqienovel.com/page/7147596144942517284"
+      },
+      {
+        "title": "反派：我的弟弟是天选之子",
+        "author": "家养了只肥兔",
+        "reads": "30.4万",
+        "intro": "实体书《风起荒古》已上市，各大平台在售 《贱萌反派+爽文+腹黑+轻松+老六+无节操+非无敌文》 秦风穿越荒古成为秦家大少爷，双胞胎二弟还是传说中的天选之子，更是拥有一块万中无一至尊骨。 本以为能抱着二弟的大腿走上人生巅峰，偏偏遇到个不正经系统跟他说做反派有前途。 “叮咚，挖出弟弟至尊骨，获得无敌重瞳！” ……… 秦风：开什么玩笑，那可是我的挚爱亲朋，手足兄弟啊……桀桀桀桀，我愚蠢的欧豆豆，你感受到绝望了吗？ 从此整个荒古都在唾弃他为了力量不择手段，可当真相曝光的那天，无数人被感动流泪，秦风这些年太不容易了…… 新书《谁教他这样获取正能量的？》已发布，欢迎各位新老读者阅读……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a188a9f57bb6e0cd92b8e49da1f1a832~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=Csc3CjCs8%2FnkBul05iW2Jekb3nE%3D",
+        "url": "https://fanqienovel.com/page/7097114126693960704"
+      },
+      {
+        "title": "女尊：开局不退婚，女主都懵了！",
+        "author": "陈大魔王",
+        "reads": "30.2万",
+        "intro": "（漫剧已上线） 【多女主】【女追男】【不扮猪】【冲徒逆师】【主角有图】【慢节奏】 好消息，重生了，还是个女尊男卑的修仙界。 坏消息，没系统，没金手指。 更坏的消息，正在去古家退婚的路上。 叶清风凭借着自己十年书虫的经验，如履薄冰！ “这不就是妥妥的天命女主，三年之约流？” “不行，这个不能得罪。” “宁做古灵儿兄弟，也不做唐山师傅！” ………… 古灵儿：“师尊，他不一样！” 烟清月：“灵儿，他是纯阳圣体，你把握不住！” 古灵儿：“师尊，我决定了，三年后我就去青云宗提亲！” ………… 凤仙凰：“本帝重生了？” 在年少时，本帝为了大道而放弃了自己的白月光。 重活一世，本帝不再独断万古。 本帝这一世，要带他君临九天！ ………… 李诗雨：“狗系统，你让我攻略我的徒弟？” 李诗雨：“抱歉了徒儿，为师有说不出的苦衷。” ………… 三年之后，叶清风本想着交好气运女主们，结果一个个都想跟他提亲，甚至打起来了？ “不是，你们不要再打了啦！”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe89e0753598f81cb4fc72b0ec6380db5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=kWObNPLLZHGurdykFvpOkQjgIac%3D",
+        "url": "https://fanqienovel.com/page/7680574158022904857"
       },
       {
         "title": "苦练十年，你说基础武学没招式？",
         "author": "东叔不争这些",
-        "reads": "28.4万",
+        "reads": "30.1万",
         "intro": "【武侠+系统+无敌+优秀好青年~】 林安穿越大乾王朝，绑定“数字化武侠”系统！ 只要完整修炼一遍武学的所有招式，便能无视瓶颈，刷熟练度就能完美掌握一门武学！ 本以为能像小说里一样十里坡剑神出山，结果系统却卡了BUG！ 【基础剑法：初识（熟练度：1）】 整整十年，每天挥剑数千次，熟练度死死卡在1点一动不动！ 林安绝望了：“原来我是个连系统都带不动的绝世废物……” 直到青梅竹马被穷凶极恶的黑风寨掳走。 林安提着一把生锈的破铁剑，抱着必死的决心冲上山寨。 结果—— 刺！挑！截！拦！ 没有花里胡哨的招式，只有快到极致、狠到绝巅的杀人技！ 刀口舔血的山贼头子，被他一剑秒杀！ 看着满地尸体，林安看了看系统面板上的【初识】，陷入了沉思。 “不是，你们管这叫初识？！”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa015bf50688661cc73903467924ee0df~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=zEPymNFVCmjtcw2WFqq8csEv9fI%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa015bf50688661cc73903467924ee0df~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=gTt3VE0v8uZ22ClsimzgIwDfIwQ%3D",
         "url": "https://fanqienovel.com/page/7674254666602908696"
       },
       {
         "title": "让你御兽，你进化一支动物杀手团",
         "author": "九重焰",
-        "reads": "27.9万",
+        "reads": "30万",
         "intro": "【动物杀手团】+【脑洞文】+【热血】+【狂化】 　　一觉醒来，穿越成地下杀手行的杂役。 　　开局被迫接领黑活，所幸成功绑定了动物强化系统。 　　只要凑集所有素材，便能创造新的生物！ 　　【叮！您的螳螂杀手进化成功，前肢获得金属强化，锋利如刃！】 　　【叮，您的虎头蜂成功进阶，获得毒系技能——毒刺暴击！】 　　…… 　　就这样，陈长安疯狂创建自己的动物暗杀军团，以动物为手下，杀人于无形，横扫武修界杀手榜！ 　　“谁说杀手只能是人？时代变了！” 　　面对围攻的敌军，陈长安冷冽一笑。 刹那间，一道道狰狞的兽影在他身后接连闪现……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7f7e3d4f889b47692d838dc52c120fed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=JIyNRiXwFxjhP%2FpNVfh0gCm%2FK58%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7f7e3d4f889b47692d838dc52c120fed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=ml93L5tDtrXEium5vOKlAPtaspo%3D",
         "url": "https://fanqienovel.com/page/7678390160030977049"
       },
       {
-        "title": "每日情报：从打渔人开始武道通神",
-        "author": "偷偷香一口",
-        "reads": "27万",
-        "intro": "【评分刚出，后面会涨！】 睁开双眼，沈修寒成了长云县的打渔人，凭借每日情报系统，顶着风刀霜剑，踏着险恶世道，默默埋首前行。 【情报①：向南一里，小径湾浅滩处，有“宝鱼银背鱼”出没。】 【情报②：向北三里，枯林最大枯树上被干草掩盖的洞中，藏有金尾鼠囤积过冬的食物。】 【情报③：向东南三里，长云县内城通背武馆后院，收藏着化劲级桩功『通背桩』原本。】 【情报④：向西南六公里，云水湖深处，有着“钓海楼”真传弟子遗物及传承…】 等他蓦地回首，方才发觉自己一不小心，竟从一个底层打渔人，成为独掌万法的武道真君！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2eb6f1336af85d283d32b5370559d558~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=hYOEuuKS6ziryes8JFf533cGg9I%3D",
-        "url": "https://fanqienovel.com/page/7612324911763164222"
+        "title": "一年抽取一词条，模拟的也可以？",
+        "author": "六大六子",
+        "reads": "29.8万",
+        "intro": "【词条抽取+模拟器+全部继承+仙武】（漫剧已上线） 陈奕穿越武道世界，获得了一个一年抽一个词条的系统。 可惜抽到的全是没啥用的白色词条，高品质词条概率很低，最高的神话词条甚至只有0.001%！ 要提升概率必须提升武道境界，可他没有根骨无法修炼。 十八岁这年，陈奕不幸落入黑帮手中，被迫做苦力。 眼看这辈子就要这么凄凉下去，人生的第18个词条，竟抽出了神话词条——模拟器！ 模拟里每过一年竟然也能抽一个词条，模拟结束会继承全部词条和武道境界！ 第一次模拟，陈奕拼了命的活着，多活一年就能多一个词条！ 终于，满头华发时，抽到了梦寐以求的词条——低阶根骨！ “哈哈哈！莫欺老年穷，开始修炼，继承修为！” …… 从此，陈奕不断模拟不断抽，武道境界节节高！ 史诗、传说，乃至神话词条纷纷收入囊中！ “什么妖族魔族？什么黑暗动乱？我不知道啊，他们喊着‘凭什么你能成仙啊’就冲上来了，粘在我拳头上甩也甩不开，视野盲区，减速带，和我的模拟器说吧，我们都在用力的活着，我都这么用力了他们怎么还活着？”",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25721c86df780c788a2bd9ab196c60b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=sZF4tDL441v%2BsWn2joul97woHEk%3D",
+        "url": "https://fanqienovel.com/page/7583949514948496409"
       },
       {
         "title": "修仙界搞回收，破产仙子请自重",
         "author": "欧小皇",
-        "reads": "26.7万",
+        "reads": "28.1万",
         "intro": "别人修仙靠苦修靠嗑丹药，陆玄修仙靠回收破烂！ 只因他有一棵摇钱树，收破烂就能换落宝金钱，攒够了就开盲盒，功法、神通、法宝、丹药、寿元，什么都能往下掉。 起初生意冷清，来的都是些卖破铜烂铁的散修。 可渐渐的，铺子门口的画风变了。 光顾店铺的不再是散修，而是清冷剑仙、合欢宗妖女、青丘狐皇…… 多年后，陆玄已是名震八方的御宝斋之主。 有人问他当年怎么起的家，他认真想了想： “收破烂收出来的。” 众人看向他身后数不清的宝物，以及……那几位绝色女修，沉默了。 “陆掌柜，您管这叫……破烂？”",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003f8e5c7fdb609ff27e16e60dd16779~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=93SKFLlRBGKFFyIDWZXyCSUUDjo%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003f8e5c7fdb609ff27e16e60dd16779~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=uHavnfK9v8TwpSL57hzbE4gazVI%3D",
         "url": "https://fanqienovel.com/page/7656422210860485656"
+      },
+      {
+        "title": "每日情报：从打渔人开始武道通神",
+        "author": "偷偷香一口",
+        "reads": "26.9万",
+        "intro": "【评分刚出，后面会涨！】 睁开双眼，沈修寒成了长云县的打渔人，凭借每日情报系统，顶着风刀霜剑，踏着险恶世道，默默埋首前行。 【情报①：向南一里，小径湾浅滩处，有“宝鱼银背鱼”出没。】 【情报②：向北三里，枯林最大枯树上被干草掩盖的洞中，藏有金尾鼠囤积过冬的食物。】 【情报③：向东南三里，长云县内城通背武馆后院，收藏着化劲级桩功『通背桩』原本。】 【情报④：向西南六公里，云水湖深处，有着“钓海楼”真传弟子遗物及传承…】 等他蓦地回首，方才发觉自己一不小心，竟从一个底层打渔人，成为独掌万法的武道真君！",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2eb6f1336af85d283d32b5370559d558~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=V7OfOP0h%2FmQkihbGw1Ssc9iovWU%3D",
+        "url": "https://fanqienovel.com/page/7612324911763164222"
       },
       {
         "title": "庇护村庄刚致富，村民就想换野神",
         "author": "一棵快乐不老松",
-        "reads": "26.7万",
+        "reads": "26.5万",
         "intro": "【脑洞+种田+爽文+系统+词条】 苏尘穿越乱世成破庙神像，绑定【万灵香火成神系统】！ 三个月降甘霖、驱凶兽、赐词条，硬生生把荒滩村从绝境拉回温饱！ 结果村民嫌我不够威猛，竟要把我扔下悬崖，改拜吃人血食的黑山君？ 苏尘冷笑：“我赐的，悉数收回。” 【系统提示：与荒滩村绑定解除，已收回词条×4，存入词条仓库】 王二身上的【白色，精力充沛】被抽走，当场腿一软，摔得头破血流。 谷底，比荒滩村还穷的石洼村，把满身泥污的他抬回了家。 “神仙老爷，俺们穷得只剩半碗糠，您……还肯保佑俺们吗？” 苏尘：“入我门下，不献血食，不祭童男女，一炷清香足矣。” 本以为是苦哈哈的种田开局，结果这村的人，实诚得过分。 给猎户【白色，天生神力】，他扛回一头启灵期野猪妖，非要整头塞进神庙当供品。 给孤女【白色，过目不忘】，她一夜背完半本残破医书，第二天治好全村旧疾。 给守夜的二愣子【白色，夜能视物】，他半夜追着游魂满山跑，硬生生把人家吓得主动投胎。 全村从泛信徒一路处成狂信徒，每人每天100点香火往神像里砸。 苏尘神阶一路狂飙，石洼村从吃野菜，变成了方圆百里最富的村。 而隔壁荒滩村，黑山君使者正挨家挨户地凑童男童女……",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=B%2BU2QjdI1AxnS4E4EnSGXsAcpU4%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=nrDxs7RUds1T37of7ypy%2B9D2pNE%3D",
         "url": "https://fanqienovel.com/page/7695377960701791256"
       },
       {
         "title": "藏书阁中百万年，我成仙帝了",
         "author": "咖啡里的甜",
-        "reads": "26.2万",
+        "reads": "25.7万",
         "intro": "谁说读书无用，读书也可以读出仙帝境！ 叮！ 你读书十卷，获得一年修为！ 获得剑道推演机会一次！ 获得毁灭本源感悟机会一次！ …… 万族林立，人族羸弱的玄黄大世界，一位青年于藏书阁中成道化仙，当有一日，万族来攻，有剑出藏书阁，一剑光寒十九洲！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8b9e899fb8f1116abd789ff4c2f9dd35~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=Xt0RG%2B4zmg1HGKuEDEJBUSk%2BM%2FQ%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8b9e899fb8f1116abd789ff4c2f9dd35~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=PhISEtiTnXOowcmmRTrRee0%2FXkk%3D",
         "url": "https://fanqienovel.com/page/7546124483543698457"
+      },
+      {
+        "title": "天道酬勤，从杀猪匠练成人间武圣",
+        "author": "七号写手",
+        "reads": "25.4万",
+        "intro": "【武侠+肝+当杀则杀+有女主】 【已有漫剧改编，可移步观看】 陈景穿越乱世，成了一个杀猪匠。 当他在张屠户的指导下，完整宰杀了第一头猪，他忽然听到一个令人振奋的声音： 【天道酬勤，必有所成】 【杀猪刀法入门】……",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d18cacb679d95b3f4f8c0ae2e3e8a50~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=BbFBUVP%2FMk51fRvRrmyNseG%2FSrc%3D",
+        "url": "https://fanqienovel.com/page/7647433290571320344"
       },
       {
         "title": "穿书女频：什么叫做言情修罗场？",
         "author": "天衍",
-        "reads": "24.9万",
+        "reads": "25.2万",
         "intro": "【同名漫剧：什么叫做言情修罗场已经上线，动态漫同步改编上线，欢迎移步观看。】 【修罗场+杀伐果断+女主女配大乱斗+病娇+傲娇+女帝+小白花（？）】 我叫李君绝，决绝的绝。 收到系统任务，扮演最终反派，最后死在主角团手下。 “系统，任务完成了吧？” 【宿主，因为您自爆威力过大，任务完成了，但没有完全完成。】 “你什么意思？” 【现在我可以送您回去并发放金钱奖励，或者您再完成一次任务，得到修为奖励。】 “来来，不就是一个破任务，再来一次你看我如何完美完成任务。” 【收到，开始投放。】 ...... “不是哥们，我怎么是女频反派？” 【请宿主完成任务。】 脑海里是系统没有感情的电子音，李君绝喉头艰难滚动一下，开始翻阅系统面板。 “穿越？” “重生？！” “女帝转世？！” “魔道女帝？！” ...... “李君绝，你要是帮她，我今天就自绝于你面前。” “君绝...你如若帮她...我活在这世上，还有什么意思？” 李君绝看着一左一右两位绝色，眼神带上了绝望。 “系统，救一下啊！” 【请宿主完成任务。】 “你妈...” “大胆妖女，居然敢掳我爱徒，纳命来！” “等等师父...” 轰！ 我叫李君绝，绝望的绝。",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba45cfaf7c64d8a8167ecefb722d14c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=G7%2FJWSUmKm1JLbv27n78Bo4B%2FCU%3D",
+        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba45cfaf7c64d8a8167ecefb722d14c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=Va0fHIwUEG2GY37sWzRG0VASF5o%3D",
         "url": "https://fanqienovel.com/page/7695334957425626137"
-      },
-      {
-        "title": "洪荒：我体内有八亿四千万尊圣人",
-        "author": "桃枝药药",
-        "reads": "24.7万",
-        "intro": "穿越洪荒，陈元觉醒签到系统，拜入截教通天教主门下，成为大弟子。 大道镇狱劲，八亿四千万神象化成天仙，化成真仙，直至化成八亿四千万尊圣人！ 鸿钧算计、阐教刁难、巫妖争霸、龙凤劫杀？ 但凡敢惹截教、敢犯他者，无需通天出手，八亿四千万尊圣人齐出，碾碎一切阴谋，横扫诸天强敌！ 自此，截教大兴，万仙来朝，携亿万圣威，立洪荒之巅，成万古第一圣主！",
-        "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7e4f30181095863585aa043554eccfe8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=kgpHCJiHlS53T%2BByvT1y1q15OOc%3D",
-        "url": "https://fanqienovel.com/page/7628458509469764632"
       }
     ]
   },
@@ -220,214 +227,221 @@
     {
       "name": "玄幻脑洞",
       "trend": {
-        "new_count": 0,
-        "dropped_count": 0,
-        "new_books": [],
-        "dropped_books": [],
+        "new_count": 1,
+        "dropped_count": 1,
+        "new_books": [
+          "天道酬勤，从杀猪匠练成人间武圣"
+        ],
+        "dropped_books": [
+          {
+            "title": "洪荒：我体内有八亿四千万尊圣人",
+            "intro": "穿越洪荒，陈元觉醒签到系统，拜入截教通天教主门下，成为大弟子。 大道镇狱劲，八亿四千万神象化成天仙，化成真仙，直至化成八亿四千万尊圣人！ 鸿钧算计、阐教刁难、巫妖争霸、龙凤劫杀？ 但凡敢惹截教、敢犯他"
+          }
+        ],
         "top_risers": [
           {
-            "title": "让你御兽，你进化一支动物杀手团",
-            "change": "+5"
-          },
-          {
-            "title": "苦练十年，你说基础武学没招式？",
+            "title": "长生：我在修仙世界做天使投资人",
             "change": "+3"
           },
           {
-            "title": "修仙界搞回收，破产仙子请自重",
-            "change": "+2"
+            "title": "苦练十年，你说基础武学没招式？",
+            "change": "+1"
+          },
+          {
+            "title": "让你御兽，你进化一支动物杀手团",
+            "change": "+1"
           }
         ],
         "top_fallers": [
           {
-            "title": "庇护村庄刚致富，村民就想换野神",
-            "change": "-3"
+            "title": "反派：我的弟弟是天选之子",
+            "change": "-2"
           },
           {
-            "title": "藏书阁中百万年，我成仙帝了",
-            "change": "-3"
+            "title": "一年抽取一词条，模拟的也可以？",
+            "change": "-2"
           },
           {
-            "title": "洪荒：我体内有八亿四千万尊圣人",
-            "change": "-3"
+            "title": "女尊：开局不退婚，女主都懵了！",
+            "change": "-1"
           }
         ],
         "reads_growth": [
           {
             "title": "八十岁乞丐，我一铜板涨一年功力",
-            "growth": "+3.2万"
+            "growth": "+3.4万"
           },
           {
             "title": "让你御兽，你进化一支动物杀手团",
-            "growth": "+3.1万"
+            "growth": "+2.1万"
           },
           {
             "title": "苦练十年，你说基础武学没招式？",
-            "growth": "+2.0万"
+            "growth": "+1.7万"
           }
         ],
-        "summary": "《让你御兽，你进化一支动物杀手团》排名上升+5位；《八十岁乞丐，我一铜板涨一年功力》阅读量+3.2万。"
+        "summary": "新增1本上榜；1本掉出（《洪荒：我体内有八亿四千万尊圣人》）；《长生：我在修仙世界做天使投资人》排名上升+3位；《八十岁乞丐，我一铜板涨一年功力》阅读量+3.4万。"
       },
       "books": [
         {
           "title": "这个游戏不对劲，我挖矿成神！",
           "author": "道不易",
-          "reads": "178.4万",
+          "reads": "177.1万",
           "intro": "【神域降临全球】 职业打金人杨凌只是想在「神域」这款游戏里放松放松，结果却发现这里环境恶劣，无法离线。 无奈之下，为了自身安全，他只能开始不断挖矿冲级加点，努力活下去！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=rtQqof%2B0xyXa8N6z8CZm%2FgGZrNo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe517b47077b6004f7a08345823dac7ed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=XErTO%2FJ5T5uUMlPOTMOqIFvzJnc%3D",
           "url": "https://fanqienovel.com/page/7590221243043826712"
         },
         {
           "title": "文字武侠：开局破庙夜会帮主夫人",
           "author": "我想下海",
-          "reads": "91.9万",
+          "reads": "91.1万",
           "intro": "【文字游戏】【影响现实】【高武】【无女主多女人】 陈玄无意之间接触了一款文字类的‘游戏’《武道》，他惊讶的发现，这个看上去不起眼的小游戏，不仅逼真的可怕，甚至于，还会影响到现实。 而他也觉醒了特殊天赋，以自身属性归0为代价，可以看到游戏之中所有的奇遇任务触发！ 【触发凡级奇遇‘多年领悟’，学会基础武功‘打鱼杆法’。】 【触发地级奇遇‘毒师传承’，学会武功‘春风化雨针’，‘神农枯木桩’……】 【触发玄级奇遇‘深闺寂寞’……】 当然了，这些还不是最重要的，最重要的是，面对这个要在游戏中拿了‘刀白凤’剧本的帮主夫人，陈玄觉得，他得做点什么了。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=HZUWjZnKtaEFFkszVmGs0%2Bv51W0%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o48044b67580cce64e26df7c28cad7234~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=7Fo3%2B0gVTygrjZPcQSgkqEMWNj8%3D",
           "url": "https://fanqienovel.com/page/7636702239288986649"
         },
         {
           "title": "系统赋我长生，我熬死了所有人",
           "author": "一只榴莲3号",
-          "reads": "51.6万",
+          "reads": "50.8万",
           "intro": "【实体书《不死帝师》已上市，各大平台有售！】以生命之外的身份，去观察时间长河中修仙者的红尘情仇。 　　从不算繁华的小镇中走出，踏入了精彩纷呈修仙世界，一路上时快时慢，或走或休息，但他从未停下自己的脚步。 　　末法时代，诸帝时代，黑暗动乱时代...... 　　所有的时代都有他的身影，而他唯一能做的事情，就是亲眼看着曾经的故人死去，然后为他们送葬...... 　　陈长生穿越到浩瀚的修仙世界，觉醒了长生系统。 　　沉睡一年就增长一年的寿命，并且还能并且还能获得一个属性点。 　　我陈长生对打打杀杀没有兴趣，我只想好好的睡觉，顺便送故人最后一程。 　　沉睡十年，曾经的村子已经物是人非。 　　沉睡百年，昔日的皇朝已经不在。 　　沉睡千年，随手种下的花朵，已经成为无数修士争抢的灵药。 　　沉睡万年，原来养的小鸟已经变成了一方妖帝。 　　当某一天陈长生随手掏出腰间的柴刀轻轻一划，整个天空瞬间裂成了两半。 　　人族大帝：老师，是你回来了吗？ 　　禁地之主：曾经的故人呀，我该怎么面对你。 　　......",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=GiocxS7ifaYRw%2FpRr%2FHKAt2YUR4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o129beb2268aa16669806533810deddfb~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=AAf06YvAoDomTQ7x%2FxoYqAjDQ4A%3D",
           "url": "https://fanqienovel.com/page/7228940788351110182"
         },
         {
           "title": "八十岁乞丐，我一铜板涨一年功力",
           "author": "天徙",
-          "reads": "45.9万",
+          "reads": "49.3万",
           "intro": "林东升闭上眼，寻思着自己怕是熬不过这个冬天了。 就在这时，脑子里突然“叮”的一声脆响。 声音很大，震得他脑瓜子嗡嗡的。 【铜板系统激活：一枚铜板，可涨一百年功力。】 林东升猛地睁开眼，浑浊的眼珠子在黑漆漆的破庙里乱转。 没人。 只有神像掉了一半的泥塑脸，在月光下显得格外瘆人。 “饿出幻觉了？” 林东升嘟囔了一句，抬起枯树皮似的手，照着自己老脸就是一巴掌。 啪！ 劲儿不大，但脸上火辣辣的。 紧接着，脑子里又“叮”了一声。 【请宿主不要自残，本系统童叟无欺，一枚铜板即可兑换一百年修仙功力。】 林东升愣住了，呼吸一下子变得粗重起来。 不是幻觉！ 在这凡人命如草芥的城里，他也听茶馆说书的讲过，有些被仙人看中的家伙会得到什么“仙缘”、“贝”。难道自己八十岁了，棺材本都没着落，老天爷终于睁眼了？ 他咽了口唾沫，在心里试探着问了一句：“那个……系统大老爷？能不能先借我一枚铜板当本钱？等我有了力气，肯定连本带利还你！” 【系统不提供启动资金，请宿主自行搞钱。】 冷冰冰的声音直接把他的算盘珠子砸碎了。 “真抠门……”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o458520dba7188d6f717a6c782035a27d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=CYJQTNNkCFy21eEK7hEObYlNSgI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o458520dba7188d6f717a6c782035a27d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=EYCbrUrFnVrqZsaF0iCWNudkjXw%3D",
           "url": "https://fanqienovel.com/page/7701158465514785817"
         },
         {
           "title": "凡人修仙：我一块灵石涨一年修为",
           "author": "飞天小鱼仔",
-          "reads": "34.4万",
+          "reads": "36万",
           "intro": "【升级流+慢节奏慢爽文+老头修仙+杀伐果断+不太在乎情感+全员恶人】 　　百岁大寿，儿女皆是炼气修士，孙儿更是三灵根的天之骄子，被青云门收入门墙，有望筑基！ 　　可他们却嫌陆良是个五行废灵根的糟老头子，怕丢了未来筑基老祖的脸，每两年才施舍几两碎银，巴不得他早死！ 　　大寿当日，陆良觉醒系统：【一块下品灵石，可兑换一年修为！】 　　他向儿女讨要十块灵石续命，却换来满堂嗤笑与一纸断亲书！ 　　“爹，灵石是仙家之物，给你这废灵根用就是糟蹋！赶紧签字，别耽误我儿前程！” 　　陆良笑了，颤巍巍签下名字。 　　从此，世间少了一个卑微老父，多了一个嗜灵石如命的幕后老魔！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe28335a9d754d014fc4fc13406586994~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=JFx4luPlcfMizyb36DzPhYZ4kiU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe28335a9d754d014fc4fc13406586994~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=GePfzmtvEvA9t9Un0ZdWRJDxXhs%3D",
           "url": "https://fanqienovel.com/page/7702017300756450366"
         },
         {
           "title": "从变身少女开始斩妖除魔",
           "author": "八爪触手怪",
-          "reads": "34.1万",
+          "reads": "34.2万",
           "intro": "（评分刚出）【变身】+【单身】+【斩妖除魔】+【爽文】 以妖魔之血为墨，以百妖谱为卷。 可摹画其形，夺其神通。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74c60ebf1b26ca188d7bff707d503bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=NMlirOf6lUXqnIAAN7%2FcIQXxDHs%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2od74c60ebf1b26ca188d7bff707d503bf~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=YZIQRMrPC4lRjulri6g6FS%2F86kc%3D",
           "url": "https://fanqienovel.com/page/7544766518324644889"
         },
         {
           "title": "双修就变强，苦修哪有双修香！",
           "author": "山水墨色图",
-          "reads": "32.5万",
+          "reads": "33.1万",
           "intro": "穿越成青云宗杂役，周元身中剧毒命不久矣，意外绑定系统！ 从此夜夜勤修不缀，修为突飞猛进，一路逆袭，从杂役干到宗门老祖！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9baade1388fb6ab69c7591d2c9044f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=M1FRKclXsUrFk7%2BPv2MsOH%2BWZas%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5d9baade1388fb6ab69c7591d2c9044f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=cQXfmpmFaULqfQGE%2FjHpARmqnm4%3D",
           "url": "https://fanqienovel.com/page/7674269494105082942"
-        },
-        {
-          "title": "反派：我的弟弟是天选之子",
-          "author": "家养了只肥兔",
-          "reads": "30.9万",
-          "intro": "实体书《风起荒古》已上市，各大平台在售 《贱萌反派+爽文+腹黑+轻松+老六+无节操+非无敌文》 秦风穿越荒古成为秦家大少爷，双胞胎二弟还是传说中的天选之子，更是拥有一块万中无一至尊骨。 本以为能抱着二弟的大腿走上人生巅峰，偏偏遇到个不正经系统跟他说做反派有前途。 “叮咚，挖出弟弟至尊骨，获得无敌重瞳！” ……… 秦风：开什么玩笑，那可是我的挚爱亲朋，手足兄弟啊……桀桀桀桀，我愚蠢的欧豆豆，你感受到绝望了吗？ 从此整个荒古都在唾弃他为了力量不择手段，可当真相曝光的那天，无数人被感动流泪，秦风这些年太不容易了…… 新书《谁教他这样获取正能量的？》已发布，欢迎各位新老读者阅读……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a188a9f57bb6e0cd92b8e49da1f1a832~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=qYwI6To2a7%2FWfEmsUlFdFy3wTNI%3D",
-          "url": "https://fanqienovel.com/page/7097114126693960704"
-        },
-        {
-          "title": "开局长生万古，苟到天荒地老",
-          "author": "紫灵风雪",
-          "reads": "30.8万",
-          "intro": "【已出版实体书】【非爽文+平淡日常+轻松诙谐+无女主+无刀子+苟王】入坑谨慎。 一本以长生者视角跨越几个修仙大时代的长生文，从平凡小山村走出小界域，跨入修仙大世，经历修仙界蓬勃发展时代、黄金鼎盛时代、规则崩灭时代，黑暗大动乱时代，万灵皆寂时代…… 陈浔穿越到浩瀚无垠的修仙界，觉醒长生系统，竟然还送了一头长生灵兽为伴。 我陈浔对打打杀杀没有兴趣，也不想招惹任何人，只想带着老牛看遍世间繁华。 一个不经意，他露出了腰间的三把开山斧，又一个不经意，露出了那十六块腹肌。 他缓缓戴上了悍匪头套，露出阴沉微笑：“我陈浔和老牛最讲道理。” 整个诸天万界颤抖了，他套……套上了。 一个炼气期的火球术突然被激发，像是被加成了数千上万倍，无尽业火燃尽天穹，万灵寂灭…… “阁下虽然很强，但还不足以让我用出第三把开山斧。” —尼古拉斯悍匪，陈浔。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/baa65a198607b52168aa1338740642f8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=WKXtVP%2F27YeahT9oNuWYjQK2jKk%3D",
-          "url": "https://fanqienovel.com/page/7147596144942517284"
-        },
-        {
-          "title": "女尊：开局不退婚，女主都懵了！",
-          "author": "陈大魔王",
-          "reads": "30.8万",
-          "intro": "（漫剧已上线） 【多女主】【女追男】【不扮猪】【冲徒逆师】【主角有图】【慢节奏】 好消息，重生了，还是个女尊男卑的修仙界。 坏消息，没系统，没金手指。 更坏的消息，正在去古家退婚的路上。 叶清风凭借着自己十年书虫的经验，如履薄冰！ “这不就是妥妥的天命女主，三年之约流？” “不行，这个不能得罪。” “宁做古灵儿兄弟，也不做唐山师傅！” ………… 古灵儿：“师尊，他不一样！” 烟清月：“灵儿，他是纯阳圣体，你把握不住！” 古灵儿：“师尊，我决定了，三年后我就去青云宗提亲！” ………… 凤仙凰：“本帝重生了？” 在年少时，本帝为了大道而放弃了自己的白月光。 重活一世，本帝不再独断万古。 本帝这一世，要带他君临九天！ ………… 李诗雨：“狗系统，你让我攻略我的徒弟？” 李诗雨：“抱歉了徒儿，为师有说不出的苦衷。” ………… 三年之后，叶清风本想着交好气运女主们，结果一个个都想跟他提亲，甚至打起来了？ “不是，你们不要再打了啦！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe89e0753598f81cb4fc72b0ec6380db5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294437&x-signature=hryWy8mizPn4QHU%2F3sKwL4aBGm8%3D",
-          "url": "https://fanqienovel.com/page/7680574158022904857"
         },
         {
           "title": "长生：我在修仙世界做天使投资人",
           "author": "跳舞的小雨滴",
-          "reads": "30.2万",
+          "reads": "30.7万",
           "intro": "【长生】【升级】【快节奏】【投资天才】【岁月流逝】【非无脑爽文】【没有白眼狼】 穿越到修仙世界，却没有灵根？ 不慌，我有系统。 只要投资目标死亡，就能获得回报。 而我长生不死，最不缺的就是时间。 ... 无数年后。 “长生仙帝？我投的。” “无上天尊？我投的。” “不死女帝？我投的。” “...” “嘿嘿，等他们都死了，天道都得跪着喊我爸爸。”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o415719447041e36e4311532949828b02~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=WzH%2FuBGdDr2uoS2F3Amz20kQXlY%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o415719447041e36e4311532949828b02~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=GBeE7iG4z6uYmcN2SqPHrZLBv5E%3D",
           "url": "https://fanqienovel.com/page/7684588801196313625"
         },
         {
-          "title": "一年抽取一词条，模拟的也可以？",
-          "author": "六大六子",
-          "reads": "28.6万",
-          "intro": "【词条抽取+模拟器+全部继承+仙武】（漫剧已上线） 陈奕穿越武道世界，获得了一个一年抽一个词条的系统。 可惜抽到的全是没啥用的白色词条，高品质词条概率很低，最高的神话词条甚至只有0.001%！ 要提升概率必须提升武道境界，可他没有根骨无法修炼。 十八岁这年，陈奕不幸落入黑帮手中，被迫做苦力。 眼看这辈子就要这么凄凉下去，人生的第18个词条，竟抽出了神话词条——模拟器！ 模拟里每过一年竟然也能抽一个词条，模拟结束会继承全部词条和武道境界！ 第一次模拟，陈奕拼了命的活着，多活一年就能多一个词条！ 终于，满头华发时，抽到了梦寐以求的词条——低阶根骨！ “哈哈哈！莫欺老年穷，开始修炼，继承修为！” …… 从此，陈奕不断模拟不断抽，武道境界节节高！ 史诗、传说，乃至神话词条纷纷收入囊中！ “什么妖族魔族？什么黑暗动乱？我不知道啊，他们喊着‘凭什么你能成仙啊’就冲上来了，粘在我拳头上甩也甩不开，视野盲区，减速带，和我的模拟器说吧，我们都在用力的活着，我都这么用力了他们怎么还活着？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25721c86df780c788a2bd9ab196c60b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=mInvAl6MCuyfngWlITOHnwNTK7M%3D",
-          "url": "https://fanqienovel.com/page/7583949514948496409"
+          "title": "开局长生万古，苟到天荒地老",
+          "author": "紫灵风雪",
+          "reads": "30.7万",
+          "intro": "【已出版实体书】【非爽文+平淡日常+轻松诙谐+无女主+无刀子+苟王】入坑谨慎。 一本以长生者视角跨越几个修仙大时代的长生文，从平凡小山村走出小界域，跨入修仙大世，经历修仙界蓬勃发展时代、黄金鼎盛时代、规则崩灭时代，黑暗大动乱时代，万灵皆寂时代…… 陈浔穿越到浩瀚无垠的修仙界，觉醒长生系统，竟然还送了一头长生灵兽为伴。 我陈浔对打打杀杀没有兴趣，也不想招惹任何人，只想带着老牛看遍世间繁华。 一个不经意，他露出了腰间的三把开山斧，又一个不经意，露出了那十六块腹肌。 他缓缓戴上了悍匪头套，露出阴沉微笑：“我陈浔和老牛最讲道理。” 整个诸天万界颤抖了，他套……套上了。 一个炼气期的火球术突然被激发，像是被加成了数千上万倍，无尽业火燃尽天穹，万灵寂灭…… “阁下虽然很强，但还不足以让我用出第三把开山斧。” —尼古拉斯悍匪，陈浔。",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/baa65a198607b52168aa1338740642f8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=oVjhn2hLgQc4VPEcIZJpGnJj%2FIw%3D",
+          "url": "https://fanqienovel.com/page/7147596144942517284"
+        },
+        {
+          "title": "反派：我的弟弟是天选之子",
+          "author": "家养了只肥兔",
+          "reads": "30.4万",
+          "intro": "实体书《风起荒古》已上市，各大平台在售 《贱萌反派+爽文+腹黑+轻松+老六+无节操+非无敌文》 秦风穿越荒古成为秦家大少爷，双胞胎二弟还是传说中的天选之子，更是拥有一块万中无一至尊骨。 本以为能抱着二弟的大腿走上人生巅峰，偏偏遇到个不正经系统跟他说做反派有前途。 “叮咚，挖出弟弟至尊骨，获得无敌重瞳！” ……… 秦风：开什么玩笑，那可是我的挚爱亲朋，手足兄弟啊……桀桀桀桀，我愚蠢的欧豆豆，你感受到绝望了吗？ 从此整个荒古都在唾弃他为了力量不择手段，可当真相曝光的那天，无数人被感动流泪，秦风这些年太不容易了…… 新书《谁教他这样获取正能量的？》已发布，欢迎各位新老读者阅读……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a188a9f57bb6e0cd92b8e49da1f1a832~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381648&x-signature=Csc3CjCs8%2FnkBul05iW2Jekb3nE%3D",
+          "url": "https://fanqienovel.com/page/7097114126693960704"
+        },
+        {
+          "title": "女尊：开局不退婚，女主都懵了！",
+          "author": "陈大魔王",
+          "reads": "30.2万",
+          "intro": "（漫剧已上线） 【多女主】【女追男】【不扮猪】【冲徒逆师】【主角有图】【慢节奏】 好消息，重生了，还是个女尊男卑的修仙界。 坏消息，没系统，没金手指。 更坏的消息，正在去古家退婚的路上。 叶清风凭借着自己十年书虫的经验，如履薄冰！ “这不就是妥妥的天命女主，三年之约流？” “不行，这个不能得罪。” “宁做古灵儿兄弟，也不做唐山师傅！” ………… 古灵儿：“师尊，他不一样！” 烟清月：“灵儿，他是纯阳圣体，你把握不住！” 古灵儿：“师尊，我决定了，三年后我就去青云宗提亲！” ………… 凤仙凰：“本帝重生了？” 在年少时，本帝为了大道而放弃了自己的白月光。 重活一世，本帝不再独断万古。 本帝这一世，要带他君临九天！ ………… 李诗雨：“狗系统，你让我攻略我的徒弟？” 李诗雨：“抱歉了徒儿，为师有说不出的苦衷。” ………… 三年之后，叶清风本想着交好气运女主们，结果一个个都想跟他提亲，甚至打起来了？ “不是，你们不要再打了啦！”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe89e0753598f81cb4fc72b0ec6380db5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=kWObNPLLZHGurdykFvpOkQjgIac%3D",
+          "url": "https://fanqienovel.com/page/7680574158022904857"
         },
         {
           "title": "苦练十年，你说基础武学没招式？",
           "author": "东叔不争这些",
-          "reads": "28.4万",
+          "reads": "30.1万",
           "intro": "【武侠+系统+无敌+优秀好青年~】 林安穿越大乾王朝，绑定“数字化武侠”系统！ 只要完整修炼一遍武学的所有招式，便能无视瓶颈，刷熟练度就能完美掌握一门武学！ 本以为能像小说里一样十里坡剑神出山，结果系统却卡了BUG！ 【基础剑法：初识（熟练度：1）】 整整十年，每天挥剑数千次，熟练度死死卡在1点一动不动！ 林安绝望了：“原来我是个连系统都带不动的绝世废物……” 直到青梅竹马被穷凶极恶的黑风寨掳走。 林安提着一把生锈的破铁剑，抱着必死的决心冲上山寨。 结果—— 刺！挑！截！拦！ 没有花里胡哨的招式，只有快到极致、狠到绝巅的杀人技！ 刀口舔血的山贼头子，被他一剑秒杀！ 看着满地尸体，林安看了看系统面板上的【初识】，陷入了沉思。 “不是，你们管这叫初识？！”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa015bf50688661cc73903467924ee0df~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=zEPymNFVCmjtcw2WFqq8csEv9fI%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa015bf50688661cc73903467924ee0df~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=gTt3VE0v8uZ22ClsimzgIwDfIwQ%3D",
           "url": "https://fanqienovel.com/page/7674254666602908696"
         },
         {
           "title": "让你御兽，你进化一支动物杀手团",
           "author": "九重焰",
-          "reads": "27.9万",
+          "reads": "30万",
           "intro": "【动物杀手团】+【脑洞文】+【热血】+【狂化】 　　一觉醒来，穿越成地下杀手行的杂役。 　　开局被迫接领黑活，所幸成功绑定了动物强化系统。 　　只要凑集所有素材，便能创造新的生物！ 　　【叮！您的螳螂杀手进化成功，前肢获得金属强化，锋利如刃！】 　　【叮，您的虎头蜂成功进阶，获得毒系技能——毒刺暴击！】 　　…… 　　就这样，陈长安疯狂创建自己的动物暗杀军团，以动物为手下，杀人于无形，横扫武修界杀手榜！ 　　“谁说杀手只能是人？时代变了！” 　　面对围攻的敌军，陈长安冷冽一笑。 刹那间，一道道狰狞的兽影在他身后接连闪现……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7f7e3d4f889b47692d838dc52c120fed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=JIyNRiXwFxjhP%2FpNVfh0gCm%2FK58%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7f7e3d4f889b47692d838dc52c120fed~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=ml93L5tDtrXEium5vOKlAPtaspo%3D",
           "url": "https://fanqienovel.com/page/7678390160030977049"
         },
         {
-          "title": "每日情报：从打渔人开始武道通神",
-          "author": "偷偷香一口",
-          "reads": "27万",
-          "intro": "【评分刚出，后面会涨！】 睁开双眼，沈修寒成了长云县的打渔人，凭借每日情报系统，顶着风刀霜剑，踏着险恶世道，默默埋首前行。 【情报①：向南一里，小径湾浅滩处，有“宝鱼银背鱼”出没。】 【情报②：向北三里，枯林最大枯树上被干草掩盖的洞中，藏有金尾鼠囤积过冬的食物。】 【情报③：向东南三里，长云县内城通背武馆后院，收藏着化劲级桩功『通背桩』原本。】 【情报④：向西南六公里，云水湖深处，有着“钓海楼”真传弟子遗物及传承…】 等他蓦地回首，方才发觉自己一不小心，竟从一个底层打渔人，成为独掌万法的武道真君！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2eb6f1336af85d283d32b5370559d558~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=hYOEuuKS6ziryes8JFf533cGg9I%3D",
-          "url": "https://fanqienovel.com/page/7612324911763164222"
+          "title": "一年抽取一词条，模拟的也可以？",
+          "author": "六大六子",
+          "reads": "29.8万",
+          "intro": "【词条抽取+模拟器+全部继承+仙武】（漫剧已上线） 陈奕穿越武道世界，获得了一个一年抽一个词条的系统。 可惜抽到的全是没啥用的白色词条，高品质词条概率很低，最高的神话词条甚至只有0.001%！ 要提升概率必须提升武道境界，可他没有根骨无法修炼。 十八岁这年，陈奕不幸落入黑帮手中，被迫做苦力。 眼看这辈子就要这么凄凉下去，人生的第18个词条，竟抽出了神话词条——模拟器！ 模拟里每过一年竟然也能抽一个词条，模拟结束会继承全部词条和武道境界！ 第一次模拟，陈奕拼了命的活着，多活一年就能多一个词条！ 终于，满头华发时，抽到了梦寐以求的词条——低阶根骨！ “哈哈哈！莫欺老年穷，开始修炼，继承修为！” …… 从此，陈奕不断模拟不断抽，武道境界节节高！ 史诗、传说，乃至神话词条纷纷收入囊中！ “什么妖族魔族？什么黑暗动乱？我不知道啊，他们喊着‘凭什么你能成仙啊’就冲上来了，粘在我拳头上甩也甩不开，视野盲区，减速带，和我的模拟器说吧，我们都在用力的活着，我都这么用力了他们怎么还活着？”",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o25721c86df780c788a2bd9ab196c60b4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=sZF4tDL441v%2BsWn2joul97woHEk%3D",
+          "url": "https://fanqienovel.com/page/7583949514948496409"
         },
         {
           "title": "修仙界搞回收，破产仙子请自重",
           "author": "欧小皇",
-          "reads": "26.7万",
+          "reads": "28.1万",
           "intro": "别人修仙靠苦修靠嗑丹药，陆玄修仙靠回收破烂！ 只因他有一棵摇钱树，收破烂就能换落宝金钱，攒够了就开盲盒，功法、神通、法宝、丹药、寿元，什么都能往下掉。 起初生意冷清，来的都是些卖破铜烂铁的散修。 可渐渐的，铺子门口的画风变了。 光顾店铺的不再是散修，而是清冷剑仙、合欢宗妖女、青丘狐皇…… 多年后，陆玄已是名震八方的御宝斋之主。 有人问他当年怎么起的家，他认真想了想： “收破烂收出来的。” 众人看向他身后数不清的宝物，以及……那几位绝色女修，沉默了。 “陆掌柜，您管这叫……破烂？”",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003f8e5c7fdb609ff27e16e60dd16779~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=93SKFLlRBGKFFyIDWZXyCSUUDjo%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o003f8e5c7fdb609ff27e16e60dd16779~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=uHavnfK9v8TwpSL57hzbE4gazVI%3D",
           "url": "https://fanqienovel.com/page/7656422210860485656"
+        },
+        {
+          "title": "每日情报：从打渔人开始武道通神",
+          "author": "偷偷香一口",
+          "reads": "26.9万",
+          "intro": "【评分刚出，后面会涨！】 睁开双眼，沈修寒成了长云县的打渔人，凭借每日情报系统，顶着风刀霜剑，踏着险恶世道，默默埋首前行。 【情报①：向南一里，小径湾浅滩处，有“宝鱼银背鱼”出没。】 【情报②：向北三里，枯林最大枯树上被干草掩盖的洞中，藏有金尾鼠囤积过冬的食物。】 【情报③：向东南三里，长云县内城通背武馆后院，收藏着化劲级桩功『通背桩』原本。】 【情报④：向西南六公里，云水湖深处，有着“钓海楼”真传弟子遗物及传承…】 等他蓦地回首，方才发觉自己一不小心，竟从一个底层打渔人，成为独掌万法的武道真君！",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2eb6f1336af85d283d32b5370559d558~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=V7OfOP0h%2FmQkihbGw1Ssc9iovWU%3D",
+          "url": "https://fanqienovel.com/page/7612324911763164222"
         },
         {
           "title": "庇护村庄刚致富，村民就想换野神",
           "author": "一棵快乐不老松",
-          "reads": "26.7万",
+          "reads": "26.5万",
           "intro": "【脑洞+种田+爽文+系统+词条】 苏尘穿越乱世成破庙神像，绑定【万灵香火成神系统】！ 三个月降甘霖、驱凶兽、赐词条，硬生生把荒滩村从绝境拉回温饱！ 结果村民嫌我不够威猛，竟要把我扔下悬崖，改拜吃人血食的黑山君？ 苏尘冷笑：“我赐的，悉数收回。” 【系统提示：与荒滩村绑定解除，已收回词条×4，存入词条仓库】 王二身上的【白色，精力充沛】被抽走，当场腿一软，摔得头破血流。 谷底，比荒滩村还穷的石洼村，把满身泥污的他抬回了家。 “神仙老爷，俺们穷得只剩半碗糠，您……还肯保佑俺们吗？” 苏尘：“入我门下，不献血食，不祭童男女，一炷清香足矣。” 本以为是苦哈哈的种田开局，结果这村的人，实诚得过分。 给猎户【白色，天生神力】，他扛回一头启灵期野猪妖，非要整头塞进神庙当供品。 给孤女【白色，过目不忘】，她一夜背完半本残破医书，第二天治好全村旧疾。 给守夜的二愣子【白色，夜能视物】，他半夜追着游魂满山跑，硬生生把人家吓得主动投胎。 全村从泛信徒一路处成狂信徒，每人每天100点香火往神像里砸。 苏尘神阶一路狂飙，石洼村从吃野菜，变成了方圆百里最富的村。 而隔壁荒滩村，黑山君使者正挨家挨户地凑童男童女……",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=B%2BU2QjdI1AxnS4E4EnSGXsAcpU4%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o5bd43515967d833587896869719c41b5~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=nrDxs7RUds1T37of7ypy%2B9D2pNE%3D",
           "url": "https://fanqienovel.com/page/7695377960701791256"
         },
         {
           "title": "藏书阁中百万年，我成仙帝了",
           "author": "咖啡里的甜",
-          "reads": "26.2万",
+          "reads": "25.7万",
           "intro": "谁说读书无用，读书也可以读出仙帝境！ 叮！ 你读书十卷，获得一年修为！ 获得剑道推演机会一次！ 获得毁灭本源感悟机会一次！ …… 万族林立，人族羸弱的玄黄大世界，一位青年于藏书阁中成道化仙，当有一日，万族来攻，有剑出藏书阁，一剑光寒十九洲！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8b9e899fb8f1116abd789ff4c2f9dd35~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=Xt0RG%2B4zmg1HGKuEDEJBUSk%2BM%2FQ%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8b9e899fb8f1116abd789ff4c2f9dd35~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=PhISEtiTnXOowcmmRTrRee0%2FXkk%3D",
           "url": "https://fanqienovel.com/page/7546124483543698457"
+        },
+        {
+          "title": "天道酬勤，从杀猪匠练成人间武圣",
+          "author": "七号写手",
+          "reads": "25.4万",
+          "intro": "【武侠+肝+当杀则杀+有女主】 【已有漫剧改编，可移步观看】 陈景穿越乱世，成了一个杀猪匠。 当他在张屠户的指导下，完整宰杀了第一头猪，他忽然听到一个令人振奋的声音： 【天道酬勤，必有所成】 【杀猪刀法入门】……",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o2d18cacb679d95b3f4f8c0ae2e3e8a50~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=BbFBUVP%2FMk51fRvRrmyNseG%2FSrc%3D",
+          "url": "https://fanqienovel.com/page/7647433290571320344"
         },
         {
           "title": "穿书女频：什么叫做言情修罗场？",
           "author": "天衍",
-          "reads": "24.9万",
+          "reads": "25.2万",
           "intro": "【同名漫剧：什么叫做言情修罗场已经上线，动态漫同步改编上线，欢迎移步观看。】 【修罗场+杀伐果断+女主女配大乱斗+病娇+傲娇+女帝+小白花（？）】 我叫李君绝，决绝的绝。 收到系统任务，扮演最终反派，最后死在主角团手下。 “系统，任务完成了吧？” 【宿主，因为您自爆威力过大，任务完成了，但没有完全完成。】 “你什么意思？” 【现在我可以送您回去并发放金钱奖励，或者您再完成一次任务，得到修为奖励。】 “来来，不就是一个破任务，再来一次你看我如何完美完成任务。” 【收到，开始投放。】 ...... “不是哥们，我怎么是女频反派？” 【请宿主完成任务。】 脑海里是系统没有感情的电子音，李君绝喉头艰难滚动一下，开始翻阅系统面板。 “穿越？” “重生？！” “女帝转世？！” “魔道女帝？！” ...... “李君绝，你要是帮她，我今天就自绝于你面前。” “君绝...你如若帮她...我活在这世上，还有什么意思？” 李君绝看着一左一右两位绝色，眼神带上了绝望。 “系统，救一下啊！” 【请宿主完成任务。】 “你妈...” “大胆妖女，居然敢掳我爱徒，纳命来！” “等等师父...” 轰！ 我叫李君绝，绝望的绝。",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba45cfaf7c64d8a8167ecefb722d14c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=G7%2FJWSUmKm1JLbv27n78Bo4B%2FCU%3D",
+          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oba45cfaf7c64d8a8167ecefb722d14c4~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799381652&x-signature=Va0fHIwUEG2GY37sWzRG0VASF5o%3D",
           "url": "https://fanqienovel.com/page/7695334957425626137"
-        },
-        {
-          "title": "洪荒：我体内有八亿四千万尊圣人",
-          "author": "桃枝药药",
-          "reads": "24.7万",
-          "intro": "穿越洪荒，陈元觉醒签到系统，拜入截教通天教主门下，成为大弟子。 大道镇狱劲，八亿四千万神象化成天仙，化成真仙，直至化成八亿四千万尊圣人！ 鸿钧算计、阐教刁难、巫妖争霸、龙凤劫杀？ 但凡敢惹截教、敢犯他者，无需通天出手，八亿四千万尊圣人齐出，碾碎一切阴谋，横扫诸天强敌！ 自此，截教大兴，万仙来朝，携亿万圣威，立洪荒之巅，成万古第一圣主！",
-          "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o7e4f30181095863585aa043554eccfe8~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1799294440&x-signature=kgpHCJiHlS53T%2BByvT1y1q15OOc%3D",
-          "url": "https://fanqienovel.com/page/7628458509469764632"
         }
       ]
     }
